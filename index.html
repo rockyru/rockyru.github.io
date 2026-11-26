@@ -509,11 +509,11 @@
     { id: 'about', label: 'About me', icon: 'user',
       match: /\b(who are you|who is ruther|about (you|yourself|ruther|him)|yourself|introduc|intro|background|bio|what do you do)\b/i,
       text: [
-        `I'm <strong>Ruther Bergonia</strong>, a software systems architect and senior full-stack engineer in Metro Manila. I've been shipping production software since 2015, 11+ years and six platforms live.`,
+        `I'm <strong>Ruther Bergonia</strong>, a software systems architect and senior full-stack engineer in Metro Manila. I've been shipping production software for 9+ years, with six platforms live.`,
         `By day I lead architecture and development at the Research Grants Administration Office at UP Manila: SURI, ARIA, and TRACE, the research-team workspace on SURI's API. Alongside that I take on a small number of client projects, and I run two products, Sprntr and CNTXTQRY.`,
         `My motto: <strong>Scope. Build. Integrate. Operate.</strong> Software, built with method. I replace spreadsheets and manual workflows with secure, role-based platforms that keep working under real load.`,
       ],
-      rich: () => stats([['11+', 'years building'], ['6', 'platforms live'], ['Always', 'open for projects']]) + btns([{ label: 'How I build', id: 'approach', q: 'How do you build?' }, { label: 'My capabilities', id: 'stack', q: 'What are your capabilities?' }, { label: 'Career track', id: 'experience', q: 'Tell me about your experience' }]),
+      rich: () => stats([['9+', 'years building'], ['6', 'platforms live'], ['Always', 'open for projects']]) + btns([{ label: 'How I build', id: 'approach', q: 'How do you build?' }, { label: 'My capabilities', id: 'stack', q: 'What are your capabilities?' }, { label: 'Career track', id: 'experience', q: 'Tell me about your experience' }]),
       follow: ['What have you built?', 'What are your capabilities?', 'How do you build?', 'Are you available for hire?'] },
 
     { id: 'work', label: 'Selected work', icon: 'grid',
@@ -580,14 +580,15 @@
       follow: ['Are you available for hire?', 'What should I include in an email?', 'What have you built?'] },
 
     { id: 'experience', label: 'Experience', icon: 'clock',
-      match: /\b(experience|career|history|timeline|years|resume|cv|jobs?|worked|employ|rgao|balibago|crosshair|lmq)\b/i,
+      match: /\b(experience|career|history|timeline|years|resume|cv|jobs?|worked|employ|rgao|balibago|crosshair|lmq|fleet|pulse)\b/i,
       text: [`Career started in 2015. The track so far:`],
       rich: () => `<div class="timeline">
+        <div class="tl"><div class="y">2026 — now</div><div class="r">Senior Software Developer &amp; Digital Technology Manager · 24/7 Fleet Services</div><div class="o">Remote contract. Leads architecture and development of PULSE, a fleet operations platform connecting dispatch, service orders, shop operations, invoicing and CRM, and PULSE Studio, an AI website builder.</div></div>
         <div class="tl"><div class="y">2025 — now</div><div class="r">Systems architect · RGAO, UP Manila</div><div class="o">Leads architecture and development of SURI (50+ users, reporting in seconds), building TRACE, ARIA in the same ecosystem. Position title: Senior Administrative Assistant II.</div></div>
         <div class="tl"><div class="y">2025 — now</div><div class="r">Independent contractor · SaaS architecture</div><div class="o">Architecting a multi-tenant SaaS platform for digital advertising catalogs, with clean tenant isolation from the schema up.</div></div>
         <div class="tl"><div class="y">2021 — 2025</div><div class="r">Senior ICT Assistant · NGOHS, UP Manila</div><div class="o">Built and ran DRMS and GO-ARAL: ~1,000 applicants a year, ~200 support requests a month. Owned the APIs, schema, RBAC and reporting.</div></div>
         <div class="tl"><div class="y">2021 — 2022</div><div class="r">Full-stack developer · LMQ Tech (freelance, remote US client)</div><div class="o">ELK Stack operations dashboard with ticketing and reporting; managed servers, databases and infrastructure.</div></div>
-        <div class="tl"><div class="y">2018 — 2020</div><div class="r">Crosshair Technologies Solutions Inc.</div><div class="o">A demographic-targeted advertising platform on AWS.</div></div>
+        <div class="tl"><div class="y">2018 — 2020</div><div class="r">Crosshair Technologies Solutions Inc.</div><div class="o">A Yii2 targeted advertising platform on AWS with demographic and geographic targeting, plus cross-platform Cordova apps.</div></div>
         <div class="tl"><div class="y">2018 — present</div><div class="r">Freelance · Independent contractor</div><div class="o">Web applications plus servers, databases and infrastructure for local and international clients: SaaS platform, real property management, logs monitoring, targeted advertisement.</div></div>
         <div class="tl"><div class="y">2015 — 2017</div><div class="r">Balibago Waterworks System, Inc.</div><div class="o">Where it started: an internal Job Order Requests Queueing app in Laravel and Vue, server and database management, field-testing the mobile app for water meter reading and billing, and the company site.</div></div>
       </div>` + btns([{ label: 'Download resume (PDF)', href: '/assets/ruther-bergonia-resume.pdf', ext: true, primary: true }, { label: 'LinkedIn', href: 'https://www.linkedin.com/in/ruther-bergonia-a9959813a/', ext: true }]),

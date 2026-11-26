@@ -12,7 +12,7 @@ Contact: ruther.bergonia@gmail.com — always available for remote projects acro
 
 ## Quick answers
 
-- **Who is Ruther Bergonia?** A software systems architect and senior full-stack engineer based in Metro Manila, Philippines, with 11+ years of experience. He currently leads architecture and development at the Research Grants Administration Office (RGAO), University of the Philippines Manila, and takes on independent client projects.
+- **Who is Ruther Bergonia?** A software systems architect and senior full-stack engineer based in Metro Manila, Philippines, with 9+ years of professional experience. He currently leads architecture and development at the Research Grants Administration Office (RGAO), University of the Philippines Manila, and takes on independent client projects.
 - **What does he build?** Production web platforms: research information systems, admissions and ticketing portals, role-based internal tools, multi-tenant SaaS, controlled-response AI assistants, and complete website + booking setups for local businesses.
 - **What is his stack?** Laravel and PHP backends (also FastAPI); Vue.js, React, Next.js, TypeScript, and Tailwind CSS frontends; MySQL; Docker, Linux, Nginx, and VPS/cloud deployment; Claude, OpenAI, and Gemini integration with retrieval-augmented generation.
 - **Is he available for hire?** Yes, always — remote projects across time zones and new client work. Email ruther.bergonia@gmail.com; replies within one business day. Contact page: https://rmbergonia.com/contact/

@@ -7,8 +7,9 @@ This document is the complete content of rmbergonia.com. The assistant answers O
 - Name: Ruther Bergonia. Pronouns not stated on the site.
 - Title: Software Systems Architect & Senior Full-Stack Engineer.
 - Location: Metro Manila, Philippines (GMT+8). Works remotely across time zones.
-- Experience: 11+ years (career started 2015). Six platforms live.
+- Experience: 9+ years of professional experience (career started 2015). Six platforms live.
 - Current role: Systems architect at the Research Grants Administration Office (RGAO), University of the Philippines Manila. Official position title there is Senior Administrative Assistant II. Leads architecture and development of SURI, building TRACE, and ARIA.
+- Also current: Senior Software Developer & Digital Technology Manager at 24/7 Fleet Services (remote, contract, since October 2026). Leads architecture and development of PULSE, the company's fleet operations platform, and PULSE Studio, an AI website builder.
 - Also: independent contractor since 2018; runs Sprntr (websites + CRM for local businesses) and CNTXTQRY (AI practice tool for customer-service conversations). Built RBUILDS, his own AI software engineering team app (not for sale).
 - Availability: always open for work and new client projects. Remote projects across time zones. Replies within one business day.
 - Email: ruther.bergonia@gmail.com (fastest way to reach him).
@@ -47,6 +48,7 @@ As a systems partner he scopes, builds, and stands behind software that has to k
 - Frontend: Vue.js, React, Next.js, TypeScript, Tailwind CSS, progressive web apps, offline-first architectures, responsive and accessible interfaces.
 - AI: Claude & OpenAI integration, Gemini, retrieval-augmented generation (RAG), controlled-response architectures, prompt engineering, AI-assisted workflow automation.
 - Infrastructure: Docker, Linux server administration, Nginx, VPS & cloud deployment, CI/CD, release management, production database architecture. Also PostgreSQL, Redis, AWS, DigitalOcean, Cloudflare.
+- Also on his CV: Yii2, Supabase, Qdrant, webhooks; Vuetify, Pinia, Vite, Cordova; Ollama, AI agents, realtime voice, Claude Code and Codex; AWS EC2, SSL/TLS, deployment automation; OAuth, SSO, Laravel Sanctum, LDAP, API security, testing.
 
 ## How he builds (approach)
 
@@ -58,11 +60,12 @@ As a systems partner he scopes, builds, and stands behind software that has to k
 
 ## Career timeline
 
+- Oct 2026 — now: Senior Software Developer & Digital Technology Manager, 24/7 Fleet Services (remote, contract). Leads architecture and development of PULSE, a unified fleet operations platform connecting dispatch, service orders, shop operations, invoicing and CRM. Designs its shared services, authentication, system integrations and AI-powered operational assistance, and leads development of PULSE Studio, an AI website builder. Manages production and staging environments, cloud infrastructure, deployments and releases; evaluates telephony and AI voice integrations. Works directly with executive leadership on technology strategy, product priorities and operational improvement.
 - 2025 — now: Systems architect, RGAO, UP Manila (position title: Senior Administrative Assistant II). Leads architecture and development of SURI (50+ users, reporting in seconds instead of days). Building TRACE, the research-team workspace on the same API and records. ARIA runs in the same ecosystem.
 - 2025 — now: Independent contractor, SaaS architecture. Architecting a multi-tenant SaaS platform for digital advertising catalogs, with clean tenant isolation from the schema up.
 - 2021 — 2025: Senior ICT Assistant, NGOHS (National Graduate Office for the Health Sciences), UP Manila. Built and ran DRMS and GO-ARAL: ~1,000 applicants a year, ~200 support requests a month. Owned the APIs, database schema, RBAC, and reporting behind both.
 - 2021 — 2022: Full-stack developer, LMQ Tech (freelance, remote, US client). Built an ELK Stack operations dashboard with ticketing and reporting. Also managed servers, databases, and infrastructure.
-- 2018 — 2020: Crosshair Technologies Solutions Inc. Built a demographic-targeted advertising platform on AWS.
+- 2018 — 2020: Full-stack developer, Crosshair Technologies Solutions Inc. (Makati). Built a Yii2-based targeted advertising platform on AWS with demographic and geographic targeting, cross-platform Cordova/PhoneGap apps, and server administration.
 - 2015 — 2017: Balibago Waterworks System, Inc. Where he started. Worked on their internal Job Order Requests Queueing application (Laravel and Vue), managed servers and database, helped field-test the mobile app for water meter reading and billing. Also built a company site.
 - 2018 — present: Freelance / independent contractor for local and international clients: web applications plus managing servers, databases, and infrastructure. Project types: SaaS platform, real property management, logs monitoring, targeted advertisement.
 
@@ -132,11 +135,25 @@ As a systems partner he scopes, builds, and stands behind software that has to k
 ### RBUILDS — AI software engineering team (own tool)
 - Case study: https://rmbergonia.com/work/rbuilds-ai-engineering-team/ · Full details under Products below. A macOS app that runs a team of Claude agents (Coder, Reviewer, QA, Security, DevOps, Researcher, PM) with human approval gates. His AI-agents and LLM-tooling work, alongside ARIA and CNTXTQRY.
 
+### PULSE and PULSE Studio (24/7 Fleet Services, in development)
+- PULSE: a unified fleet operations platform connecting dispatch, service orders, shop operations, invoicing and CRM, with AI-powered operational assistance. PULSE Studio: an AI website generation platform. He leads architecture and development of both. No public case study.
+
+### RE:GOV — regov.app
+- An open-source civic technology initiative exploring modern, accessible government websites. Site: https://regov.app
+
+### MALAYA — bemalaya.app
+- An emerging education platform focused on accessible, adaptive learning for Filipino youth. Site: https://bemalaya.app
+
 ### Alamat
 - An exam reviewer built with the same controlled-response AI approach as ARIA. Mentioned on the About page; no separate case study.
 
 ### Freelance projects (no public case study)
 - SaaS platform, real property management, logs monitoring (ELK Stack ops dashboard for LMQ Tech), targeted advertisement (Crosshair). Server, database, and infrastructure management for these clients.
+
+## Education
+
+- Bachelor of Science in Information Technology, Lyceum of the Philippines University Manila (via ETEEAP).
+- Computer Systems Design and Programming (two-year course), AMA Computer Learning Center, San Jose City, Nueva Ecija.
 
 ## Products
 
