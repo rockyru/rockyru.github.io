@@ -38,7 +38,7 @@ function bubble(html, you) {
 }
 function setSpent(u) {
   if (!u || !u.limit) return;
-  spent = (u.used || 0) >= u.limit; q.disabled = send.disabled = spent;
+  spent = (u.used || 0) >= u.limit; q.disabled = spent; send.disabled = spent || busy;
   if (spent) note.textContent = `You've used up your typed questions${u.resetAt ? ' until ' + new Date(u.resetAt).toLocaleDateString([], { month: 'long', day: 'numeric' }) : ''}. The buttons above still work.`;
 }
 function reply(el, text) { el.innerHTML = md(text); history.push({ role: 'assistant', content: text.slice(0, 600) }); down(); }

@@ -137,7 +137,10 @@ function originAllowed(origin, env) {
 
 async function handleContact(request, env, cors, url, ctx) {
   const ip = request.headers.get("CF-Connecting-IP") || "unknown";
-  if (!originAllowed(request.headers.get("Origin"), env)) return json({ error: "Forbidden" }, 403, cors);
+  // Browsers send no Origin on a same-origin GET, so the token request is checked by Referer instead.
+  let origin = request.headers.get("Origin");
+  if (!origin && request.method === "GET") { try { origin = new URL(request.headers.get("Referer")).origin; } catch {} }
+  if (!originAllowed(origin, env)) return json({ error: "Forbidden" }, 403, cors);
   if (!env.SIGNING_SECRET) return json({ error: "Contact not configured" }, 503, cors);
 
   if (url.pathname.endsWith("/token")) {
