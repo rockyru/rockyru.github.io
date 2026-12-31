@@ -26,7 +26,7 @@ Serve the site from the repo root (`python3 -m http.server 8080`) and the page w
 
 ## Updating the content
 
-Edit `knowledge.md` and redeploy. The scripted answers in `index.html` mirror the same facts, so update both when something changes.
+Edit `knowledge.md` and redeploy. The starter answers in `assets/rubot.js` mirror the same facts, so update both when something changes.
 
 ## Model and cost
 

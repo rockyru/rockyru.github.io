@@ -10,7 +10,7 @@ This document is the complete content of rmbergonia.com. The assistant answers O
 - Experience: 9+ years of professional experience (career started 2015). Six platforms live.
 - Current role: Systems architect at the Research Grants Administration Office (RGAO), University of the Philippines Manila. Official position title there is Senior Administrative Assistant II. Leads architecture and development of SURI, building TRACE, and ARIA.
 - Also current: Senior Software Developer & Digital Technology Manager at 24/7 Fleet Services (remote, contract, since October 2026). Leads architecture and development of PULSE, the company's fleet operations platform, and PULSE Studio, an AI website builder.
-- Also: independent contractor since 2018; runs Sprntr (websites + CRM for local businesses) and CNTXTQRY (AI practice tool for customer-service conversations). Built RBUILDS, his own AI software engineering team app (not for sale).
+- Also: independent contractor since 2018; runs Sprntr (website, booking and customer records for local businesses) and CNTXTQRY (AI practice tool for customer-service conversations). Built RBUILDS, his own AI software engineering team app (not for sale).
 - Availability: always open for work and new client projects. Remote projects across time zones. Replies within one business day.
 - Email: ruther.bergonia@gmail.com (fastest way to reach him).
 - LinkedIn: https://www.linkedin.com/in/ruther-bergonia-a9959813a/
@@ -139,7 +139,16 @@ As a systems partner he scopes, builds, and stands behind software that has to k
 - PULSE: a unified fleet operations platform connecting dispatch, service orders, shop operations, invoicing and CRM, with AI-powered operational assistance. PULSE Studio: an AI website generation platform. He leads architecture and development of both. No public case study.
 
 ### RE:GOV — regov.app
-- An open-source civic technology initiative exploring modern, accessible government websites. Site: https://regov.app
+- An open-source (MIT) AI agent that rebuilds old Philippine government websites as modern, accessible ones. Paste a government address, the agent crawls the site, understands it and rebuilds it on the BetterGov Kapwa standard. The output is an unofficial concept, not an official site. Site: https://regov.app · Source: https://github.com/rockyru/regov
+- Ruther built it alone for the Meta Global AI Developer Hackathon 2026.
+
+### nostd — github.com/rockyru/nostd
+- An open-source (Apache-2.0), local-first desktop workspace that puts code editing, AI coding agents, GitHub workflows and SSH/server operations in one window. Built with Tauri.
+- macOS on Apple Silicon first; Windows and Linux are experimental. Status: pre-1.0. Published as source code to build yourself, with no pre-built download, no account and no telemetry.
+
+### DXLAB — dxlab.cloud
+- An independent technology lab founded by Ruther. Free browser tools for developers and freelancers (including a rate calculator and a quotation tool), a learning playground and plain-English guides. No sign-up needed. Site: https://dxlab.cloud
+- DXLAB UI: 104 open-source (MIT) interface components for Vue 3 and React, installed with the shadcn and shadcn-vue CLIs. Site: https://ui.dxlab.cloud
 
 ### MALAYA — bemalaya.app
 - An emerging education platform focused on accessible, adaptive learning for Filipino youth. Site: https://bemalaya.app
@@ -157,30 +166,25 @@ As a systems partner he scopes, builds, and stands behind software that has to k
 
 ## Products
 
-### Sprntr — websites + CRM + booking for Philippine service businesses
-- Pages: https://rmbergonia.com/services/ and https://sprntr.dev/ · Email: hello@sprntr.dev
-- Tagline: "Sprntr. Move business faster." His product for service businesses: a website built for you, connected to one workspace for inquiries, follow-up, and bookings. The preview is free.
-- Pricing: one-time, no monthly fees. Hosting, SSL, and domain included for 2 years, then ₱3,000 a year. 50% deposit to start, the rest at launch. Pay by GCash, Maya, card, or QR Ph. Build your own package on sprntr.dev.
-  - Website: ₱15,000 one-time. Up to 5 pages built for you, SEO setup and Search Console, inquiry form that emails you, hosting/SSL/domain for 2 years.
-  - Website + CRM: ₱22,000 one-time. Everything in Website plus pipeline and customer records, online booking and shared calendar, reminders, Google Meet links, review requests.
-  - Business System: ₱35,000 one-time. Everything in Website + CRM plus up to 10 pages, a planning call, staff training, competitor monitoring (Market Watch), priority support, and 3 months of the Care plan free.
-  - Add-ons: extra pages ₱1,500 each; rush launch in 3 business days ₱3,000; Sprntr Premium ₱15,000 one-time with 11 growth features including lead recovery and AI reply drafts.
-  - Sprntr Custom from ₱50,000 for inventory, multiple branches, payments, and similar.
+### Sprntr — website, booking and customer records for Philippine service businesses
+- Pages: https://rmbergonia.com/services/ and https://sprntr.dev/ · Plans: https://sprntr.dev/pricing · Email: hello@sprntr.dev
+- His product for service businesses: a website, online booking and every customer's record in one place.
+- Pricing: one monthly price, no contract. Pay one month at a time by GCash, Maya or bank transfer; nothing is charged on its own. No payment is due when choosing a plan.
+  - Starter: ₱999 a month. One-page website the owner sets up from 10 designs, online booking and a shared calendar, customer records, Messenger, Google Meet and email reminders, automation rules, free Android app.
+  - Growth: ₱2,499 a month. Everything in Starter plus an AI receptionist and AI reply drafts, lead recovery and win-back emails, no-show protection, waitlist and deposits, quotes customers accept and pay online, loyalty cards, a weekly report and Market Watch.
+  - Storefront: ₱3,999 a month. Everything in Growth plus up to 8 more pages and your own domain, connected (you buy and renew the domain).
+  - Custom work is a one-time project on top of a plan: a custom website is quoted after a call; a custom system (stock, rentals, orders, staff roles, dashboards) starts at ₱50,000. Scope, price and timeline are agreed in writing first.
 - What it fixes: (1) They can't find you: no proper Google presence. (2) Bookings get lost across Messenger, Instagram, and text. (3) You look smaller than the shop with a real website and clear prices.
-- What's included:
-  - Website: custom site up to 5 pages, phone-first, SEO setup (titles, descriptions, sitemap, Search Console), hosting/SSL/domain for 2 years, your own domain registered in your business's name or connected, plus a free yourbusiness.sprntr.dev address.
-  - Inquiries: every inquiry lands in one pipeline; team emailed the moment it arrives; website inquiries saved as leads; customer records with full history; reply by email from the lead's record; Messenger chats as leads (awaiting Meta approval); if an inquiry waits 30 minutes without a reply the team gets a nudge during opening hours.
-  - Booking: customers book open slots based on hours, closed dates, and Philippine holidays; you confirm or decline; shared calendar; Google Meet links; reminder emails the day before; one review request after each visit; a results email on the 1st of every month (last month's leads, bookings, customers). Text reminders work using prepaid SMS credits.
-  - Support: set up with you; free preview before paying; walkthrough call then changes then launch; up to 3 staff sign-ins with Google accounts; up to 10 content edits included (prices, photos, hours); you own your customer data and can export any time; a real person replies at hello@sprntr.dev usually within one business day.
-- Process: (1) Tell us about your business via the preview form on sprntr.dev (two minutes). (2) Free preview built from your logo, photos, services, and prices, usually in about 5 business days, no cost or commitment. (3) Walkthrough call and your changes; pay the 50% deposit only when you decide to go ahead. (4) Live once you approve, or within 3 business days with rush launch; pay the balance, invite your team.
+- Every plan includes: a free yourbusiness.sprntr.dev address with hosting and SSL; unlimited own edits; every inquiry saved with customer history; Messenger chats as leads; phone notifications; an alert when an inquiry waits 30 minutes; bookings reviewed before confirming; email confirmations and day-before reminders; review requests; a monthly results email; staff sign-in with their own Google accounts. The Android app is on Google Play; an iPhone app is planned, not available yet.
+- Process: (1) Choose a plan, no payment yet. (2) The workspace is set up and an email explains how to pay for the first month, usually within one business day. (3) A person confirms the payment and emails how to sign in. (4) Pick a design, add services, photos and hours, and publish.
 - Live client sites: Lamour Printing Services (print shop, Sampaloc, Manila; stickers, labels, standees, invitations; Sprntr's first pilot customer) https://lamour.sprntr.dev/ · Pampered Pets Club (pet grooming, hotel and daycare, Batangas City; "Book a visit" flow) https://pamperedpets.sprntr.dev/ · Pinky Lamasan Bridal Atelier (ready-to-wear and customized bridal gowns, General Trias, Cavite; editorial website plus a custom system for gown inventory, reservations, orders, and payments on its own domain) https://pqlamasan.com/
 - FAQ:
-  - Is the preview really free? Yes. You only pay if you decide to go live.
-  - Is there a monthly fee? No. Pay once; hosting and domain included for 2 years, then ₱3,000 a year; up to 10 content edits included.
-  - Can I keep my own domain? Yes. Connect one you own or register a new one in your business's name; it's yours and transferable any time; plus a free sprntr.dev address.
-  - I already have a Facebook page, why do I need this? Keep it; they do different jobs. The website is what people find on Google, and inquiries land in an organized pipeline.
-  - Does it connect to Messenger? Yes, pending Meta's approval for customer Pages. Text reminders already work.
-  - Can you do more than this? Yes; inventory, multiple branches, payments, reporting are all doable, scoped and priced separately (Sprntr Custom).
+  - Is there a contract? No. You pay one month at a time by GCash, Maya or bank transfer, and nothing is charged on its own. No payment is due when you choose a plan; Sprntr emails you how to pay once your workspace is set up.
+  - What happens if I stop paying? Your workspace becomes read-only on the day your month ends, while your website and booking form keep working. The website goes offline 30 days later, and your records are due to be deleted at 90 days. You get an email before each step, and you can ask for a copy of your records.
+  - Can I use my own domain? Yes, on the Storefront plan. You buy and renew the domain yourself, and Sprntr connects it. Every plan also comes with a free yourbusiness.sprntr.dev address.
+  - I already have a Facebook page. Why do I need this? Keep it; they do different jobs. Facebook reaches people who already follow you. The website is what people find when they search Google for what you sell, and its inquiries are saved with each customer's record instead of getting buried in chat.
+  - Does it connect to Messenger? Yes. Connect your Facebook Page and each new chat becomes a lead you can reply to from Sprntr. That's in every plan.
+  - Can you build the website for me? Yes, as a one-time project on top of your plan. A custom website is quoted after a call. A custom system, for things like stock, rentals, orders or staff roles, starts at ₱50,000. The scope, price and timeline are agreed in writing first.
 
 ### CNTXTQRY — AI practice tool for customer-service conversations
 - URL: https://cntxtqry.com/ · Made in the Philippines.
@@ -221,10 +225,10 @@ As a systems partner he scopes, builds, and stands behind software that has to k
 
 - Email ruther.bergonia@gmail.com. Replies within one business day. Contact page: https://rmbergonia.com/contact/
 - What to include in a first email: (1) what you're building or what's currently breaking; (2) rough timeline and, if you have one, a budget range; (3) any existing systems this needs to work with.
-- For Sprntr (local business websites): hello@sprntr.dev or the free preview form at https://sprntr.dev/
+- For Sprntr (local business websites): hello@sprntr.dev or the contact form at https://sprntr.dev/
 - He'll tell you what he'd investigate first, and whether he's the right fit.
 
 ## This website
 
-- rmbergonia.com is a static site on GitHub Pages behind Cloudflare, source at https://github.com/rockyru/rockyru.github.io. The homepage is a chat-style interface whose assistant is called Ru Bot; it answers as Ruther, only from the site's own content.
+- rmbergonia.com is a static site on GitHub Pages behind Cloudflare, source at https://github.com/rockyru/rockyru.github.io. The homepage is a scroll story through his five products (nostd, DXLAB, Sprntr, CNTXTQRY, RE:GOV), then his work and experience, built with plain HTML, CSS and JavaScript, GSAP ScrollTrigger and Lenis. At the end is Ru Bot, an assistant that answers as Ruther, only from the site's own content, and a message form.
 - The RBUILDS case study page (https://rmbergonia.com/work/rbuilds-ai-engineering-team/) was planned, built and tested by RBUILDS itself, as ticket T-49, and Ruther approved it before it went live.
