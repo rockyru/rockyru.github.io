@@ -18,31 +18,38 @@
     <meta property="og:locale" content="en_US" />
     <meta property="og:url" content="https://rmbergonia.com/work/race-platform-orchestration/" />
     <meta property="og:title" content="TRACE Case Study: A Collaboration Workspace for Research Teams at UP Manila" />
-    <meta
-      property="og:description"
-      content="A Vue 3 workspace for research teams, built on SURI's API and records: tasks, milestones, files, notes, budget, procurement and payroll. In development."
-    />
-
-    <!-- Twitter / X -->
+    <meta property="og:description" content="A Vue 3 workspace for research teams, built on SURI's API and records: tasks, milestones, files, notes, budget, procurement and payroll. In development." />
     <meta property="og:image" content="https://rmbergonia.com/images/og-trace.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="TRACE case study: one workspace for the research team" />
+
+    <!-- Twitter / X -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="TRACE Case Study: A Collaboration Workspace for Research Teams at UP Manila" />
-    <meta
-      name="twitter:description"
-      content="A Vue 3 workspace for research teams, built on SURI's API and records: tasks, milestones, files, notes, budget, procurement and payroll. In development."
-    />
+    <meta name="twitter:description" content="A Vue 3 workspace for research teams, built on SURI's API and records: tasks, milestones, files, notes, budget, procurement and payroll. In development." />
     <meta name="twitter:image" content="https://rmbergonia.com/images/og-trace.png" />
 
     <link rel="icon" href="/assets/rmb-mark.svg" type="image/svg+xml" />
-  <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="/assets/site.css?v=20270101" />
-    <link rel="stylesheet" href="/assets/nav.css?v=20270101" />
-    <link rel="stylesheet" href="/assets/chat.css?v=20270101" />
-    <script defer src="/assets/rubot.js?v=20270101"></script>
-    <script defer src="/assets/nav.js?v=20270101"></script>
+    <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/assets/site.css?v=20270101b" />
+    <link rel="stylesheet" href="/assets/nav.css?v=20270101b" />
+    <link rel="stylesheet" href="/assets/chat.css?v=20270101b" />
+    <link rel="stylesheet" href="/assets/motion.css?v=20270101b" />
+    <script>
+      document.documentElement.classList.add('js');
+      if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        const c = document.documentElement.classList;
+        c.add('live');
+        setTimeout(() => c.contains('ready') || c.remove('live'), 4000);
+      }
+    </script>
+    <script defer src="/assets/vendor/gsap.min.js"></script>
+    <script defer src="/assets/vendor/ScrollTrigger.min.js"></script>
+    <script defer src="/assets/vendor/lenis.min.js"></script>
+    <script defer src="/assets/motion.js?v=20270101b"></script>
+    <script defer src="/assets/rubot.js?v=20270101b"></script>
+    <script defer src="/assets/nav.js?v=20270101b"></script>
 
     <script type="application/ld+json">
 {
@@ -108,88 +115,135 @@
 }
     </script>
   </head>
-  <body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="topbar">
-  <a class="brand" href="/"><svg viewBox="0 0 160 160" fill="currentColor" aria-hidden="true"><path d="M147.22,124.99l.2,22.96-67.4.05-.3-38.21c-5.07,20.91-20.84,36.39-42.43,38-8.19.61-16.08.05-24.72.14l.47-91.57c.12-23.5,19.87-43.14,43.16-43.97,16.52-.59,31.84-.62,48.27.03,23.3.91,41.54,20.86,42.74,43.68.44,8.32.15,15.7.14,24.03l-38.03.34c21.38,4.78,37.72,22.19,37.91,44.54ZM93.69,100.97c4.42-.69,7.11-4.16,6.97-8.38l.05-33.99-33.37.2c-4.77-.18-7.94,3.21-8.36,7.83l.03,34.22,34.68.12Z"/></svg><div><div class="name">Ruther Bergonia</div><div class="sub muted">Systems architect · Manila</div></div></a>
-  <nav class="site" aria-label="Main"><a href="/#products">Products</a><a href="/work/">Work</a><a href="/about-ruther-bergonia/">About</a><a href="/contact/">Contact</a></nav>
-  <div class="right">
-    <a class="btn" href="/#ask">Ask Ru Bot</a>
-    <a class="btn primary" href="mailto:ruther.bergonia@gmail.com">Email me</a>
-  </div>
-</header>
-<main class="page" id="main">
-<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/work/">Work</a><span>/</span><span>TRACE</span></nav>
-<p class="eyebrow">Case study · Research team workspace · In development</p>
-<h1>One workspace for the research team, on the office's own records.</h1>
-<p class="lead">TRACE (Transformative Research Assistant for Collaboration and Engagement) is the workspace I'm building for research teams at UP Manila: projects, tasks, milestones, deliverables, files, notes, budget, procurement and payroll, running on the same Laravel API and the same research records as <a href="/work/suri-research-information-system/">SURI</a>. Research assistants and principal investigators work in TRACE; the office keeps its system of record.</p>
-<div class="pill-row"><span class="pill">Research team workspace</span><span class="pill">Built on SURI's API</span><span class="pill">Vue 3 · TypeScript</span><span class="pill">Laravel · Sanctum</span><span class="pill">Cloudflare</span></div>
-<div class="stat-row four">
-  <div class="stat sm"><b>Systems Architect</b><span>Role</span></div>
-  <div class="stat sm"><b>Research teams</b><span>Users</span></div>
-  <div class="stat sm"><b>SURI records</b><span>Built on</span></div>
-  <div class="stat sm"><b>In development</b><span>Status, 2026</span></div>
-</div>
-<figure><img width="1200" height="709" src="/images/trace.webp" alt="TRACE workspace: projects, tasks, milestones and team workload, connected to SURI"><figcaption>TRACE workspace, connected to SURI</figcaption></figure>
+  <body class="m3-page">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="topbar">
+      <a class="brand" href="/"><svg viewBox="0 0 160 160" fill="currentColor" aria-hidden="true"><path d="M147.22,124.99l.2,22.96-67.4.05-.3-38.21c-5.07,20.91-20.84,36.39-42.43,38-8.19.61-16.08.05-24.72.14l.47-91.57c.12-23.5,19.87-43.14,43.16-43.97,16.52-.59,31.84-.62,48.27.03,23.3.91,41.54,20.86,42.74,43.68.44,8.32.15,15.7.14,24.03l-38.03.34c21.38,4.78,37.72,22.19,37.91,44.54ZM93.69,100.97c4.42-.69,7.11-4.16,6.97-8.38l.05-33.99-33.37.2c-4.77-.18-7.94,3.21-8.36,7.83l.03,34.22,34.68.12Z"/></svg><div><div class="name">Ruther Bergonia</div><div class="sub muted">Systems architect · Manila</div></div></a>
+      <nav class="site" aria-label="Main"><a href="/#products">Products</a><a href="/work/" aria-current="page">Work</a><a href="/services/">Services</a><a href="/about-ruther-bergonia/">About</a><a href="/contact/">Contact</a></nav>
+      <div class="right">
+        <a class="btn primary" href="/contact/">Get in touch</a>
+      </div>
+    </header>
+    <div class="read-progress" aria-hidden="true"><span></span></div>
 
-<section class="section">
-  <h2 class="num">The problem TRACE solves</h2>
-  <p>SURI gives the research office a system of record, but the people doing the research, the assistants and principal investigators, had no shared place for the work itself. Nothing in the data linked an assistant to a project, so "my projects" was guesswork, and tasks, deadlines, deliverables and the documents each phase requires lived in chat threads, spreadsheets and inboxes.</p>
-  <p>The first version, RACE (Research Assistant Coordination Engine), was a project-management app for research assistants. It grew into TRACE when the scope widened to the whole team: collaboration, documents, budget and procurement in one place, with the office's records underneath rather than a second copy of them.</p>
-</section>
+    <main class="page" id="main">
+      <div class="m3-hero">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/work/">Work</a><span>/</span><span>TRACE</span></nav>
+        <h1>One workspace for the research team, <em>on the office's own records.</em></h1>
+        <p class="lead">TRACE (Transformative Research Assistant for Collaboration and Engagement) is the workspace I'm building for research teams at UP Manila: projects, tasks, milestones, deliverables, files, notes, budget, procurement and payroll, running on the same Laravel API and the same research records as <a href="/work/suri-research-information-system/">SURI</a>. Research assistants and principal investigators work in TRACE; the office keeps its system of record.</p>
+        <div class="pill-row"><span class="pill">Research team workspace</span><span class="pill">Built on SURI's API</span><span class="pill">Vue 3 · TypeScript</span><span class="pill">Laravel · Sanctum</span><span class="pill">Cloudflare</span></div>
+        <div class="m3-facts">
+          <div class="m3-fact meta"><b>Systems Architect</b><span>Role</span></div>
+          <div class="m3-fact meta"><b>Research teams</b><span>Users</span></div>
+          <div class="m3-fact meta"><b>SURI records</b><span>Built on</span></div>
+          <div class="m3-fact meta"><b>In development</b><span>Status, 2026</span></div>
+        </div>
+      </div>
 
-<section class="section">
-  <h2 class="num">What TRACE provides</h2>
-  <div class="steps">
-    <div class="step"><h3>Personal view</h3><p>Today, my tasks, my projects, an inbox with read acknowledgements, and Learning, where RGAO's orientation courses now live.</p></div>
-    <div class="step"><h3>Project workspace</h3><p>Overview, tasks, timeline, deliverables, files, team, activity feed, shared notes with comments, and metrics, scoped to the project's members.</p></div>
-    <div class="step"><h3>Office files</h3><p>Research documents, line-item budget, procurement and monthly payroll submissions, the same records SURI's handlers see, edited through the same rules.</p></div>
-  </div>
-  <p>A project in TRACE is a SURI research record. When a project moves to a new phase in SURI, TRACE creates one task per document that phase requires, so the assistant's to-do list is derived from the office's process instead of maintained by hand.</p>
-</section>
+      <div class="m3-stage-wrap">
+        <div class="m3-stage" data-tint="violet">
+          <i class="stage-orb a" aria-hidden="true"></i>
+          <i class="stage-orb b" aria-hidden="true"></i>
+          <i class="stage-orb c" aria-hidden="true"></i>
+          <figure class="m3-fig m3-stage-body">
+            <div class="m3-parallax">
+              <div class="m3-frame">
+                <img width="1200" height="709" src="/images/trace.webp" alt="TRACE workspace: projects, tasks, milestones and team workload, connected to SURI" />
+              </div>
+            </div>
+            <figcaption>TRACE workspace · connected directly to SURI's API and records</figcaption>
+          </figure>
+        </div>
+      </div>
 
-<section class="section">
-  <h2 class="num">How TRACE is designed</h2>
-  <ul>
-    <li><strong>No second database.</strong> Every TRACE table hangs off SURI's research record. Budget lines, procurement stages, disbursements and payroll reuse SURI's own models and services, so an assistant in TRACE and a handler in SURI act on the same data under the same rules.</li>
-    <li><strong>Membership is the authorization primitive.</strong> A team is not its own entity: an assignment row links a person to a project, every request checks membership, and any member sees the whole team's work. Writes are blocked on projects the office does not manage.</li>
-    <li><strong>Invite-only, separate session.</strong> An admin or the project's handler issues an email-bound, single-use link valid for 14 days. Sign-in is Google, returning a Sanctum bearer token scoped to TRACE, so a TRACE token can never act as a SURI role.</li>
-    <li><strong>Safe concurrent edits.</strong> Tasks carry an integer version; a write without one is rejected, and a stale one is refused rather than silently overwriting a teammate.</li>
-    <li><strong>One task model.</strong> Tasks, milestones and deliverables are one table with a kind, dates and dependencies, which keeps the timeline, the calendar and the dependency checks on a single source.</li>
-  </ul>
-</section>
+      <div class="cs-layout">
+        <nav class="cs-toc" aria-label="On this page">
+          <a href="#problem">The problem</a>
+          <a href="#provides">What it provides</a>
+          <a href="#design">How it's designed</a>
+          <a href="#specs">What it's made of</a>
+          <a href="#status">Where it stands</a>
+        </nav>
 
-<section class="section">
-  <h2 class="num">What TRACE is made of</h2>
-  <ul>
-    <li><strong>Frontend.</strong> Vue 3.5, Vite, TypeScript in strict mode, Pinia, vue-router, Tailwind 4, no component library. Three layers: a pure TypeScript domain, stores that can run on mock data or the live API, and views. The workspace refreshes when the window regains focus.</li>
-    <li><strong>Backend.</strong> Laravel routes under api/v1/race on SURI's API, guarded by Sanctum plus a TRACE-only token ability. Workspace tables for tasks, notes, comments, files, events and read state; budget, procurement, disbursement and payroll endpoints reuse SURI's services, the managed-project middleware and the shared audit log.</li>
-    <li><strong>Tests and CI.</strong> Frontend: 15 Vitest files with about 94 cases and 4 Playwright specs against a mocked API, run on every push and pull request. Backend: 10 feature test files with about 106 cases covering tasks, documents, budget lines, procurement, tranches, payroll, the workspace and mobile sign-in.</li>
-    <li><strong>Deployment.</strong> A Cloudflare Worker serving the built static assets with single-page fallback, on a staging test build today. A mobile companion (Expo, React Native) is scaffolded with its own PKCE sign-in.</li>
-    <li><strong>Not yet.</strong> No email notifications, no AI features, no production deployment. Those are the open items, and the site will say so until they ship.</li>
-  </ul>
-</section>
+        <div class="cs-article">
+          <section class="cs-sec" id="problem">
+            <div class="cs-rule" aria-hidden="true"></div>
+            <h2>The problem TRACE solves</h2>
+            <p>SURI gives the research office a system of record, but the people doing the research, the assistants and principal investigators, had no shared place for the work itself. Nothing in the data linked an assistant to a project, so "my projects" was guesswork, and tasks, deadlines, deliverables and the documents each phase requires lived in chat threads, spreadsheets and inboxes.</p>
+            <p>The first version, RACE (Research Assistant Coordination Engine), was a project-management app for research assistants. It grew into TRACE when the scope widened to the whole team: collaboration, documents, budget and procurement in one place, with the office's records underneath rather than a second copy of them.</p>
+          </section>
 
-<section class="section">
-  <h2 class="num">Where TRACE stands</h2>
-  <p>In active development since July 2026, with a staging build in use for testing. SURI handlers and research assistants are the first users; the data model is being extracted from how the office already runs projects rather than designed in the abstract.</p>
-  <p class="note"><strong>Written by</strong> Ruther Bergonia, Software Systems Architect &amp; Senior Full-Stack Engineer, Metro Manila. TRACE is my ongoing work alongside SURI for the UP Manila research office. <a href="/about-ruther-bergonia/">More about me</a>.</p>
-  <h3>Related case studies</h3>
-  <div class="related"><a href="/work/suri-research-information-system/"><span>SURI: a research information system for UP Manila</span><span>→</span></a><a href="/work/aria-controlled-response-ai/"><span>ARIA: a controlled-response AI assistant for research inquiries</span><span>→</span></a></div>
-</section>
+          <section class="cs-sec" id="provides">
+            <div class="cs-rule" aria-hidden="true"></div>
+            <h2>What TRACE provides</h2>
+            <div class="m3-steps">
+              <div class="spine" aria-hidden="true"><div class="spine-fill"></div></div>
+              <div class="m3-step"><span class="step-node" aria-hidden="true">1</span><h3>Personal view</h3><p>Today, my tasks, my projects, an inbox with read acknowledgements, and Learning, where RGAO's orientation courses now live.</p></div>
+              <div class="m3-step"><span class="step-node" aria-hidden="true">2</span><h3>Project workspace</h3><p>Overview, tasks, timeline, deliverables, files, team, activity feed, shared notes with comments, and metrics, scoped to the project's members.</p></div>
+              <div class="m3-step"><span class="step-node" aria-hidden="true">3</span><h3>Office files</h3><p>Research documents, line-item budget, procurement and monthly payroll submissions, the same records SURI's handlers see, edited through the same rules.</p></div>
+            </div>
+            <p>A project in TRACE is a SURI research record. When a project moves to a new phase in SURI, TRACE creates one task per document that phase requires, so the assistant's to-do list is derived from the office's process instead of maintained by hand.</p>
+          </section>
 
-<div class="cta">
-  <p class="eyebrow">Start here</p>
-  <h2>Have a system worth building properly?</h2>
-  <p>Tell me what you're building and what's getting in the way. I'll come back with an honest read on whether I'm the right fit, and how I'd approach it. Replies within one business day.</p>
-  <div class="btn-row"><a class="btn primary" href="mailto:ruther.bergonia@gmail.com">ruther.bergonia@gmail.com</a><a class="btn" href="https://www.linkedin.com/in/ruther-bergonia-a9959813a/" rel="noopener">LinkedIn</a></div>
-</div>
+          <section class="cs-sec" id="design">
+            <div class="cs-rule" aria-hidden="true"></div>
+            <h2>How TRACE is designed</h2>
+            <ul class="cs-specs">
+              <li><strong>No second database.</strong> Every TRACE table hangs off SURI's research record. Budget lines, procurement stages, disbursements and payroll reuse SURI's own models and services, so an assistant in TRACE and a handler in SURI act on the same data under the same rules.</li>
+              <li><strong>Membership is the authorization primitive.</strong> A team is not its own entity: an assignment row links a person to a project, every request checks membership, and any member sees the whole team's work. Writes are blocked on projects the office does not manage.</li>
+              <li><strong>Invite-only, separate session.</strong> An admin or the project's handler issues an email-bound, single-use link valid for 14 days. Sign-in is Google, returning a Sanctum bearer token scoped to TRACE, so a TRACE token can never act as a SURI role.</li>
+              <li><strong>Safe concurrent edits.</strong> Tasks carry an integer version; a write without one is rejected, and a stale one is refused rather than silently overwriting a teammate.</li>
+              <li><strong>One task model.</strong> Tasks, milestones and deliverables are one table with a kind, dates and dependencies, which keeps the timeline, the calendar and the dependency checks on a single source.</li>
+            </ul>
+          </section>
 
-</main>
-<footer class="foot">
-  <div><strong>Ruther Bergonia</strong> · Systems architect · Metro Manila</div>
-  <nav><a href="/">Home</a><a href="/work/">Work</a><a href="/services/">Services</a><a href="/about-ruther-bergonia/">About</a><a href="/contact/">Contact</a><a href="/assets/ruther-bergonia-resume.pdf" target="_blank" rel="noopener">CV</a><a href="https://github.com/rockyru" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/ruther-bergonia-a9959813a/" rel="noopener">LinkedIn</a></nav>
-  <div>© 2027</div>
-</footer>
-</body>
+          <section class="cs-sec" id="specs">
+            <div class="cs-rule" aria-hidden="true"></div>
+            <h2>What TRACE is made of</h2>
+            <ul class="cs-specs">
+              <li><strong>Frontend.</strong> Vue 3.5, Vite, TypeScript in strict mode, Pinia, vue-router, Tailwind 4, no component library. Three layers: a pure TypeScript domain, stores that can run on mock data or the live API, and views. The workspace refreshes when the window regains focus.</li>
+              <li><strong>Backend.</strong> Laravel routes under api/v1/race on SURI's API, guarded by Sanctum plus a TRACE-only token ability. Workspace tables for tasks, notes, comments, files, events and read state; budget, procurement, disbursement and payroll endpoints reuse SURI's services, the managed-project middleware and the shared audit log.</li>
+              <li><strong>Tests and CI.</strong> Frontend: 15 Vitest files with about 94 cases and 4 Playwright specs against a mocked API, run on every push and pull request. Backend: 10 feature test files with about 106 cases covering tasks, documents, budget lines, procurement, tranches, payroll, the workspace and mobile sign-in.</li>
+              <li><strong>Deployment.</strong> A Cloudflare Worker serving the built static assets with single-page fallback, on a staging test build today. A mobile companion (Expo, React Native) is scaffolded with its own PKCE sign-in.</li>
+              <li><strong>Not yet.</strong> No email notifications, no AI features, no production deployment. Those are the open items, and the site will say so until they ship.</li>
+            </ul>
+          </section>
+
+          <section class="cs-sec" id="status">
+            <div class="cs-rule" aria-hidden="true"></div>
+            <h2>Where TRACE stands</h2>
+            <p>In active development since July 2026, with a staging build in use for testing. SURI handlers and research assistants are the first users; the data model is being extracted from how the office already runs projects rather than designed in the abstract.</p>
+            <p class="cs-note"><strong>Written by</strong> Ruther Bergonia, Software Systems Architect &amp; Senior Full-Stack Engineer, Metro Manila. TRACE is my ongoing work alongside SURI for the UP Manila research office. <a href="/about-ruther-bergonia/">More about me</a>.</p>
+            <h3>Related case studies</h3>
+            <div class="cs-related">
+              <a href="/work/suri-research-information-system/"><div class="cs-related-in"><span>SURI: a research information system for UP Manila</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></div></a>
+              <a href="/work/aria-controlled-response-ai/"><div class="cs-related-in"><span>ARIA: a controlled-response AI assistant for research inquiries</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></div></a>
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <section class="m3-talk">
+        <div class="m3-end">
+          <i class="end-orb" aria-hidden="true"></i>
+          <i class="end-orb" aria-hidden="true"></i>
+          <i class="end-orb" aria-hidden="true"></i>
+          <div class="end-in">
+            <h2>Have a system worth building properly?</h2>
+            <p>Tell me what you're building and what's getting in the way. I'll come back with an honest read on whether I'm the right fit, and how I'd approach it. Replies within one business day.</p>
+            <div class="btn-row">
+              <a class="btn primary" href="mailto:ruther.bergonia@gmail.com">ruther.bergonia@gmail.com</a>
+              <a class="btn" href="https://www.linkedin.com/in/ruther-bergonia-a9959813a/" rel="noopener">LinkedIn</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <div><strong>Ruther Bergonia</strong> · Systems architect · Metro Manila</div>
+      <nav><a href="/">Home</a><a href="/work/">Work</a><a href="/services/">Services</a><a href="/about-ruther-bergonia/">About</a><a href="/contact/">Contact</a><a href="/assets/ruther-bergonia-resume.pdf" target="_blank" rel="noopener">CV</a><a href="https://github.com/rockyru" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/ruther-bergonia-a9959813a/" rel="noopener">LinkedIn</a></nav>
+      <div>© 2027</div>
+    </footer>
+  </body>
 </html>

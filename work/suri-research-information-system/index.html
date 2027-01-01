@@ -2,91 +2,52 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1.0"
-    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>SURI: A Research Information System for UP Manila</title>
     <meta
       name="description"
       content="Case study: SURI, a Laravel and Vue research information system at UP Manila. 50+ users, one record of every project, and reports in seconds instead of days."
     />
-    <meta
-      name="author"
-      content="Ruther Bergonia"
-    />
-    <meta
-      name="robots"
-      content="index, follow, max-image-preview:large"
-    />
-    <link
-      rel="canonical"
-      href="https://rmbergonia.com/work/suri-research-information-system/"
-    />
+    <meta name="author" content="Ruther Bergonia" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://rmbergonia.com/work/suri-research-information-system/" />
 
     <!-- Open Graph -->
-    <meta
-      property="og:type"
-      content="article"
-    />
-    <meta
-      property="og:site_name"
-      content="Ruther Bergonia"
-    />
-    <meta
-      property="og:locale"
-      content="en_US"
-    />
-    <meta
-      property="og:url"
-      content="https://rmbergonia.com/work/suri-research-information-system/"
-    />
-    <meta
-      property="og:title"
-      content="SURI Case Study: Building a Research Information System for UP Manila"
-    />
-    <meta
-      property="og:description"
-      content="An API-first Laravel and Vue platform unifying research registration, document management, reporting, and approval workflows — 50+ users, reporting in seconds."
-    />
-    <meta
-      property="og:image"
-      content="https://rmbergonia.com/images/suri-dashboard.png"
-    />
-    <meta
-      property="og:image:alt"
-      content="SURI research information system dashboard"
-    />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Ruther Bergonia" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:url" content="https://rmbergonia.com/work/suri-research-information-system/" />
+    <meta property="og:title" content="SURI Case Study: Building a Research Information System for UP Manila" />
+    <meta property="og:description" content="An API-first Laravel and Vue platform unifying research registration, document management, reporting, and approval workflows — 50+ users, reporting in seconds." />
+    <meta property="og:image" content="https://rmbergonia.com/images/suri-dashboard.png" />
+    <meta property="og:image:alt" content="SURI research information system dashboard" />
 
     <!-- Twitter / X -->
-    <meta
-      name="twitter:card"
-      content="summary_large_image"
-    />
-    <meta
-      name="twitter:title"
-      content="SURI Case Study: Building a Research Information System for UP Manila"
-    />
-    <meta
-      name="twitter:description"
-      content="An API-first Laravel and Vue platform unifying research registration, document management, reporting, and approval workflows — 50+ users, reporting in seconds."
-    />
-    <meta
-      name="twitter:image"
-      content="https://rmbergonia.com/images/suri-dashboard.png"
-    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="SURI Case Study: Building a Research Information System for UP Manila" />
+    <meta name="twitter:description" content="An API-first Laravel and Vue platform unifying research registration, document management, reporting, and approval workflows — 50+ users, reporting in seconds." />
+    <meta name="twitter:image" content="https://rmbergonia.com/images/suri-dashboard.png" />
 
-    <link
-      rel="icon"
-      href="/assets/rmb-mark.svg"
-      type="image/svg+xml"
-    />
-  <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="/assets/site.css?v=20270101" />
-    <link rel="stylesheet" href="/assets/nav.css?v=20270101" />
-    <link rel="stylesheet" href="/assets/chat.css?v=20270101" />
-    <script defer src="/assets/rubot.js?v=20270101"></script>
-    <script defer src="/assets/nav.js?v=20270101"></script>
+    <link rel="icon" href="/assets/rmb-mark.svg" type="image/svg+xml" />
+    <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/assets/site.css?v=20270101b" />
+    <link rel="stylesheet" href="/assets/nav.css?v=20270101b" />
+    <link rel="stylesheet" href="/assets/chat.css?v=20270101b" />
+    <link rel="stylesheet" href="/assets/motion.css?v=20270101b" />
+    <script>
+      document.documentElement.classList.add('js');
+      if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        const c = document.documentElement.classList;
+        c.add('live');
+        setTimeout(() => c.contains('ready') || c.remove('live'), 4000);
+      }
+    </script>
+    <script defer src="/assets/vendor/gsap.min.js"></script>
+    <script defer src="/assets/vendor/ScrollTrigger.min.js"></script>
+    <script defer src="/assets/vendor/lenis.min.js"></script>
+    <script defer src="/assets/motion.js?v=20270101b"></script>
+    <script defer src="/assets/rubot.js?v=20270101b"></script>
+    <script defer src="/assets/nav.js?v=20270101b"></script>
 
     <script type="application/ld+json">
 {
@@ -158,104 +119,158 @@
 }
     </script>
   </head>
-  <body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="topbar">
-  <a class="brand" href="/"><svg viewBox="0 0 160 160" fill="currentColor" aria-hidden="true"><path d="M147.22,124.99l.2,22.96-67.4.05-.3-38.21c-5.07,20.91-20.84,36.39-42.43,38-8.19.61-16.08.05-24.72.14l.47-91.57c.12-23.5,19.87-43.14,43.16-43.97,16.52-.59,31.84-.62,48.27.03,23.3.91,41.54,20.86,42.74,43.68.44,8.32.15,15.7.14,24.03l-38.03.34c21.38,4.78,37.72,22.19,37.91,44.54ZM93.69,100.97c4.42-.69,7.11-4.16,6.97-8.38l.05-33.99-33.37.2c-4.77-.18-7.94,3.21-8.36,7.83l.03,34.22,34.68.12Z"/></svg><div><div class="name">Ruther Bergonia</div><div class="sub muted">Systems architect · Manila</div></div></a>
-  <nav class="site" aria-label="Main"><a href="/#products">Products</a><a href="/work/">Work</a><a href="/about-ruther-bergonia/">About</a><a href="/contact/">Contact</a></nav>
-  <div class="right">
-    <a class="btn" href="/#ask">Ask Ru Bot</a>
-    <a class="btn primary" href="mailto:ruther.bergonia@gmail.com">Email me</a>
-  </div>
-</header>
-<main class="page" id="main">
-<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/work/">Work</a><span>/</span><span>SURI</span></nav>
-<p class="eyebrow">Case study · Research information system</p>
-<h1>One platform for university research.</h1>
-<p class="lead">SURI (System for UPM Research Intelligence) is an API-first Laravel and Vue.js platform at the University of the Philippines Manila that unifies research registration, document management, reporting, and approval workflows, serving 50+ users and replacing manual spreadsheet compilation with reporting that runs in seconds.</p>
-<div class="pill-row"><span class="pill">Laravel</span><span class="pill">Vue.js</span><span class="pill">MySQL</span><span class="pill">REST API</span><span class="pill">RBAC</span></div>
-<div class="stat-row four">
-  <div class="stat sm"><b>Lead Engineer / Systems Architect</b><span>Role</span></div>
-  <div class="stat sm"><b>RGAO · UP Manila</b><span>Client</span></div>
-  <div class="stat sm"><b>Laravel / Vue.js / MySQL</b><span>Stack</span></div>
-  <div class="stat sm"><b>In production · 2025</b><span>Status</span></div>
-</div>
-<figure><img width="1800" height="1133" src="/images/suri-screen-dashboard.webp" alt="SURI dashboard: research records, budgets and reports in one view"><figcaption>SURI dashboard</figcaption></figure>
+  <body class="m3-page">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="topbar">
+      <a class="brand" href="/"><svg viewBox="0 0 160 160" fill="currentColor" aria-hidden="true"><path d="M147.22,124.99l.2,22.96-67.4.05-.3-38.21c-5.07,20.91-20.84,36.39-42.43,38-8.19.61-16.08.05-24.72.14l.47-91.57c.12-23.5,19.87-43.14,43.16-43.97,16.52-.59,31.84-.62,48.27.03,23.3.91,41.54,20.86,42.74,43.68.44,8.32.15,15.7.14,24.03l-38.03.34c21.38,4.78,37.72,22.19,37.91,44.54ZM93.69,100.97c4.42-.69,7.11-4.16,6.97-8.38l.05-33.99-33.37.2c-4.77-.18-7.94,3.21-8.36,7.83l.03,34.22,34.68.12Z"/></svg><div><div class="name">Ruther Bergonia</div><div class="sub muted">Systems architect · Manila</div></div></a>
+      <nav class="site" aria-label="Main"><a href="/#products">Products</a><a href="/work/" aria-current="page">Work</a><a href="/services/">Services</a><a href="/about-ruther-bergonia/">About</a><a href="/contact/">Contact</a></nav>
+      <div class="right">
+        <a class="btn primary" href="/contact/">Get in touch</a>
+      </div>
+    </header>
+    <div class="read-progress" aria-hidden="true"><span></span></div>
 
-<section class="section">
-  <h2 class="num">The problem SURI solves</h2>
-  <p>Research administration at a university generates a constant stream of registrations, documents, approvals, and reports. Before SURI, these workflows at the Research Grants Administration Office (RGAO) ran by hand, compiled manually across spreadsheets and disconnected tools, across multiple offices, each with its own permissions and its own idea of what a "project" means.</p>
-  <p>Manual compilation doesn't just cost time. It fragments the record of the university's research activity, makes reporting a recurring project instead of a query, and leaves approval workflows without a single system of record.</p>
-</section>
+    <main class="page" id="main">
+      <div class="m3-hero">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/work/">Work</a><span>/</span><span>SURI</span></nav>
+        <h1>One platform for <em>university research.</em></h1>
+        <p class="lead">SURI (System for UPM Research Intelligence) is an API-first Laravel and Vue.js platform at the University of the Philippines Manila that unifies research registration, document management, reporting, and approval workflows, serving 50+ users and replacing manual spreadsheet compilation with reporting that runs in seconds.</p>
+        <div class="pill-row"><span class="pill">Laravel</span><span class="pill">Vue.js</span><span class="pill">MySQL</span><span class="pill">REST API</span><span class="pill">RBAC</span></div>
+        <div class="m3-facts">
+          <div class="m3-fact meta"><b>Lead Engineer / Systems Architect</b><span>Role</span></div>
+          <div class="m3-fact meta"><b>RGAO · UP Manila</b><span>Client</span></div>
+          <div class="m3-fact meta"><b>Laravel / Vue.js / MySQL</b><span>Stack</span></div>
+          <div class="m3-fact meta"><b>In production · 2025</b><span>Status</span></div>
+        </div>
+      </div>
 
-<section class="section">
-  <h2 class="num">What SURI does</h2>
-  <p>SURI consolidates the research lifecycle into one platform serving 50+ users across multiple offices.</p>
-  <div class="grid2">
-    <div class="box"><div class="k">01</div><h3>Research registration</h3><p>Final registration, management, and funding records for university research.</p></div>
-    <div class="box"><div class="k">02</div><h3>Document management</h3><p>Research documents handled inside the platform instead of scattered files.</p></div>
-    <div class="box"><div class="k">03</div><h3>Approval workflows</h3><p>Workflows that previously ran by hand, tracked and automated end to end.</p></div>
-    <div class="box"><div class="k">04</div><h3>Reporting</h3><p>Reports that once required manual spreadsheet compilation now run in seconds.</p></div>
-  </div>
-  <div class="grid2">
-    <figure style="margin:0"><img width="1600" height="986" src="/images/suri-screen-budget.webp" alt="SURI budget tracking screen" loading="lazy"><figcaption>Budget tracking</figcaption></figure>
-    <figure style="margin:0"><img width="1600" height="1006" src="/images/suri-screen-reports.webp" alt="SURI reports screen" loading="lazy"><figcaption>Reports in seconds</figcaption></figure>
-  </div>
-</section>
+      <div class="m3-stage-wrap">
+        <div class="m3-stage" data-tint="blue">
+          <i class="stage-orb a" aria-hidden="true"></i>
+          <i class="stage-orb b" aria-hidden="true"></i>
+          <i class="stage-orb c" aria-hidden="true"></i>
+          <figure class="m3-fig m3-stage-body">
+            <div class="m3-parallax">
+              <div class="m3-frame">
+                <img width="1800" height="1133" src="/images/suri-screen-dashboard.webp" alt="SURI dashboard: research records, budgets and reports in one view" />
+              </div>
+            </div>
+            <figcaption>SURI dashboard · unified research records, budgets, and reporting</figcaption>
+          </figure>
+        </div>
+      </div>
 
-<section class="section">
-  <h2 class="num">How SURI is designed</h2>
-  <p>SURI is built API-first on Laravel with a Vue.js frontend and a MySQL database. The API-first decision matters because SURI does not live alone: it is designed to join a broader ecosystem of research systems, with authentication and role-based access control treated as architecture, not features.</p>
-  <p>The next step of that work is <a href="/work/race-platform-orchestration/">TRACE</a>, the research-team workspace in development on the same API and records, and <a href="/work/aria-controlled-response-ai/">ARIA</a>, the assistant that answers from the office's approved content. Both reuse SURI's authentication, services and audit trail instead of building their own.</p>
-</section>
+      <div class="cs-layout">
+        <nav class="cs-toc" aria-label="On this page">
+          <a href="#problem">The problem</a>
+          <a href="#features">What SURI does</a>
+          <a href="#design">How it's designed</a>
+          <a href="#deployment">Deployment</a>
+          <a href="#specs">What it's made of</a>
+          <a href="#results">What changed</a>
+        </nav>
 
-<section class="section">
-  <h2 class="num">How SURI is deployed and run</h2>
-  <p>I lead SURI's architecture and development and own it through production: deployments, production database architecture, and release management. The platform runs live for the university's research administration. This is operated software, not a prototype.</p>
-</section>
+        <div class="cs-article">
+          <section class="cs-sec" id="problem">
+            <div class="cs-rule" aria-hidden="true"></div>
+            <h2>The problem SURI solves</h2>
+            <p>Research administration at a university generates a constant stream of registrations, documents, approvals, and reports. Before SURI, these workflows at the Research Grants Administration Office (RGAO) ran by hand, compiled manually across spreadsheets and disconnected tools, across multiple offices, each with its own permissions and its own idea of what a "project" means.</p>
+            <p>Manual compilation doesn't just cost time. It fragments the record of the university's research activity, makes reporting a recurring project instead of a query, and leaves approval workflows without a single system of record.</p>
+          </section>
 
-<section class="section">
-  <h2 class="num">What SURI is made of</h2>
-  <p>For engineers and technical recruiters: what SURI is made of, as of 2026.</p>
-  <ul>
-    <li><strong>Stack.</strong> PHP 8.4 and Laravel 12 on MySQL 8, with a Vue 3, Vite and TypeScript single-page app (Pinia, vue-router, Tailwind). Study titles and objectives are encrypted at rest with Laravel's encrypted casts.</li>
-    <li><strong>Sign-in.</strong> Google OAuth through Socialite, then a Sanctum cookie session for the SPA. University accounts are admitted by domain, outside accounts by approved invitation, and an account with no role or permission is turned away on every request. The mobile flow uses a one-time code with PKCE exchanged for ability-scoped bearer tokens that expire after 24 hours.</li>
-    <li><strong>Access control.</strong> spatie/laravel-permission with roles for super admin, admin, executive, project handler, encoder, researcher, research assistant and unit viewer, and 38 named permissions enforced as route middleware. Unit viewers see one college or institute only, and the scope fails closed when no unit is set.</li>
-    <li><strong>Domain model.</strong> About 170 Eloquent models and 250+ migrations. A research registration carries a temporary reference until approval mints the permanent one; status columns cover pending, approved and rejected with reconsideration, and change requests add superseded. Around it: budget versions and fund tranches, purchase requests and orders, document tracking, contract review, help desk, publications and presentations.</li>
-    <li><strong>Approval as one transaction.</strong> Approving a registration locks the row, mints the reference number, stamps the registration and certificate dates, writes an audit diff, generates the certificate PDF and queues the email only after commit.</li>
-    <li><strong>Audit trail.</strong> Every write goes through a helper that records actor, action, table, record, a JSON diff, IP, user agent and URL, and never throws. Validation errors, 404s and unhandled exceptions land in an error-log table.</li>
-    <li><strong>Reporting.</strong> An analytics hub with eight sections cached for five minutes per filter set, seven prebuilt reports, model-written custom reports grounded in a query tool, and exports to XLSX and CSV (OpenSpout), PDF (dompdf) and DOCX (PhpWord). Monthly, quarterly and annual reports run on a schedule and downloads are logged.</li>
-    <li><strong>Workflow automations.</strong> A staff member describes a rule in plain English; a model compiles it into a rule graph at authoring time; a person reviews and arms it; deterministic PHP runs it from model observers. Automations can never delete, approve or reject.</li>
-    <li><strong>API.</strong> Versioned routes under api/v1 (32 route files), FormRequest validation, one error envelope, named rate limiters per feature, and shared-secret or HMAC middleware for server-to-server integrations such as the AWTOR sync, Google Apps Script bridges and help-desk intake.</li>
-    <li><strong>Quality and delivery.</strong> Pest, with 176 test files and about 1,500 test cases. GitHub Actions runs the suite against MySQL 8, then a self-hosted runner deploys: main to production, develop to staging. Scheduled jobs drain the queue, back up the database weekly, run health checks every five minutes and enforce data retention.</li>
-  </ul>
-</section>
+          <section class="cs-sec" id="features">
+            <div class="cs-rule" aria-hidden="true"></div>
+            <h2>What SURI does</h2>
+            <p>SURI consolidates the research lifecycle into one platform serving 50+ users across multiple offices.</p>
+            <div class="cs-grid2">
+              <div class="cs-box"><div class="k">01</div><h3>Research registration</h3><p>Final registration, management, and funding records for university research.</p></div>
+              <div class="cs-box"><div class="k">02</div><h3>Document management</h3><p>Research documents handled inside the platform instead of scattered files.</p></div>
+              <div class="cs-box"><div class="k">03</div><h3>Approval workflows</h3><p>Workflows that previously ran by hand, tracked and automated end to end.</p></div>
+              <div class="cs-box"><div class="k">04</div><h3>Reporting</h3><p>Reports that once required manual spreadsheet compilation now run in seconds.</p></div>
+            </div>
+            <div class="cs-shot-grid">
+              <figure>
+                <div class="m3-frame"><img width="1600" height="986" src="/images/suri-screen-budget.webp" alt="SURI budget tracking screen" loading="lazy" /></div>
+                <figcaption>Budget tracking</figcaption>
+              </figure>
+              <figure>
+                <div class="m3-frame"><img width="1600" height="1006" src="/images/suri-screen-reports.webp" alt="SURI reports screen" loading="lazy" /></div>
+                <figcaption>Reports in seconds</figcaption>
+              </figure>
+            </div>
+          </section>
 
-<section class="section">
-  <h2 class="num">What changed after SURI</h2>
-  <div class="stat-row">
-    <div class="stat"><b>API-first</b><span>Laravel 12 + Vue 3</span></div>
-    <div class="stat"><b>50+</b><span>active users</span></div>
-    <div class="stat"><b>Seconds</b><span>reporting, down from days</span></div>
-  </div>
-  <p>One platform now serves 50+ users, unifying registration, document management, reporting, and approval workflows that previously ran by hand.</p>
-  <p class="note"><strong>Written by</strong> Ruther Bergonia, Software Systems Architect &amp; Senior Full-Stack Engineer, Metro Manila. I architected and built SURI end to end. <a href="/about-ruther-bergonia/">More about me</a>.</p>
-  <h3>Related case studies</h3>
-  <div class="related"><a href="/work/aria-controlled-response-ai/"><span>ARIA: a controlled-response AI assistant for research inquiries</span><span>→</span></a><a href="/work/race-platform-orchestration/"><span>TRACE: a collaboration workspace for research teams</span><span>→</span></a></div>
-</section>
+          <section class="cs-sec" id="design">
+            <div class="cs-rule" aria-hidden="true"></div>
+            <h2>How SURI is designed</h2>
+            <p>SURI is built API-first on Laravel with a Vue.js frontend and a MySQL database. The API-first decision matters because SURI does not live alone: it is designed to join a broader ecosystem of research systems, with authentication and role-based access control treated as architecture, not features.</p>
+            <p>The next step of that work is <a href="/work/race-platform-orchestration/">TRACE</a>, the research-team workspace in development on the same API and records, and <a href="/work/aria-controlled-response-ai/">ARIA</a>, the assistant that answers from the office's approved content. Both reuse SURI's authentication, services and audit trail instead of building their own.</p>
+          </section>
 
-<div class="cta">
-  <p class="eyebrow">Start here</p>
-  <h2>Have a system worth building properly?</h2>
-  <p>Tell me what you're building and what's getting in the way. I'll come back with an honest read on whether I'm the right fit, and how I'd approach it. Replies within one business day.</p>
-  <div class="btn-row"><a class="btn primary" href="mailto:ruther.bergonia@gmail.com">ruther.bergonia@gmail.com</a><a class="btn" href="https://www.linkedin.com/in/ruther-bergonia-a9959813a/" rel="noopener">LinkedIn</a></div>
-</div>
+          <section class="cs-sec" id="deployment">
+            <div class="cs-rule" aria-hidden="true"></div>
+            <h2>How SURI is deployed and run</h2>
+            <p>I lead SURI's architecture and development and own it through production: deployments, production database architecture, and release management. The platform runs live for the university's research administration. This is operated software, not a prototype.</p>
+          </section>
 
-</main>
-<footer class="foot">
-  <div><strong>Ruther Bergonia</strong> · Systems architect · Metro Manila</div>
-  <nav><a href="/">Home</a><a href="/work/">Work</a><a href="/services/">Services</a><a href="/about-ruther-bergonia/">About</a><a href="/contact/">Contact</a><a href="/assets/ruther-bergonia-resume.pdf" target="_blank" rel="noopener">CV</a><a href="https://github.com/rockyru" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/ruther-bergonia-a9959813a/" rel="noopener">LinkedIn</a></nav>
-  <div>© 2027</div>
-</footer>
-</body>
+          <section class="cs-sec" id="specs">
+            <div class="cs-rule" aria-hidden="true"></div>
+            <h2>What SURI is made of</h2>
+            <p>For engineers and technical recruiters: what SURI is made of, as of 2026.</p>
+            <ul class="cs-specs">
+              <li><strong>Stack.</strong> PHP 8.4 and Laravel 12 on MySQL 8, with a Vue 3, Vite and TypeScript single-page app (Pinia, vue-router, Tailwind). Study titles and objectives are encrypted at rest with Laravel's encrypted casts.</li>
+              <li><strong>Sign-in.</strong> Google OAuth through Socialite, then a Sanctum cookie session for the SPA. University accounts are admitted by domain, outside accounts by approved invitation, and an account with no role or permission is turned away on every request. The mobile flow uses a one-time code with PKCE exchanged for ability-scoped bearer tokens that expire after 24 hours.</li>
+              <li><strong>Access control.</strong> spatie/laravel-permission with roles for super admin, admin, executive, project handler, encoder, researcher, research assistant and unit viewer, and 38 named permissions enforced as route middleware. Unit viewers see one college or institute only, and the scope fails closed when no unit is set.</li>
+              <li><strong>Domain model.</strong> About 170 Eloquent models and 250+ migrations. A research registration carries a temporary reference until approval mints the permanent one; status columns cover pending, approved and rejected with reconsideration, and change requests add superseded. Around it: budget versions and fund tranches, purchase requests and orders, document tracking, contract review, help desk, publications and presentations.</li>
+              <li><strong>Approval as one transaction.</strong> Approving a registration locks the row, mints the reference number, stamps the registration and certificate dates, writes an audit diff, generates the certificate PDF and queues the email only after commit.</li>
+              <li><strong>Audit trail.</strong> Every write goes through a helper that records actor, action, table, record, a JSON diff, IP, user agent and URL, and never throws. Validation errors, 404s and unhandled exceptions land in an error-log table.</li>
+              <li><strong>Reporting.</strong> An analytics hub with eight sections cached for five minutes per filter set, seven prebuilt reports, model-written custom reports grounded in a query tool, and exports to XLSX and CSV (OpenSpout), PDF (dompdf) and DOCX (PhpWord). Monthly, quarterly and annual reports run on a schedule and downloads are logged.</li>
+              <li><strong>Workflow automations.</strong> A staff member describes a rule in plain English; a model compiles it into a rule graph at authoring time; a person reviews and arms it; deterministic PHP runs it from model observers. Automations can never delete, approve or reject.</li>
+              <li><strong>API.</strong> Versioned routes under api/v1 (32 route files), FormRequest validation, one error envelope, named rate limiters per feature, and shared-secret or HMAC middleware for server-to-server integrations such as the AWTOR sync, Google Apps Script bridges and help-desk intake.</li>
+              <li><strong>Quality and delivery.</strong> Pest, with 176 test files and about 1,500 test cases. GitHub Actions runs the suite against MySQL 8, then a self-hosted runner deploys: main to production, develop to staging. Scheduled jobs drain the queue, back up the database weekly, run health checks every five minutes and enforce data retention.</li>
+            </ul>
+          </section>
+
+          <section class="cs-sec" id="results">
+            <div class="cs-rule" aria-hidden="true"></div>
+            <h2>What changed after SURI</h2>
+            <div class="cs-metrics">
+              <div class="cs-metric"><b>API-first</b><span>Laravel 12 + Vue 3</span></div>
+              <div class="cs-metric"><b data-count="50" data-suffix="+">50+</b><span>active users</span></div>
+              <div class="cs-metric"><b>Seconds</b><span>reporting, down from days</span></div>
+            </div>
+            <p>One platform now serves 50+ users, unifying registration, document management, reporting, and approval workflows that previously ran by hand.</p>
+            <p class="cs-note"><strong>Written by</strong> Ruther Bergonia, Software Systems Architect &amp; Senior Full-Stack Engineer, Metro Manila. I architected and built SURI end to end. <a href="/about-ruther-bergonia/">More about me</a>.</p>
+            <h3>Related case studies</h3>
+            <div class="cs-related">
+              <a href="/work/aria-controlled-response-ai/"><div class="cs-related-in"><span>ARIA: a controlled-response AI assistant for research inquiries</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></div></a>
+              <a href="/work/race-platform-orchestration/"><div class="cs-related-in"><span>TRACE: a collaboration workspace for research teams</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></div></a>
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <section class="m3-talk">
+        <div class="m3-end">
+          <i class="end-orb" aria-hidden="true"></i>
+          <i class="end-orb" aria-hidden="true"></i>
+          <i class="end-orb" aria-hidden="true"></i>
+          <div class="end-in">
+            <h2>Have a system worth building properly?</h2>
+            <p>Tell me what you're building and what's getting in the way. I'll come back with an honest read on whether I'm the right fit, and how I'd approach it. Replies within one business day.</p>
+            <div class="btn-row">
+              <a class="btn primary" href="mailto:ruther.bergonia@gmail.com">ruther.bergonia@gmail.com</a>
+              <a class="btn" href="https://www.linkedin.com/in/ruther-bergonia-a9959813a/" rel="noopener">LinkedIn</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <div><strong>Ruther Bergonia</strong> · Systems architect · Metro Manila</div>
+      <nav><a href="/">Home</a><a href="/work/">Work</a><a href="/services/">Services</a><a href="/about-ruther-bergonia/">About</a><a href="/contact/">Contact</a><a href="/assets/ruther-bergonia-resume.pdf" target="_blank" rel="noopener">CV</a><a href="https://github.com/rockyru" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/ruther-bergonia-a9959813a/" rel="noopener">LinkedIn</a></nav>
+      <div>© 2027</div>
+    </footer>
+  </body>
 </html>

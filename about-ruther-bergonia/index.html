@@ -28,12 +28,25 @@
     <meta name="twitter:image" content="https://rmbergonia.com/images/og-default.png" />
 
     <link rel="icon" href="/assets/rmb-mark.svg" type="image/svg+xml" />
-  <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="/assets/site.css?v=20270101" />
-    <link rel="stylesheet" href="/assets/nav.css?v=20270101" />
-    <link rel="stylesheet" href="/assets/chat.css?v=20270101" />
-    <script defer src="/assets/rubot.js?v=20270101"></script>
-    <script defer src="/assets/nav.js?v=20270101"></script>
+    <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/assets/site.css?v=20270101b" />
+    <link rel="stylesheet" href="/assets/nav.css?v=20270101b" />
+    <link rel="stylesheet" href="/assets/chat.css?v=20270101b" />
+    <link rel="stylesheet" href="/assets/about.css?v=20270101b" />
+    <script>
+      document.documentElement.classList.add('js');
+      if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        const c = document.documentElement.classList;
+        c.add('live');
+        setTimeout(() => c.contains('ready') || c.remove('live'), 4000);
+      }
+    </script>
+    <script defer src="/assets/vendor/gsap.min.js"></script>
+    <script defer src="/assets/vendor/ScrollTrigger.min.js"></script>
+    <script defer src="/assets/vendor/lenis.min.js"></script>
+    <script defer src="/assets/about.js?v=20270101b"></script>
+    <script defer src="/assets/rubot.js?v=20270101b"></script>
+    <script defer src="/assets/nav.js?v=20270101b"></script>
 
     <script type="application/ld+json">
 {
@@ -171,91 +184,375 @@
 }
     </script>
   </head>
-  <body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="topbar">
-  <a class="brand" href="/"><svg viewBox="0 0 160 160" fill="currentColor" aria-hidden="true"><path d="M147.22,124.99l.2,22.96-67.4.05-.3-38.21c-5.07,20.91-20.84,36.39-42.43,38-8.19.61-16.08.05-24.72.14l.47-91.57c.12-23.5,19.87-43.14,43.16-43.97,16.52-.59,31.84-.62,48.27.03,23.3.91,41.54,20.86,42.74,43.68.44,8.32.15,15.7.14,24.03l-38.03.34c21.38,4.78,37.72,22.19,37.91,44.54ZM93.69,100.97c4.42-.69,7.11-4.16,6.97-8.38l.05-33.99-33.37.2c-4.77-.18-7.94,3.21-8.36,7.83l.03,34.22,34.68.12Z"/></svg><div><div class="name">Ruther Bergonia</div><div class="sub muted">Systems architect · Manila</div></div></a>
-  <nav class="site" aria-label="Main"><a href="/#products">Products</a><a href="/work/">Work</a><a href="/about-ruther-bergonia/">About</a><a href="/contact/">Contact</a></nav>
-  <div class="right">
-    <a class="btn" href="/#ask">Ask Ru Bot</a>
-    <a class="btn primary" href="mailto:ruther.bergonia@gmail.com">Email me</a>
-  </div>
-</header>
-<main class="page" id="main">
-<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><span>About</span></nav>
-<p class="eyebrow">About</p>
-<h1>One engineer. End to end.</h1>
-<p class="lead">I'm Ruther Bergonia, a software systems architect and senior full-stack engineer in Metro Manila. I take systems from the first schema to the running server.</p>
-<div class="stat-row">
-  <div class="stat"><b>9+</b><span>years experience</span></div>
-  <div class="stat"><b>Metro Manila</b><span>Philippines · GMT+8</span></div>
-  <div class="stat"><b>Always open</b><span>for new projects</span></div>
-</div>
+  <body class="about-page">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="topbar">
+      <a class="brand" href="/"><svg viewBox="0 0 160 160" fill="currentColor" aria-hidden="true"><path d="M147.22,124.99l.2,22.96-67.4.05-.3-38.21c-5.07,20.91-20.84,36.39-42.43,38-8.19.61-16.08.05-24.72.14l.47-91.57c.12-23.5,19.87-43.14,43.16-43.97,16.52-.59,31.84-.62,48.27.03,23.3.91,41.54,20.86,42.74,43.68.44,8.32.15,15.7.14,24.03l-38.03.34c21.38,4.78,37.72,22.19,37.91,44.54ZM93.69,100.97c4.42-.69,7.11-4.16,6.97-8.38l.05-33.99-33.37.2c-4.77-.18-7.94,3.21-8.36,7.83l.03,34.22,34.68.12Z"/></svg><div><div class="name">Ruther Bergonia</div><div class="sub muted">Systems architect · Manila</div></div></a>
+      <nav class="site" aria-label="Main"><a href="/#products">Products</a><a href="/work/">Work</a><a href="/services/">Services</a><a href="/about-ruther-bergonia/" aria-current="page">About</a><a href="/contact/">Contact</a></nav>
+      <div class="right">
+        <a class="btn primary" href="/contact/">Get in touch</a>
+      </div>
+    </header>
+    <div class="read-progress" aria-hidden="true"><span></span></div>
 
-<section class="section">
-  <h2 class="num">What I do</h2>
-  <div class="grid2">
-    <div class="box"><h3>Systems architecture</h3><p>API-first service design, cross-system authentication, database architecture, and platforms that share one set of records, like <a href="/work/race-platform-orchestration/">TRACE</a>, the research-team workspace built on SURI's API at UP Manila.</p></div>
-    <div class="box"><h3>Full-stack development</h3><p>Laravel and PHP backends with Vue, React, and Next.js frontends, proven in <a href="/work/suri-research-information-system/">SURI</a>, a Laravel + Vue platform managing 15,000+ research records for 50+ users.</p></div>
-    <div class="box"><h3>AI integration</h3><p>Controlled-response assistants built on approved sources with human handoff, the approach behind <a href="/work/aria-controlled-response-ai/">ARIA</a> and the exam reviewer Alamat. AI should reduce operational risk, not add it.</p></div>
-    <div class="box"><h3>Infrastructure</h3><p>Docker, Linux, and Nginx administration, VPS deployment, release management, and production database architecture for systems an office depends on daily.</p></div>
-  </div>
-</section>
+    <main class="page" id="main">
+      <!-- Hero + Pinned Google Design Architecture Stage -->
+      <div class="about-run">
+        <div class="about-stage">
+          <div class="about-hero">
+            <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><span>About</span></nav>
+            <h1>One engineer. <em>End to end.</em></h1>
+            <p class="lead">I'm Ruther Bergonia, a software systems architect and senior full-stack engineer in Metro Manila. I take systems from the first schema to the running server.</p>
+            <div class="hero-facts" aria-label="At a glance">
+              <div class="hero-fact"><b>9+</b><span>years experience</span></div>
+              <div class="hero-fact"><b>Metro Manila</b><span>Philippines · GMT+8</span></div>
+              <div class="hero-fact"><b>Always open</b><span>for new projects</span></div>
+            </div>
+            <div class="btn-row">
+              <a class="btn primary" href="/assets/ruther-bergonia-resume.pdf" target="_blank" rel="noopener">Download resume (PDF)</a>
+              <a class="btn" href="#history">Explore timeline</a>
+            </div>
+          </div>
 
-<section class="section">
-  <h2 class="num">Where I've worked</h2>
-  <div class="timeline">
-    <div class="tl"><div class="y">2026 — now</div><div class="r">Senior Software Developer &amp; Digital Technology Manager · 24/7 Fleet Services</div><div class="o">Remote contract since October 2026. I lead architecture and development of PULSE, a fleet operations platform connecting dispatch, service orders, shop operations, invoicing and CRM, and PULSE Studio, an AI website builder.</div></div>
-    <div class="tl"><div class="y">2025 — now</div><div class="r">Systems architect · RGAO, UP Manila</div><div class="o">I lead architecture and development of SURI, the research information system of record: 50+ users, reporting that runs in seconds instead of days. I'm also building TRACE, the workspace where research teams run their projects on the same records.</div></div>
-    <div class="tl"><div class="y">2025 — now</div><div class="r">Independent contractor · SaaS architecture</div><div class="o">I'm architecting a multi-tenant SaaS platform for digital advertising catalogs, with clean tenant isolation from the schema up.</div></div>
-    <div class="tl"><div class="y">2021 — 2025</div><div class="r">Senior ICT Assistant · NGOHS, UP Manila</div><div class="o">I built and ran DRMS and GO-ARAL for the National Graduate Office for the Health Sciences: ~1,000 applicants a year, ~200 support requests a month, owning the APIs, database schema, RBAC, and reporting behind both.</div></div>
-    <div class="tl"><div class="y">2021 — 2022</div><div class="r">Full-stack developer · LMQ Tech (freelance, remote)</div><div class="o">Alongside NGOHS, I built an ELK Stack operations dashboard with ticketing and reporting for a US-based client.</div></div>
-    <div class="tl"><div class="y">2018 — 2020</div><div class="r">Crosshair Technologies Solutions Inc.</div><div class="o">A demographic-targeted advertising platform on AWS.</div></div>
-    <div class="tl"><div class="y">2015 — 2017</div><div class="r">Balibago Waterworks System, Inc.</div><div class="o">Where I started: a company site and the internal Job Order Requests Queueing application in Laravel and Vue, server and database management, and field-testing the mobile app for water meter reading and billing.</div></div>
-  </div>
-  <div class="btn-row"><a class="btn primary" href="/assets/ruther-bergonia-resume.pdf" target="_blank" rel="noopener">Download resume (PDF)</a><a class="btn" href="https://www.linkedin.com/in/ruther-bergonia-a9959813a/" rel="noopener">LinkedIn</a></div>
-</section>
+          <section class="arch-panel" data-active="0" aria-labelledby="what-i-do">
+            <i class="orb" aria-hidden="true"></i>
+            <i class="orb" aria-hidden="true"></i>
+            <i class="orb" aria-hidden="true"></i>
+            <div class="arch-inner">
+              <div class="arch-head">
+                <h2 class="arch-title" id="what-i-do">What I do</h2>
+                <div class="arch-tabs" role="tablist" aria-label="Engineering disciplines">
+                  <span class="arch-pill" aria-hidden="true"></span>
+                  <button class="arch-tab" type="button" role="tab" id="arch-tab-0" aria-selected="true" aria-controls="arch-step-0">Systems architecture</button>
+                  <button class="arch-tab" type="button" role="tab" id="arch-tab-1" aria-selected="false" aria-controls="arch-step-1" tabindex="-1">Full-stack development</button>
+                  <button class="arch-tab" type="button" role="tab" id="arch-tab-2" aria-selected="false" aria-controls="arch-step-2" tabindex="-1">AI integration</button>
+                  <button class="arch-tab" type="button" role="tab" id="arch-tab-3" aria-selected="false" aria-controls="arch-step-3" tabindex="-1">Infrastructure</button>
+                </div>
+              </div>
 
-<section class="section">
-  <h2 class="num">Products I make</h2>
-  <div class="related">
-    <a href="https://github.com/rockyru/nostd"><span>nostd: open-source desktop workspace for code, AI agents and servers</span><span aria-hidden="true">→</span></a>
-    <a href="https://dxlab.cloud/"><span>DXLAB: free developer tools, guides and interface components</span><span aria-hidden="true">→</span></a>
-    <a href="/services/"><span>Sprntr: website, booking and customer records for service businesses</span><span aria-hidden="true">→</span></a>
-    <a href="https://cntxtqry.com/"><span>CNTXTQRY: customer-service practice with an AI customer</span><span aria-hidden="true">→</span></a>
-    <a href="https://regov.app/"><span>RE:GOV: an agent that rebuilds Philippine government websites as concepts</span><span aria-hidden="true">→</span></a>
-  </div>
-</section>
+              <div class="arch-body">
+                <div class="arch-steps">
+                  <article class="arch-step is-active" id="arch-step-0" role="tabpanel" aria-labelledby="arch-tab-0">
+                    <h3>Systems architecture</h3>
+                    <p>API-first service design, cross-system authentication, database architecture, and platforms that share one set of records, like <a href="/work/race-platform-orchestration/">TRACE</a>, the research-team workspace built on SURI's API at UP Manila.</p>
+                  </article>
+                  <article class="arch-step" id="arch-step-1" role="tabpanel" aria-labelledby="arch-tab-1" aria-hidden="true">
+                    <h3>Full-stack development</h3>
+                    <p>Laravel and PHP backends with Vue, React, and Next.js frontends, proven in <a href="/work/suri-research-information-system/">SURI</a>, a Laravel + Vue platform managing 15,000+ research records for 50+ users.</p>
+                  </article>
+                  <article class="arch-step" id="arch-step-2" role="tabpanel" aria-labelledby="arch-tab-2" aria-hidden="true">
+                    <h3>AI integration</h3>
+                    <p>Controlled-response assistants built on approved sources with human handoff, the approach behind <a href="/work/aria-controlled-response-ai/">ARIA</a> and the exam reviewer Alamat. AI should reduce operational risk, not add it.</p>
+                  </article>
+                  <article class="arch-step" id="arch-step-3" role="tabpanel" aria-labelledby="arch-tab-3" aria-hidden="true">
+                    <h3>Infrastructure</h3>
+                    <p>Docker, Linux, and Nginx administration, VPS deployment, release management, and production database architecture for systems an office depends on daily.</p>
+                  </article>
+                </div>
 
-<section class="section">
-  <h2 class="num">What I work with</h2>
-  <div class="grid2">
-    <div class="box"><h3>Backend</h3><p>PHP, Laravel, FastAPI, REST API design, MySQL, relational database design, authentication &amp; authorization, role-based access control, workflow automation, reporting engines.</p></div>
-    <div class="box"><h3>Frontend</h3><p>Vue.js, React, Next.js, TypeScript, Tailwind CSS, progressive web apps, offline-first architectures, responsive, accessible interfaces.</p></div>
-    <div class="box"><h3>AI</h3><p>Claude &amp; OpenAI integration, Gemini, retrieval-augmented generation, controlled-response architectures, prompt engineering, AI-assisted workflow automation.</p></div>
-    <div class="box"><h3>Infrastructure</h3><p>Docker, Linux server administration, Nginx, VPS &amp; cloud deployment, CI/CD, release management, production database architecture. Also PostgreSQL, Redis, AWS, DigitalOcean, Cloudflare.</p></div>
-  </div>
-</section>
+                <div class="arch-visual">
+                  <!-- Shot 0: Systems architecture (TRACE connected to SURI) -->
+                  <figure class="arch-shot is-active" data-step="0" aria-hidden="false">
+                    <div class="arch-frame">
+                      <img src="/images/trace.webp" width="1200" height="709" alt="TRACE workspace showing research projects and tasks connected to SURI" />
+                    </div>
+                    <figcaption class="arch-cap">TRACE workspace · connected to SURI's API at UP Manila</figcaption>
+                  </figure>
 
-<section class="section">
-  <h2 class="num">How I build</h2>
-  <p><strong>Systems should grow instead of being rebuilt.</strong> API-first services, clean separation between platforms, and authentication designed for an ecosystem rather than a single app.</p>
-  <p><strong>Continuity is built in from the start.</strong> Documentation, version-controlled code, and reproducible infrastructure another engineer could pick up without starting over.</p>
-  <p><strong>AI features follow the same discipline.</strong> The assistant answers from approved sources and hands off to a human when something falls outside its scope, rather than guessing.</p>
-</section>
+                  <!-- Shot 1: Full-stack development (SURI dashboard) -->
+                  <figure class="arch-shot" data-step="1" aria-hidden="true">
+                    <div class="arch-frame">
+                      <img src="/images/suri-screen-dashboard.webp" width="1800" height="1133" loading="lazy" alt="SURI dashboard managing 15,000+ research records and funding overview" />
+                    </div>
+                    <figcaption class="arch-cap">SURI production dashboard · Laravel + Vue for 50+ users</figcaption>
+                  </figure>
 
-<div class="cta">
-  <p class="eyebrow">Start here</p>
-  <h2>Tell me what's breaking.</h2>
-  <p>Tell me what you're building and what's getting in the way. I'll come back with an honest read on whether I'm the right fit, and how I'd approach it. Replies within one business day.</p>
-  <div class="btn-row"><a class="btn primary" href="mailto:ruther.bergonia@gmail.com">ruther.bergonia@gmail.com</a><a class="btn" href="https://www.linkedin.com/in/ruther-bergonia-a9959813a/" rel="noopener">LinkedIn</a><a class="btn" href="https://github.com/rockyru" rel="noopener">GitHub</a></div>
-</div>
+                  <!-- Shot 2: AI integration (ARIA in SURI + Alamat mobile inset) -->
+                  <figure class="arch-shot" data-step="2" aria-hidden="true">
+                    <div class="arch-shot-wrap">
+                      <div class="arch-frame">
+                        <img src="/images/suri-screen-reports.webp" width="1600" height="1006" loading="lazy" alt="Custom Report with ARIA grounded research assistant inside SURI" />
+                      </div>
+                      <div class="arch-phone">
+                        <img src="/images/home/spr-phone-360.webp" srcset="/images/home/spr-phone-360.webp 360w, /images/home/spr-phone.webp 720w" sizes="(max-width: 860px) 24vw, 15vw" width="720" height="1600" loading="lazy" alt="Sprntr AI receptionist drafting a suggested reply for human review" />
+                      </div>
+                    </div>
+                    <figcaption class="arch-cap">Custom Report with ARIA in SURI · Sprntr AI receptionist</figcaption>
+                  </figure>
 
-</main>
-<footer class="foot">
-  <div><strong>Ruther Bergonia</strong> · Systems architect · Metro Manila</div>
-  <nav><a href="/">Home</a><a href="/work/">Work</a><a href="/services/">Services</a><a href="/about-ruther-bergonia/">About</a><a href="/contact/">Contact</a><a href="/assets/ruther-bergonia-resume.pdf" target="_blank" rel="noopener">CV</a><a href="https://github.com/rockyru" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/ruther-bergonia-a9959813a/" rel="noopener">LinkedIn</a></nav>
-  <div>© 2027</div>
-</footer>
-</body>
+                  <!-- Shot 3: Infrastructure (nostd workspace) -->
+                  <figure class="arch-shot" data-step="3" aria-hidden="true">
+                    <div class="arch-frame">
+                      <img src="/images/home/nostd-1100.webp" srcset="/images/home/nostd-720.webp 720w, /images/home/nostd-1100.webp 1100w, /images/home/nostd.webp 1700w" sizes="(max-width: 860px) 92vw, 52vw" width="1700" height="1063" loading="lazy" alt="nostd desktop workspace for code, AI agents, and server operations" />
+                    </div>
+                    <figcaption class="arch-cap">nostd · local-first workspace for code, agents, and server ops</figcaption>
+                  </figure>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <!-- Career Timeline -->
+      <section class="about-sec history" id="history">
+        <div class="in">
+          <div class="hist-side">
+            <h2>Where I've worked.</h2>
+            <div class="hist-year" aria-hidden="true"><span>2026</span></div>
+            <p class="hist-range">Building production software since 2015.</p>
+            <div class="btn-row">
+              <a class="btn primary" href="/assets/ruther-bergonia-resume.pdf" target="_blank" rel="noopener">Download resume (PDF)</a>
+              <a class="btn" href="https://www.linkedin.com/in/ruther-bergonia-a9959813a/" rel="noopener">LinkedIn</a>
+            </div>
+          </div>
+
+          <div class="hist-track">
+            <div class="spine" aria-hidden="true"><div class="spine-fill"></div></div>
+
+            <article class="tl-item" data-year="2026">
+              <span class="tl-dot" aria-hidden="true"></span>
+              <div class="tl-meta"><span class="tl-date">2026 — now</span><span class="tl-now">Current</span></div>
+              <h3 class="tl-role">Senior Software Developer &amp; Digital Technology Manager · 24/7 Fleet Services</h3>
+              <p class="tl-desc">Remote contract since October 2026. I lead architecture and development of PULSE, a fleet operations platform connecting dispatch, service orders, shop operations, invoicing and CRM, and PULSE Studio, an AI website builder.</p>
+            </article>
+
+            <article class="tl-item" data-year="2025">
+              <span class="tl-dot" aria-hidden="true"></span>
+              <div class="tl-meta"><span class="tl-date">2025 — now</span><span class="tl-now">Current</span></div>
+              <h3 class="tl-role">Systems architect · RGAO, UP Manila</h3>
+              <p class="tl-desc">I lead architecture and development of SURI, the research information system of record: 50+ users, reporting that runs in seconds instead of days. I'm also building TRACE, the workspace where research teams run their projects on the same records.</p>
+            </article>
+
+            <article class="tl-item" data-year="2025">
+              <span class="tl-dot" aria-hidden="true"></span>
+              <div class="tl-meta"><span class="tl-date">2025 — now</span><span class="tl-now">Current</span></div>
+              <h3 class="tl-role">Independent contractor · SaaS architecture</h3>
+              <p class="tl-desc">I'm architecting a multi-tenant SaaS platform for digital advertising catalogs, with clean tenant isolation from the schema up.</p>
+            </article>
+
+            <article class="tl-item" data-year="2021">
+              <span class="tl-dot" aria-hidden="true"></span>
+              <div class="tl-meta"><span class="tl-date">2021 — 2025</span></div>
+              <h3 class="tl-role">Senior ICT Assistant · NGOHS, UP Manila</h3>
+              <p class="tl-desc">I built and ran DRMS and GO-ARAL for the National Graduate Office for the Health Sciences: ~1,000 applicants a year, ~200 support requests a month, owning the APIs, database schema, RBAC, and reporting behind both.</p>
+            </article>
+
+            <article class="tl-item" data-year="2021">
+              <span class="tl-dot" aria-hidden="true"></span>
+              <div class="tl-meta"><span class="tl-date">2021 — 2022</span></div>
+              <h3 class="tl-role">Full-stack developer · LMQ Tech (freelance, remote)</h3>
+              <p class="tl-desc">Alongside NGOHS, I built an ELK Stack operations dashboard with ticketing and reporting for a US-based client.</p>
+            </article>
+
+            <article class="tl-item" data-year="2018">
+              <span class="tl-dot" aria-hidden="true"></span>
+              <div class="tl-meta"><span class="tl-date">2018 — 2020</span></div>
+              <h3 class="tl-role">Crosshair Technologies Solutions Inc.</h3>
+              <p class="tl-desc">A demographic-targeted advertising platform on AWS.</p>
+            </article>
+
+            <article class="tl-item" data-year="2015">
+              <span class="tl-dot" aria-hidden="true"></span>
+              <div class="tl-meta"><span class="tl-date">2015 — 2017</span></div>
+              <h3 class="tl-role">Balibago Waterworks System, Inc.</h3>
+              <p class="tl-desc">Where I started: a company site and the internal Job Order Requests Queueing application in Laravel and Vue, server and database management, and field-testing the mobile app for water meter reading and billing.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Products I make -->
+      <section class="about-sec products" id="products">
+        <div class="in">
+          <h2>Products I make.</h2>
+          <p class="sec-sub">Five independent tools designed, engineered, and operated end to end.</p>
+          <div class="prod-list">
+            <a class="prod-link" data-tint="blue" href="https://github.com/rockyru/nostd">
+              <div class="prod-inner">
+                <div class="prod-icon"><img src="/images/home/i-nostd.svg" width="26" height="26" alt="" /></div>
+                <div class="prod-copy"><strong>nostd</strong><span>Open-source desktop workspace for code, AI agents and servers</span></div>
+                <svg class="prod-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+              </div>
+            </a>
+            <a class="prod-link" data-tint="green" href="https://dxlab.cloud/">
+              <div class="prod-inner">
+                <div class="prod-icon"><img src="/images/home/dx.svg" width="26" height="26" alt="" /></div>
+                <div class="prod-copy"><strong>DXLAB</strong><span>Free developer tools, guides and interface components</span></div>
+                <svg class="prod-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+              </div>
+            </a>
+            <a class="prod-link" data-tint="coral" href="/services/">
+              <div class="prod-inner">
+                <div class="prod-icon"><img src="/images/home/i-spr.svg" width="26" height="26" alt="" /></div>
+                <div class="prod-copy"><strong>Sprntr</strong><span>Website, booking and customer records for service businesses</span></div>
+                <svg class="prod-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+              </div>
+            </a>
+            <a class="prod-link" data-tint="violet" href="https://cntxtqry.com/">
+              <div class="prod-inner">
+                <div class="prod-icon"><img src="/images/home/i-cntxtqry.svg" width="26" height="26" alt="" /></div>
+                <div class="prod-copy"><strong>CNTXTQRY</strong><span>Customer-service practice with an AI customer</span></div>
+                <svg class="prod-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+              </div>
+            </a>
+            <a class="prod-link" data-tint="yellow" href="https://regov.app/">
+              <div class="prod-inner">
+                <div class="prod-icon"><img src="/images/home/i-regov.svg" width="26" height="26" alt="" /></div>
+                <div class="prod-copy"><strong>RE:GOV</strong><span>An agent that rebuilds Philippine government websites as concepts</span></div>
+                <svg class="prod-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- What I work with: Material 3 Segmented Stack Explorer -->
+      <section class="about-sec stack" id="stack">
+        <div class="in">
+          <div class="stack-head">
+            <div>
+              <h2>What I work with.</h2>
+              <p class="sec-sub">Filter by layer to inspect the tools behind my production systems.</p>
+            </div>
+            <div class="seg-bar" role="tablist" aria-label="Filter technologies by layer">
+              <span class="seg-indicator" aria-hidden="true"></span>
+              <button class="seg-btn" type="button" role="tab" aria-selected="true" data-filter="all">All</button>
+              <button class="seg-btn" type="button" role="tab" aria-selected="false" data-filter="backend" tabindex="-1">Backend</button>
+              <button class="seg-btn" type="button" role="tab" aria-selected="false" data-filter="frontend" tabindex="-1">Frontend</button>
+              <button class="seg-btn" type="button" role="tab" aria-selected="false" data-filter="ai" tabindex="-1">AI</button>
+              <button class="seg-btn" type="button" role="tab" aria-selected="false" data-filter="infra" tabindex="-1">Infrastructure</button>
+            </div>
+          </div>
+
+          <div class="stack-groups">
+            <div class="stack-group" data-cat="backend" style="--i:0">
+              <h3><span>Backend</span><span class="stack-count">10</span></h3>
+              <div class="chip-list">
+                <span class="chip">PHP</span>
+                <span class="chip">Laravel</span>
+                <span class="chip">FastAPI</span>
+                <span class="chip">REST API design</span>
+                <span class="chip">MySQL</span>
+                <span class="chip">Relational database design</span>
+                <span class="chip">Authentication &amp; authorization</span>
+                <span class="chip">Role-based access control</span>
+                <span class="chip">Workflow automation</span>
+                <span class="chip">Reporting engines</span>
+              </div>
+            </div>
+
+            <div class="stack-group" data-cat="frontend" style="--i:1">
+              <h3><span>Frontend</span><span class="stack-count">8</span></h3>
+              <div class="chip-list">
+                <span class="chip">Vue.js</span>
+                <span class="chip">React</span>
+                <span class="chip">Next.js</span>
+                <span class="chip">TypeScript</span>
+                <span class="chip">Tailwind CSS</span>
+                <span class="chip">Progressive web apps</span>
+                <span class="chip">Offline-first architectures</span>
+                <span class="chip">Responsive, accessible interfaces</span>
+              </div>
+            </div>
+
+            <div class="stack-group" data-cat="ai" style="--i:2">
+              <h3><span>AI</span><span class="stack-count">6</span></h3>
+              <div class="chip-list">
+                <span class="chip">Claude &amp; OpenAI integration</span>
+                <span class="chip">Gemini</span>
+                <span class="chip">Retrieval-augmented generation</span>
+                <span class="chip">Controlled-response architectures</span>
+                <span class="chip">Prompt engineering</span>
+                <span class="chip">AI-assisted workflow automation</span>
+              </div>
+            </div>
+
+            <div class="stack-group" data-cat="infra" style="--i:3">
+              <h3><span>Infrastructure</span><span class="stack-count">12</span></h3>
+              <div class="chip-list">
+                <span class="chip">Docker</span>
+                <span class="chip">Linux server administration</span>
+                <span class="chip">Nginx</span>
+                <span class="chip">VPS &amp; cloud deployment</span>
+                <span class="chip">CI/CD</span>
+                <span class="chip">Release management</span>
+                <span class="chip">Production database architecture</span>
+                <span class="chip">PostgreSQL</span>
+                <span class="chip">Redis</span>
+                <span class="chip">AWS</span>
+                <span class="chip">DigitalOcean</span>
+                <span class="chip">Cloudflare</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- How I build -->
+      <section class="about-sec principles" id="principles">
+        <div class="in">
+          <h2>How I build.</h2>
+          <div class="prin-list">
+            <div class="prin-item">
+              <div class="prin-rule" aria-hidden="true"></div>
+              <div class="prin-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><path d="M14 17.5h7M17.5 14v7"/></svg>
+              </div>
+              <div class="prin-body">
+                <h3>Systems should grow instead of being rebuilt.</h3>
+                <p>API-first services, clean separation between platforms, and authentication designed for an ecosystem rather than a single app.</p>
+              </div>
+            </div>
+
+            <div class="prin-item">
+              <div class="prin-rule" aria-hidden="true"></div>
+              <div class="prin-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 7v6c0 4.4 3.4 8.2 8 9 4.6-.8 8-4.6 8-9V7l-8-4Z"/><path d="m9 12 2 2 4-4"/></svg>
+              </div>
+              <div class="prin-body">
+                <h3>Continuity is built in from the start.</h3>
+                <p>Documentation, version-controlled code, and reproducible infrastructure another engineer could pick up without starting over.</p>
+              </div>
+            </div>
+
+            <div class="prin-item">
+              <div class="prin-rule" aria-hidden="true"></div>
+              <div class="prin-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg>
+              </div>
+              <div class="prin-body">
+                <h3>AI features follow the same discipline.</h3>
+                <p>The assistant answers from approved sources and hands off to a human when something falls outside its scope, rather than guessing.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Closing Bookend Panel -->
+      <section class="about-talk">
+        <div class="about-end">
+          <i class="end-orb" aria-hidden="true"></i>
+          <i class="end-orb" aria-hidden="true"></i>
+          <i class="end-orb" aria-hidden="true"></i>
+          <div class="end-in">
+            <h2>Tell me what's breaking.</h2>
+            <p>Tell me what you're building and what's getting in the way. I'll come back with an honest read on whether I'm the right fit, and how I'd approach it. Replies within one business day.</p>
+            <div class="btn-row">
+              <a class="btn primary" href="mailto:ruther.bergonia@gmail.com">ruther.bergonia@gmail.com</a>
+              <a class="btn" href="https://www.linkedin.com/in/ruther-bergonia-a9959813a/" rel="noopener">LinkedIn</a>
+              <a class="btn" href="https://github.com/rockyru" rel="noopener">GitHub</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <div><strong>Ruther Bergonia</strong> · Systems architect · Metro Manila</div>
+      <nav><a href="/">Home</a><a href="/work/">Work</a><a href="/services/">Services</a><a href="/about-ruther-bergonia/">About</a><a href="/contact/">Contact</a><a href="/assets/ruther-bergonia-resume.pdf" target="_blank" rel="noopener">CV</a><a href="https://github.com/rockyru" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/ruther-bergonia-a9959813a/" rel="noopener">LinkedIn</a></nav>
+      <div>© 2027</div>
+    </footer>
+  </body>
 </html>
