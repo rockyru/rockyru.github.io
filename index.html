@@ -287,9 +287,9 @@
 }
     </script>
   <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="/assets/home.css?v=20270101" />
-  <link rel="stylesheet" href="/assets/nav.css?v=20270101" />
-  <link rel="stylesheet" href="/assets/chat.css?v=20270101" />
+  <link rel="stylesheet" href="/assets/home.css?v=20270101b" />
+  <link rel="stylesheet" href="/assets/nav.css?v=20270101b" />
+  <link rel="stylesheet" href="/assets/chat.css?v=20270101b" />
   <script>
     document.documentElement.classList.add('js');
     // The scroll story needs motion and script. If either is missing, the page stays a plain sequence.
@@ -301,19 +301,29 @@
   <script defer src="/assets/vendor/gsap.min.js"></script>
   <script defer src="/assets/vendor/ScrollTrigger.min.js"></script>
   <script defer src="/assets/vendor/lenis.min.js"></script>
-  <script defer src="/assets/home.js?v=20270101"></script>
-  <script defer src="/assets/rubot.js?v=20270101"></script>
-  <script defer src="/assets/nav.js?v=20270101"></script>
+  <script defer src="/assets/home.js?v=20270101b"></script>
+  <script defer src="/assets/rubot.js?v=20270101b"></script>
+  <script defer src="/assets/nav.js?v=20270101b"></script>
 </head>
 <body>
 <a class="skip" href="#work">Skip to my work</a>
-<header class="bar"><a class="me" href="#top"><img src="/assets/rmb-mark.svg" alt="">Ruther Bergonia</a><nav aria-label="Main"><a href="#products">Products</a><a href="#work">Work</a><a href="#experience">Experience</a><a href="/about-ruther-bergonia/">About</a></nav><a class="btn" href="#talk">Get in touch</a></header>
+<header class="bar"><a class="me" href="#top"><img src="/assets/rmb-mark.svg" alt="">Ruther Bergonia</a><nav aria-label="Main"><a href="#products">Products</a><a href="/work/">Work</a><a href="/services/">Services</a><a href="/about-ruther-bergonia/">About</a><a href="/contact/">Contact</a></nav><a class="btn" href="#talk">Get in touch</a></header>
+<div class="read-progress" aria-hidden="true"><span></span></div>
 
 <div class="run" id="top"><div class="stage">
   <div class="hero"><h1>Software for one desk, <em>or&nbsp;a&nbsp;whole&nbsp;country.</em></h1>
   <p>I'm Ruther Bergonia, a systems architect and full-stack engineer in Manila. For nine years I've built the tools people depend on at work.</p>
   <div class="acts"><a class="btn" href="#products">See the products</a><button class="btn alt" type="button" data-ask>Ask Ru Bot</button></div></div>
   <div class="panel" id="products"><i class="dot" style="background:#0b57d0"></i><i class="dot" style="background:#ffcb45"></i><i class="dot" style="background:#34a777"></i>
+    <div class="stage-nav" role="tablist" aria-label="Products showcase">
+      <span class="stage-pill" aria-hidden="true"></span>
+      <button type="button" role="tab" aria-selected="true" data-go="1">nostd</button>
+      <button type="button" role="tab" aria-selected="false" data-go="2" tabindex="-1">DXLAB</button>
+      <button type="button" role="tab" aria-selected="false" data-go="3" tabindex="-1">Sprntr</button>
+      <button type="button" role="tab" aria-selected="false" data-go="4" tabindex="-1">CNTXTQRY</button>
+      <button type="button" role="tab" aria-selected="false" data-go="5" tabindex="-1">RE:GOV</button>
+      <button type="button" role="tab" aria-selected="false" data-go="6" tabindex="-1">All five</button>
+    </div>
     <div class="st"><div class="nm"><img width="26" height="26" src="/images/home/i-nostd.svg" alt="">nostd</div><h2>It starts at one desk.</h2><p>Your editor, AI agents and servers in one window. Open source, macOS first, with no account and no telemetry.</p><a class="go" href="https://github.com/rockyru/nostd">See it on GitHub</a></div>
     <div class="tile"><button class="im" type="button" disabled data-name="nostd"><img src="/images/home/nostd-1100.webp" srcset="/images/home/nostd-720.webp 720w, /images/home/nostd-1100.webp 1100w, /images/home/nostd.webp 1700w" sizes="(max-width: 860px) 92vw, 55vw" width="1700" height="1063" alt="nostd running an agent session beside a code review, test data"></button></div>
     <div class="st"><div class="nm"><img width="26" height="26" src="/images/home/dx.svg" alt="">DXLAB</div><h2>Then everyone else who builds.</h2><p>Free tools and 104 open-source interface pieces for Vue and React. The rate calculator here works, so try it.</p><a class="go" href="https://dxlab.cloud">Visit dxlab.cloud</a></div>
@@ -338,7 +348,7 @@
 <a style="background:#e8f0ff" href="/work/race-platform-orchestration/"><h3>TRACE</h3><p>A shared workspace for research teams. In development.</p><span class="go">Case study</span></a>
 <a style="background:#f0f1f4" href="/work/rbuilds-ai-engineering-team/"><h3>RBUILDS</h3><p>My own team of AI agents. They plan, code and test. I approve.</p><span class="go">Case study</span></a>
 </div>
-<dl class="nums"><div><dt>9+ years</dt><dd>building software for organizations</dd></div><div><dt>50+</dt><dd>people working in SURI</dd></div><div><dt>1,000</dt><dd>graduate applicants a year through GO-ARAL, roughly</dd></div></dl>
+<dl class="nums"><div><dt data-count="9" data-suffix="+ years">9+ years</dt><dd>building software for organizations</dd></div><div><dt data-count="50" data-suffix="+">50+</dt><dd>people working in SURI</dd></div><div><dt data-count="1000">1,000</dt><dd>graduate applicants a year through GO-ARAL, roughly</dd></div></dl>
 <p class="more">I also built <a href="https://estimatingacademy.org/">Construction Estimating Academy</a> for a client. <a href="/work/">See all case studies</a>.</p></div></section>
 
 <section class="exp" id="experience"><div class="in"><h2>Where I've worked.</h2><ul>
@@ -359,6 +369,6 @@
 <form id="msg" novalidate><div class="f"><label for="mText">What do you need?</label><textarea id="mText" data-lenis-prevent name="message" maxlength="3000"></textarea></div><div class="two"><div class="f"><label for="mName">Your name</label><input id="mName" name="name" autocomplete="name" maxlength="80"></div><div class="f"><label for="mEmail">Your email</label><input id="mEmail" name="email" type="email" autocomplete="email" maxlength="254"></div></div><div class="hp" aria-hidden="true"><label for="mSite">Website</label><input id="mSite" name="website" tabindex="-1" autocomplete="off"></div><div class="send"><p class="nt" id="msgNote" role="status">It goes straight to my inbox.</p><button class="btn" id="msgSend">Send message</button></div></form>
 <nav aria-label="Elsewhere"><a href="mailto:ruther.bergonia@gmail.com">ruther.bergonia@gmail.com</a><a href="/assets/ruther-bergonia-resume.pdf">Résumé</a><a href="https://github.com/rockyru">GitHub</a><a href="https://www.linkedin.com/in/ruther-bergonia-a9959813a/">LinkedIn</a></nav></div></div></section>
 </main>
-<footer class="foot"><div class="in"><p>© <span id="yr">2027</span> Ruther Bergonia, Metro Manila</p><nav aria-label="Site"><a href="/work/">Case studies</a><a href="/services/">Services</a><a href="/about-ruther-bergonia/">About</a><a href="/contact/">Contact</a></nav></div></footer>
+<footer class="foot"><div class="in"><p>© <span id="yr">2027</span> Ruther Bergonia, Metro Manila</p><nav aria-label="Site"><a href="/work/">Work</a><a href="/services/">Services</a><a href="/about-ruther-bergonia/">About</a><a href="/contact/">Contact</a></nav></div></footer>
 </body>
 </html>

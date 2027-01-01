@@ -18,29 +18,36 @@
     <meta property="og:locale" content="en_US" />
     <meta property="og:url" content="https://rmbergonia.com/work/go-aral-graduate-support-platform/" />
     <meta property="og:title" content="GO-ARAL Case Study: A Graduate Application & Ticketing Portal for UP Manila" />
-    <meta
-      property="og:description"
-      content="The application and ticketing portal at NGOHS, UP Manila, supporting ~1,000 graduate applicants annually and ~200 support requests monthly."
-    />
+    <meta property="og:description" content="The application and ticketing portal at NGOHS, UP Manila, supporting ~1,000 graduate applicants annually and ~200 support requests monthly." />
     <meta property="og:image" content="https://rmbergonia.com/images/aral.png" />
     <meta property="og:image:alt" content="GO-ARAL graduate application portal interface" />
 
     <!-- Twitter / X -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="GO-ARAL Case Study: A Graduate Application & Ticketing Portal for UP Manila" />
-    <meta
-      name="twitter:description"
-      content="The application and ticketing portal at NGOHS, UP Manila, supporting ~1,000 graduate applicants annually and ~200 support requests monthly."
-    />
+    <meta name="twitter:description" content="The application and ticketing portal at NGOHS, UP Manila, supporting ~1,000 graduate applicants annually and ~200 support requests monthly." />
     <meta name="twitter:image" content="https://rmbergonia.com/images/aral.png" />
 
     <link rel="icon" href="/assets/rmb-mark.svg" type="image/svg+xml" />
-  <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="/assets/site.css?v=20270101" />
-    <link rel="stylesheet" href="/assets/nav.css?v=20270101" />
-    <link rel="stylesheet" href="/assets/chat.css?v=20270101" />
-    <script defer src="/assets/rubot.js?v=20270101"></script>
-    <script defer src="/assets/nav.js?v=20270101"></script>
+    <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/assets/site.css?v=20270101b" />
+    <link rel="stylesheet" href="/assets/nav.css?v=20270101b" />
+    <link rel="stylesheet" href="/assets/chat.css?v=20270101b" />
+    <link rel="stylesheet" href="/assets/motion.css?v=20270101b" />
+    <script>
+      document.documentElement.classList.add('js');
+      if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        const c = document.documentElement.classList;
+        c.add('live');
+        setTimeout(() => c.contains('ready') || c.remove('live'), 4000);
+      }
+    </script>
+    <script defer src="/assets/vendor/gsap.min.js"></script>
+    <script defer src="/assets/vendor/ScrollTrigger.min.js"></script>
+    <script defer src="/assets/vendor/lenis.min.js"></script>
+    <script defer src="/assets/motion.js?v=20270101b"></script>
+    <script defer src="/assets/rubot.js?v=20270101b"></script>
+    <script defer src="/assets/nav.js?v=20270101b"></script>
 
     <script type="application/ld+json">
 {
@@ -112,76 +119,120 @@
 }
     </script>
   </head>
-  <body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="topbar">
-  <a class="brand" href="/"><svg viewBox="0 0 160 160" fill="currentColor" aria-hidden="true"><path d="M147.22,124.99l.2,22.96-67.4.05-.3-38.21c-5.07,20.91-20.84,36.39-42.43,38-8.19.61-16.08.05-24.72.14l.47-91.57c.12-23.5,19.87-43.14,43.16-43.97,16.52-.59,31.84-.62,48.27.03,23.3.91,41.54,20.86,42.74,43.68.44,8.32.15,15.7.14,24.03l-38.03.34c21.38,4.78,37.72,22.19,37.91,44.54ZM93.69,100.97c4.42-.69,7.11-4.16,6.97-8.38l.05-33.99-33.37.2c-4.77-.18-7.94,3.21-8.36,7.83l.03,34.22,34.68.12Z"/></svg><div><div class="name">Ruther Bergonia</div><div class="sub muted">Systems architect · Manila</div></div></a>
-  <nav class="site" aria-label="Main"><a href="/#products">Products</a><a href="/work/">Work</a><a href="/about-ruther-bergonia/">About</a><a href="/contact/">Contact</a></nav>
-  <div class="right">
-    <a class="btn" href="/#ask">Ask Ru Bot</a>
-    <a class="btn primary" href="mailto:ruther.bergonia@gmail.com">Email me</a>
-  </div>
-</header>
-<main class="page" id="main">
-<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/work/">Work</a><span>/</span><span>GO-ARAL</span></nav>
-<p class="eyebrow">Case study · Admissions portal &amp; ticketing</p>
-<h1>Supporting 1,000 applicants a year.</h1>
-<p class="lead">GO-ARAL is the application and ticketing portal at the National Graduate Office for the Health Sciences (NGOHS), University of the Philippines Manila, built alongside the DRMS admissions records system, supporting roughly 1,000 graduate applicants annually and around 200 support requests monthly.</p>
-<div class="pill-row"><span class="pill">NGOHS · UP Manila</span><span class="pill">Portal / Ticketing / RBAC</span><span class="pill">Laravel</span><span class="pill">Vue</span><span class="pill">MySQL</span></div>
-<div class="stat-row four">
-  <div class="stat sm"><b>Senior ICT Assistant</b><span>Role</span></div>
-  <div class="stat sm"><b>NGOHS · UP Manila</b><span>Client</span></div>
-  <div class="stat sm"><b>Portal / Ticketing / RBAC</b><span>Focus</span></div>
-  <div class="stat sm"><b>2021 — 2025</b><span>Period</span></div>
-</div>
-<figure><img width="1600" height="866" src="/images/aral.webp" alt="GO-ARAL graduate application portal"><figcaption>GO-ARAL applicant portal</figcaption></figure>
+  <body class="m3-page">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="topbar">
+      <a class="brand" href="/"><svg viewBox="0 0 160 160" fill="currentColor" aria-hidden="true"><path d="M147.22,124.99l.2,22.96-67.4.05-.3-38.21c-5.07,20.91-20.84,36.39-42.43,38-8.19.61-16.08.05-24.72.14l.47-91.57c.12-23.5,19.87-43.14,43.16-43.97,16.52-.59,31.84-.62,48.27.03,23.3.91,41.54,20.86,42.74,43.68.44,8.32.15,15.7.14,24.03l-38.03.34c21.38,4.78,37.72,22.19,37.91,44.54ZM93.69,100.97c4.42-.69,7.11-4.16,6.97-8.38l.05-33.99-33.37.2c-4.77-.18-7.94,3.21-8.36,7.83l.03,34.22,34.68.12Z"/></svg><div><div class="name">Ruther Bergonia</div><div class="sub muted">Systems architect · Manila</div></div></a>
+      <nav class="site" aria-label="Main"><a href="/#products">Products</a><a href="/work/" aria-current="page">Work</a><a href="/services/">Services</a><a href="/about-ruther-bergonia/">About</a><a href="/contact/">Contact</a></nav>
+      <div class="right">
+        <a class="btn primary" href="/contact/">Get in touch</a>
+      </div>
+    </header>
+    <div class="read-progress" aria-hidden="true"><span></span></div>
 
-<section class="section">
-  <h2 class="num">The problem GO-ARAL solves</h2>
-  <p>NGOHS coordinates graduate admissions for the health sciences at UP Manila, a process that concentrates roughly a thousand applicants into recurring admission cycles, each generating applications, records, and a steady stream of support questions.</p>
-  <p>Handling that volume without dedicated systems means records living in ad-hoc files and support arriving through unstructured channels, with no way to track what has been answered, resolved, or dropped.</p>
-</section>
+    <main class="page" id="main">
+      <div class="m3-hero">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/work/">Work</a><span>/</span><span>GO-ARAL</span></nav>
+        <h1>Supporting <em>1,000 applicants</em> a year.</h1>
+        <p class="lead">GO-ARAL is the application and ticketing portal at the National Graduate Office for the Health Sciences (NGOHS), University of the Philippines Manila, built alongside the DRMS admissions records system, supporting roughly 1,000 graduate applicants annually and around 200 support requests monthly.</p>
+        <div class="pill-row"><span class="pill">NGOHS · UP Manila</span><span class="pill">Portal / Ticketing / RBAC</span><span class="pill">Laravel</span><span class="pill">Vue</span><span class="pill">MySQL</span></div>
+        <div class="m3-facts">
+          <div class="m3-fact meta"><b>Senior ICT Assistant</b><span>Role</span></div>
+          <div class="m3-fact meta"><b>NGOHS · UP Manila</b><span>Client</span></div>
+          <div class="m3-fact meta"><b>Portal / Ticketing / RBAC</b><span>Focus</span></div>
+          <div class="m3-fact meta"><b>2021 — 2025</b><span>Period</span></div>
+        </div>
+      </div>
 
-<section class="section">
-  <h2 class="num">What I built</h2>
-  <p>Two systems, designed to work together.</p>
-  <div class="grid2">
-    <div class="box"><h3>GO-ARAL</h3><p>The applicant-facing application and ticketing portal, where graduate applicants apply and where their support requests become tracked tickets instead of lost emails.</p></div>
-    <div class="box"><h3>DRMS</h3><p>The records system for graduate admissions, the office's internal source of truth for applicant records.</p></div>
-  </div>
-  <p>I architected the APIs, database schemas, reporting systems, and role-based access control behind both, and led deployment to a VPS, staff training, and post-deployment support.</p>
-</section>
+      <div class="m3-stage-wrap">
+        <div class="m3-stage" data-tint="green">
+          <i class="stage-orb a" aria-hidden="true"></i>
+          <i class="stage-orb b" aria-hidden="true"></i>
+          <i class="stage-orb c" aria-hidden="true"></i>
+          <figure class="m3-fig m3-stage-body">
+            <div class="m3-parallax">
+              <div class="m3-frame">
+                <img width="1600" height="866" src="/images/aral.webp" alt="GO-ARAL graduate application portal" />
+              </div>
+            </div>
+            <figcaption>GO-ARAL applicant portal · NGOHS, University of the Philippines Manila</figcaption>
+          </figure>
+        </div>
+      </div>
 
-<section class="section">
-  <h2 class="num">What GO-ARAL handles today</h2>
-  <div class="stat-row">
-    <div class="stat"><b>~1,000</b><span>applicants a year</span></div>
-    <div class="stat"><b>~200</b><span>support requests a month</span></div>
-    <div class="stat"><b>2</b><span>systems, one workflow</span></div>
-  </div>
-  <p>Admissions records, reporting, and applicant support now run through structured, role-controlled software instead of manual channels.</p>
-</section>
+      <div class="cs-layout">
+        <nav class="cs-toc" aria-label="On this page">
+          <a href="#problem">The problem</a>
+          <a href="#built">What I built</a>
+          <a href="#scale">Scale today</a>
+          <a href="#carried">What carried forward</a>
+        </nav>
 
-<section class="section">
-  <h2 class="num">What I carried into later systems</h2>
-  <p>GO-ARAL and DRMS were where the pattern that now defines my institutional work took shape: architect the APIs and schemas first, treat access control as a first-class design concern, own the deployment, and stay through training and post-deployment support. That same pattern later scaled up into <a href="/work/suri-research-information-system/">SURI</a>, the university-wide research information system.</p>
-  <p class="note"><strong>Written by</strong> Ruther Bergonia, Software Systems Architect &amp; Senior Full-Stack Engineer, Metro Manila. I built GO-ARAL and DRMS as Senior ICT Assistant at NGOHS, UP Manila (2021–2025). <a href="/about-ruther-bergonia/">More about me</a>.</p>
-  <h3>Related case studies</h3>
-  <div class="related"><a href="/work/suri-research-information-system/"><span>SURI: a research information system for UP Manila</span><span>→</span></a><a href="/work/aria-controlled-response-ai/"><span>ARIA: a controlled-response AI assistant for research inquiries</span><span>→</span></a></div>
-</section>
+        <div class="cs-article">
+          <section class="cs-sec" id="problem">
+            <div class="cs-rule" aria-hidden="true"></div>
+            <h2>The problem GO-ARAL solves</h2>
+            <p>NGOHS coordinates graduate admissions for the health sciences at UP Manila, a process that concentrates roughly a thousand applicants into recurring admission cycles, each generating applications, records, and a steady stream of support questions.</p>
+            <p>Handling that volume without dedicated systems means records living in ad-hoc files and support arriving through unstructured channels, with no way to track what has been answered, resolved, or dropped.</p>
+          </section>
 
-<div class="cta">
-  <p class="eyebrow">Start here</p>
-  <h2>Have a system worth building properly?</h2>
-  <p>Tell me what you're building and what's getting in the way. I'll come back with an honest read on whether I'm the right fit, and how I'd approach it. Replies within one business day.</p>
-  <div class="btn-row"><a class="btn primary" href="mailto:ruther.bergonia@gmail.com">ruther.bergonia@gmail.com</a><a class="btn" href="https://www.linkedin.com/in/ruther-bergonia-a9959813a/" rel="noopener">LinkedIn</a></div>
-</div>
+          <section class="cs-sec" id="built">
+            <div class="cs-rule" aria-hidden="true"></div>
+            <h2>What I built</h2>
+            <p>Two systems, designed to work together.</p>
+            <div class="cs-grid2">
+              <div class="cs-box"><div class="k">01</div><h3>GO-ARAL</h3><p>The applicant-facing application and ticketing portal, where graduate applicants apply and where their support requests become tracked tickets instead of lost emails.</p></div>
+              <div class="cs-box"><div class="k">02</div><h3>DRMS</h3><p>The records system for graduate admissions, the office's internal source of truth for applicant records.</p></div>
+            </div>
+            <p>I architected the APIs, database schemas, reporting systems, and role-based access control behind both, and led deployment to a VPS, staff training, and post-deployment support.</p>
+          </section>
 
-</main>
-<footer class="foot">
-  <div><strong>Ruther Bergonia</strong> · Systems architect · Metro Manila</div>
-  <nav><a href="/">Home</a><a href="/work/">Work</a><a href="/services/">Services</a><a href="/about-ruther-bergonia/">About</a><a href="/contact/">Contact</a><a href="/assets/ruther-bergonia-resume.pdf" target="_blank" rel="noopener">CV</a><a href="https://github.com/rockyru" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/ruther-bergonia-a9959813a/" rel="noopener">LinkedIn</a></nav>
-  <div>© 2027</div>
-</footer>
-</body>
+          <section class="cs-sec" id="scale">
+            <div class="cs-rule" aria-hidden="true"></div>
+            <h2>What GO-ARAL handles today</h2>
+            <div class="cs-metrics">
+              <div class="cs-metric"><b data-count="1000" data-prefix="~">~1,000</b><span>applicants a year</span></div>
+              <div class="cs-metric"><b data-count="200" data-prefix="~">~200</b><span>support requests a month</span></div>
+              <div class="cs-metric"><b>2</b><span>systems, one workflow</span></div>
+            </div>
+            <p>Admissions records, reporting, and applicant support now run through structured, role-controlled software instead of manual channels.</p>
+          </section>
+
+          <section class="cs-sec" id="carried">
+            <div class="cs-rule" aria-hidden="true"></div>
+            <h2>What I carried into later systems</h2>
+            <p>GO-ARAL and DRMS were where the pattern that now defines my institutional work took shape: architect the APIs and schemas first, treat access control as a first-class design concern, own the deployment, and stay through training and post-deployment support. That same pattern later scaled up into <a href="/work/suri-research-information-system/">SURI</a>, the university-wide research information system.</p>
+            <p class="cs-note"><strong>Written by</strong> Ruther Bergonia, Software Systems Architect &amp; Senior Full-Stack Engineer, Metro Manila. I built GO-ARAL and DRMS as Senior ICT Assistant at NGOHS, UP Manila (2021–2025). <a href="/about-ruther-bergonia/">More about me</a>.</p>
+            <h3>Related case studies</h3>
+            <div class="cs-related">
+              <a href="/work/suri-research-information-system/"><div class="cs-related-in"><span>SURI: a research information system for UP Manila</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></div></a>
+              <a href="/work/aria-controlled-response-ai/"><div class="cs-related-in"><span>ARIA: a controlled-response AI assistant for research inquiries</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></div></a>
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <section class="m3-talk">
+        <div class="m3-end">
+          <i class="end-orb" aria-hidden="true"></i>
+          <i class="end-orb" aria-hidden="true"></i>
+          <i class="end-orb" aria-hidden="true"></i>
+          <div class="end-in">
+            <h2>Have a system worth building properly?</h2>
+            <p>Tell me what you're building and what's getting in the way. I'll come back with an honest read on whether I'm the right fit, and how I'd approach it. Replies within one business day.</p>
+            <div class="btn-row">
+              <a class="btn primary" href="mailto:ruther.bergonia@gmail.com">ruther.bergonia@gmail.com</a>
+              <a class="btn" href="https://www.linkedin.com/in/ruther-bergonia-a9959813a/" rel="noopener">LinkedIn</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <div><strong>Ruther Bergonia</strong> · Systems architect · Metro Manila</div>
+      <nav><a href="/">Home</a><a href="/work/">Work</a><a href="/services/">Services</a><a href="/about-ruther-bergonia/">About</a><a href="/contact/">Contact</a><a href="/assets/ruther-bergonia-resume.pdf" target="_blank" rel="noopener">CV</a><a href="https://github.com/rockyru" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/ruther-bergonia-a9959813a/" rel="noopener">LinkedIn</a></nav>
+      <div>© 2027</div>
+    </footer>
+  </body>
 </html>

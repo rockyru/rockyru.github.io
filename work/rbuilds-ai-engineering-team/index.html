@@ -18,31 +18,38 @@
     <meta property="og:locale" content="en_US" />
     <meta property="og:url" content="https://rmbergonia.com/work/rbuilds-ai-engineering-team/" />
     <meta property="og:title" content="RBUILDS Case Study: An AI Software Engineering Team with Human Approval Gates" />
-    <meta
-      property="og:description"
-      content="A macOS app that runs Claude agents as a software team on isolated branches, with a human approving plans, outbound commands and merges."
-    />
-
-    <!-- Twitter / X -->
+    <meta property="og:description" content="A macOS app that runs Claude agents as a software team on isolated branches, with a human approving plans, outbound commands and merges." />
     <meta property="og:image" content="https://rmbergonia.com/images/og-rbuilds.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="RBUILDS: an AI engineering team, with a human at every gate" />
+
+    <!-- Twitter / X -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="RBUILDS Case Study: An AI Software Engineering Team with Human Approval Gates" />
-    <meta
-      name="twitter:description"
-      content="A macOS app that runs Claude agents as a software team on isolated branches, with a human approving plans, outbound commands and merges."
-    />
+    <meta name="twitter:description" content="A macOS app that runs Claude agents as a software team on isolated branches, with a human approving plans, outbound commands and merges." />
     <meta name="twitter:image" content="https://rmbergonia.com/images/og-rbuilds.png" />
 
     <link rel="icon" href="/assets/rmb-mark.svg" type="image/svg+xml" />
-  <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="/assets/site.css?v=20270101" />
-    <link rel="stylesheet" href="/assets/nav.css?v=20270101" />
-    <link rel="stylesheet" href="/assets/chat.css?v=20270101" />
-    <script defer src="/assets/rubot.js?v=20270101"></script>
-    <script defer src="/assets/nav.js?v=20270101"></script>
+    <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/assets/site.css?v=20270101b" />
+    <link rel="stylesheet" href="/assets/nav.css?v=20270101b" />
+    <link rel="stylesheet" href="/assets/chat.css?v=20270101b" />
+    <link rel="stylesheet" href="/assets/motion.css?v=20270101b" />
+    <script>
+      document.documentElement.classList.add('js');
+      if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        const c = document.documentElement.classList;
+        c.add('live');
+        setTimeout(() => c.contains('ready') || c.remove('live'), 4000);
+      }
+    </script>
+    <script defer src="/assets/vendor/gsap.min.js"></script>
+    <script defer src="/assets/vendor/ScrollTrigger.min.js"></script>
+    <script defer src="/assets/vendor/lenis.min.js"></script>
+    <script defer src="/assets/motion.js?v=20270101b"></script>
+    <script defer src="/assets/rubot.js?v=20270101b"></script>
+    <script defer src="/assets/nav.js?v=20270101b"></script>
 
     <script type="application/ld+json">
 {
@@ -122,94 +129,143 @@
 }
     </script>
   </head>
-  <body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="topbar">
-  <a class="brand" href="/"><svg viewBox="0 0 160 160" fill="currentColor" aria-hidden="true"><path d="M147.22,124.99l.2,22.96-67.4.05-.3-38.21c-5.07,20.91-20.84,36.39-42.43,38-8.19.61-16.08.05-24.72.14l.47-91.57c.12-23.5,19.87-43.14,43.16-43.97,16.52-.59,31.84-.62,48.27.03,23.3.91,41.54,20.86,42.74,43.68.44,8.32.15,15.7.14,24.03l-38.03.34c21.38,4.78,37.72,22.19,37.91,44.54ZM93.69,100.97c4.42-.69,7.11-4.16,6.97-8.38l.05-33.99-33.37.2c-4.77-.18-7.94,3.21-8.36,7.83l.03,34.22,34.68.12Z"/></svg><div><div class="name">Ruther Bergonia</div><div class="sub muted">Systems architect · Manila</div></div></a>
-  <nav class="site" aria-label="Main"><a href="/#products">Products</a><a href="/work/">Work</a><a href="/about-ruther-bergonia/">About</a><a href="/contact/">Contact</a></nav>
-  <div class="right">
-    <a class="btn" href="/#ask">Ask Ru Bot</a>
-    <a class="btn primary" href="mailto:ruther.bergonia@gmail.com">Email me</a>
-  </div>
-</header>
-<main class="page" id="main">
-<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/work/">Work</a><span>/</span><span>RBUILDS</span></nav>
-<p class="eyebrow">Case study · AI software engineering team</p>
-<h1>An AI engineering team, with a human at every gate.</h1>
-<p class="lead">RBUILDS is a macOS app that runs a small team of Claude agents on my repositories: a Coder, a Reviewer, QA, Security and DevOps, plus a Researcher and a PM. I act as the CEO. The agents plan, build, review and ship on their own; I approve the plans, any command that reaches outside my Mac, and every merge.</p>
-<p class="note">My own tool, in daily use, not for sale. This page was itself planned, built and tested by RBUILDS, as ticket T-49, and I approved it before it went live.</p>
-<div class="pill-row"><span class="pill">AI agents</span><span class="pill">Claude Agent SDK</span><span class="pill">Human in the loop</span><span class="pill">SwiftUI · RealityKit</span><span class="pill">TypeScript</span></div>
-<div class="stat-row four">
-  <div class="stat sm"><b>Architect &amp; Developer</b><span>Role</span></div>
-  <div class="stat sm"><b>macOS · iOS · watchOS</b><span>Platform</span></div>
-  <div class="stat sm"><b>Claude Agent SDK</b><span>AI</span></div>
-  <div class="stat sm"><b>In daily use</b><span>Status</span></div>
-</div>
+  <body class="m3-page">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="topbar">
+      <a class="brand" href="/"><svg viewBox="0 0 160 160" fill="currentColor" aria-hidden="true"><path d="M147.22,124.99l.2,22.96-67.4.05-.3-38.21c-5.07,20.91-20.84,36.39-42.43,38-8.19.61-16.08.05-24.72.14l.47-91.57c.12-23.5,19.87-43.14,43.16-43.97,16.52-.59,31.84-.62,48.27.03,23.3.91,41.54,20.86,42.74,43.68.44,8.32.15,15.7.14,24.03l-38.03.34c21.38,4.78,37.72,22.19,37.91,44.54ZM93.69,100.97c4.42-.69,7.11-4.16,6.97-8.38l.05-33.99-33.37.2c-4.77-.18-7.94,3.21-8.36,7.83l.03,34.22,34.68.12Z"/></svg><div><div class="name">Ruther Bergonia</div><div class="sub muted">Systems architect · Manila</div></div></a>
+      <nav class="site" aria-label="Main"><a href="/#products">Products</a><a href="/work/" aria-current="page">Work</a><a href="/services/">Services</a><a href="/about-ruther-bergonia/">About</a><a href="/contact/">Contact</a></nav>
+      <div class="right">
+        <a class="btn primary" href="/contact/">Get in touch</a>
+      </div>
+    </header>
+    <div class="read-progress" aria-hidden="true"><span></span></div>
 
-<section class="section">
-  <h2 class="num">The problem RBUILDS solves</h2>
-  <p>I look after many repositories on my own: institutional platforms, client sites, my own products. AI coding agents are fast at the work in between, but one agent with an open terminal and nobody checking is a risk. It can change the wrong branch, skip the tests, or ship something nobody reviewed.</p>
-  <p>What I wanted was the structure of a real team: separate roles, a review before anything merges, and a person who signs off on the decisions that are hard to undo.</p>
-</section>
+    <main class="page" id="main">
+      <div class="m3-hero">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/work/">Work</a><span>/</span><span>RBUILDS</span></nav>
+        <h1>An AI engineering team, <em>with a human at every gate.</em></h1>
+        <p class="lead">RBUILDS is a macOS app that runs a small team of Claude agents on my repositories: a Coder, a Reviewer, QA, Security and DevOps, plus a Researcher and a PM. I act as the CEO. The agents plan, build, review and ship on their own; I approve the plans, any command that reaches outside my Mac, and every merge.</p>
+        <p class="m3-callout">My own tool, in daily use, not for sale. This page was itself planned, built and tested by RBUILDS, as ticket T-49, and I approved it before it went live.</p>
+        <div class="pill-row"><span class="pill">AI agents</span><span class="pill">Claude Agent SDK</span><span class="pill">Human in the loop</span><span class="pill">SwiftUI · RealityKit</span><span class="pill">TypeScript</span></div>
+        <div class="m3-facts">
+          <div class="m3-fact meta"><b>Architect &amp; Developer</b><span>Role</span></div>
+          <div class="m3-fact meta"><b>macOS · iOS · watchOS</b><span>Platform</span></div>
+          <div class="m3-fact meta"><b>Claude Agent SDK</b><span>AI</span></div>
+          <div class="m3-fact meta"><b>In daily use</b><span>Status</span></div>
+        </div>
+      </div>
 
-<section class="section">
-  <h2 class="num">Why every step has a gate</h2>
-  <p>RBUILDS gives every ticket the same path a small engineering team would follow, and puts me at three gates.</p>
-  <div class="steps">
-    <div class="step"><h3>Plans before code</h3><p>On plan-first tickets the Coder reads the code and writes a plan. Nothing changes until I approve it, or we talk it over and it gets revised.</p></div>
-    <div class="step"><h3>Outbound commands</h3><p>Any command that reaches outside my Mac, such as a deploy or a publish, pauses until I approve that exact command.</p></div>
-    <div class="step"><h3>Merges</h3><p>The team opens a pull request. Nothing merges until I confirm it.</p></div>
-  </div>
-  <p>Everything between those gates the team does on its own. It's the same stance as <a href="/work/aria-controlled-response-ai/">ARIA</a>: AI should reduce operational risk, not add it.</p>
-</section>
+      <div class="m3-stage-wrap">
+        <div class="m3-stage" data-tint="slate">
+          <i class="stage-orb a" aria-hidden="true"></i>
+          <i class="stage-orb b" aria-hidden="true"></i>
+          <i class="stage-orb c" aria-hidden="true"></i>
+          <div class="m3-stage-body m3-wordstage">
+            <p class="big-line">Agents do the work in between. A person signs off on anything hard to undo.</p>
+            <div class="m3-gate-list">
+              <div class="m3-gate"><span class="m3-gate-num">1</span><div><strong>Plans before code</strong><span>Human sign-off before files change</span></div></div>
+              <div class="m3-gate"><span class="m3-gate-num">2</span><div><strong>Outbound commands</strong><span>Explicit approval per external action</span></div></div>
+              <div class="m3-gate"><span class="m3-gate-num">3</span><div><strong>Merges</strong><span>Every pull request waits for confirmation</span></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
 
-<section class="section">
-  <h2 class="num">How a ticket moves through RBUILDS</h2>
-  <div class="steps">
-    <div class="step"><h3>Ticket</h3><p>I write the ticket. It gets its own git branch in an isolated worktree, so tickets never touch each other or my main checkout.</p></div>
-    <div class="step"><h3>Plan and build</h3><p>The Coder plans if asked, then builds and commits. If it hits a decision that's mine, it asks me mid-run and waits for the answer instead of guessing.</p></div>
-    <div class="step"><h3>Review, QA, Security</h3><p>Each checks the change in turn. Findings send it back to the Coder for another round.</p></div>
-    <div class="step"><h3>Pull request</h3><p>DevOps pushes the branch and opens a pull request, then the ticket lands on my desk.</p></div>
-    <div class="step"><h3>Merge</h3><p>I approve the merge. After it, DevOps checks that the change is actually live.</p></div>
-  </div>
-  <p>Research tickets run in their own lane: the Researcher reads the code and the web and writes a report, and never waits behind a build. A report I like becomes a build ticket.</p>
-</section>
+      <div class="cs-layout">
+        <nav class="cs-toc" aria-label="On this page">
+          <a href="#problem">The problem</a>
+          <a href="#gates">Approval gates</a>
+          <a href="#workflow">Ticket lifecycle</a>
+          <a href="#build">How it's built</a>
+          <a href="#fit">Where it fits</a>
+        </nav>
 
-<section class="section">
-  <h2 class="num">How RBUILDS is built</h2>
-  <p>For engineers and technical recruiters: how RBUILDS is built, as of November 2026. It changes often.</p>
-  <ul>
-    <li><strong>The app.</strong> Native SwiftUI on macOS. A 3D office built with RealityKit, where each agent's desk shows its live status. Around it: a tickets board, a chat panel with the PM, a document viewer for plans and reports, and a built-in terminal.</li>
-    <li><strong>Companions.</strong> iPhone and Apple Watch apps with push notifications, so I can follow tickets, answer the team's questions and approve or reject from my phone or wrist.</li>
-    <li><strong>The runner.</strong> TypeScript on Node, built on the Claude Agent SDK, with a local SQLite store. It runs the agents and keeps the apps updated.</li>
-    <li><strong>Roles as permissions.</strong> Each role gets its own tools and instructions. Reviewer, Security and DevOps are read-only on the code; the Researcher only reads.</li>
-    <li><strong>Guardrails.</strong> Every tool call an agent makes goes through a pre-tool hook. Some commands are forbidden outright, whoever approves, because they would break a ticket's isolation or skip the merge gate. Commands that reach outside the Mac wait for my approval of that exact command. The guardrails are pure functions with their own unit tests in Vitest.</li>
-    <li><strong>Isolation and parallel work.</strong> Every ticket runs in its own worktree and branch, so several tickets can run at once without stepping on each other.</li>
-    <li><strong>Cost control.</strong> Each agent run has a USD cap, and a daily usage guard stops new work when it's reached.</li>
-  </ul>
-  <p>What's deliberately not on this page: the exact command rules, the prompts, and how the phone and watch connect. Publishing those would be a map for getting around the guardrails.</p>
-</section>
+        <div class="cs-article">
+          <section class="cs-sec" id="problem">
+            <div class="cs-rule" aria-hidden="true"></div>
+            <h2>The problem RBUILDS solves</h2>
+            <p>I look after many repositories on my own: institutional platforms, client sites, my own products. AI coding agents are fast at the work in between, but one agent with an open terminal and nobody checking is a risk. It can change the wrong branch, skip the tests, or ship something nobody reviewed.</p>
+            <p>What I wanted was the structure of a real team: separate roles, a review before anything merges, and a person who signs off on the decisions that are hard to undo.</p>
+          </section>
 
-<section class="section">
-  <h2 class="num">Where RBUILDS fits</h2>
-  <p>RBUILDS is my AI-agents work, alongside <a href="/work/aria-controlled-response-ai/">ARIA</a>, the assistant that knows when not to answer, and Ru Bot, the chat on <a href="/">this site's homepage</a>, which answers only from the site's own content. The same rule runs through all three: the AI does the work, and a person stays in charge of anything that's hard to undo.</p>
-  <p class="note"><strong>Written by</strong> Ruther Bergonia, Software Systems Architect &amp; Senior Full-Stack Engineer, Metro Manila. I designed and built RBUILDS. <a href="/about-ruther-bergonia/">More about me</a>.</p>
-  <h3>Related case studies</h3>
-  <div class="related"><a href="/work/aria-controlled-response-ai/"><span>ARIA: a controlled-response AI assistant</span><span>→</span></a><a href="/work/suri-research-information-system/"><span>SURI: a research information system for UP Manila</span><span>→</span></a></div>
-</section>
+          <section class="cs-sec" id="gates">
+            <div class="cs-rule" aria-hidden="true"></div>
+            <h2>Why every step has a gate</h2>
+            <p>RBUILDS gives every ticket the same path a small engineering team would follow, and puts me at three gates.</p>
+            <div class="m3-steps">
+              <div class="spine" aria-hidden="true"><div class="spine-fill"></div></div>
+              <div class="m3-step"><span class="step-node" aria-hidden="true">1</span><h3>Plans before code</h3><p>On plan-first tickets the Coder reads the code and writes a plan. Nothing changes until I approve it, or we talk it over and it gets revised.</p></div>
+              <div class="m3-step"><span class="step-node" aria-hidden="true">2</span><h3>Outbound commands</h3><p>Any command that reaches outside my Mac, such as a deploy or a publish, pauses until I approve that exact command.</p></div>
+              <div class="m3-step"><span class="step-node" aria-hidden="true">3</span><h3>Merges</h3><p>The team opens a pull request. Nothing merges until I confirm it.</p></div>
+            </div>
+            <p>Everything between those gates the team does on its own. It's the same stance as <a href="/work/aria-controlled-response-ai/">ARIA</a>: AI should reduce operational risk, not add it.</p>
+          </section>
 
-<div class="cta">
-  <p class="eyebrow">Start here</p>
-  <h2>Have a system worth building properly?</h2>
-  <p>Tell me what you're building and what's getting in the way. I'll come back with an honest read on whether I'm the right fit, and how I'd approach it. Replies within one business day.</p>
-  <div class="btn-row"><a class="btn primary" href="mailto:ruther.bergonia@gmail.com">ruther.bergonia@gmail.com</a><a class="btn" href="https://www.linkedin.com/in/ruther-bergonia-a9959813a/" rel="noopener">LinkedIn</a></div>
-</div>
+          <section class="cs-sec" id="workflow">
+            <div class="cs-rule" aria-hidden="true"></div>
+            <h2>How a ticket moves through RBUILDS</h2>
+            <div class="m3-steps">
+              <div class="spine" aria-hidden="true"><div class="spine-fill"></div></div>
+              <div class="m3-step"><span class="step-node" aria-hidden="true">1</span><h3>Ticket</h3><p>I write the ticket. It gets its own git branch in an isolated worktree, so tickets never touch each other or my main checkout.</p></div>
+              <div class="m3-step"><span class="step-node" aria-hidden="true">2</span><h3>Plan and build</h3><p>The Coder plans if asked, then builds and commits. If it hits a decision that's mine, it asks me mid-run and waits for the answer instead of guessing.</p></div>
+              <div class="m3-step"><span class="step-node" aria-hidden="true">3</span><h3>Review, QA, Security</h3><p>Each checks the change in turn. Findings send it back to the Coder for another round.</p></div>
+              <div class="m3-step"><span class="step-node" aria-hidden="true">4</span><h3>Pull request</h3><p>DevOps pushes the branch and opens a pull request, then the ticket lands on my desk.</p></div>
+              <div class="m3-step"><span class="step-node" aria-hidden="true">5</span><h3>Merge</h3><p>I approve the merge. After it, DevOps checks that the change is actually live.</p></div>
+            </div>
+            <p>Research tickets run in their own lane: the Researcher reads the code and the web and writes a report, and never waits behind a build. A report I like becomes a build ticket.</p>
+          </section>
 
-</main>
-<footer class="foot">
-  <div><strong>Ruther Bergonia</strong> · Systems architect · Metro Manila</div>
-  <nav><a href="/">Home</a><a href="/work/">Work</a><a href="/services/">Services</a><a href="/about-ruther-bergonia/">About</a><a href="/contact/">Contact</a><a href="/assets/ruther-bergonia-resume.pdf" target="_blank" rel="noopener">CV</a><a href="https://github.com/rockyru" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/ruther-bergonia-a9959813a/" rel="noopener">LinkedIn</a></nav>
-  <div>© 2027</div>
-</footer>
-</body>
+          <section class="cs-sec" id="build">
+            <div class="cs-rule" aria-hidden="true"></div>
+            <h2>How RBUILDS is built</h2>
+            <p>For engineers and technical recruiters: how RBUILDS is built, as of November 2026. It changes often.</p>
+            <ul class="cs-specs">
+              <li><strong>The app.</strong> Native SwiftUI on macOS. A 3D office built with RealityKit, where each agent's desk shows its live status. Around it: a tickets board, a chat panel with the PM, a document viewer for plans and reports, and a built-in terminal.</li>
+              <li><strong>Companions.</strong> iPhone and Apple Watch apps with push notifications, so I can follow tickets, answer the team's questions and approve or reject from my phone or wrist.</li>
+              <li><strong>The runner.</strong> TypeScript on Node, built on the Claude Agent SDK, with a local SQLite store. It runs the agents and keeps the apps updated.</li>
+              <li><strong>Roles as permissions.</strong> Each role gets its own tools and instructions. Reviewer, Security and DevOps are read-only on the code; the Researcher only reads.</li>
+              <li><strong>Guardrails.</strong> Every tool call an agent makes goes through a pre-tool hook. Some commands are forbidden outright, whoever approves, because they would break a ticket's isolation or skip the merge gate. Commands that reach outside the Mac wait for my approval of that exact command. The guardrails are pure functions with their own unit tests in Vitest.</li>
+              <li><strong>Isolation and parallel work.</strong> Every ticket runs in its own worktree and branch, so several tickets can run at once without stepping on each other.</li>
+              <li><strong>Cost control.</strong> Each agent run has a USD cap, and a daily usage guard stops new work when it's reached.</li>
+            </ul>
+            <p>What's deliberately not on this page: the exact command rules, the prompts, and how the phone and watch connect. Publishing those would be a map for getting around the guardrails.</p>
+          </section>
+
+          <section class="cs-sec" id="fit">
+            <div class="cs-rule" aria-hidden="true"></div>
+            <h2>Where RBUILDS fits</h2>
+            <p>RBUILDS is my AI-agents work, alongside <a href="/work/aria-controlled-response-ai/">ARIA</a>, the assistant that knows when not to answer, and Ru Bot, the chat on <a href="/">this site's homepage</a>, which answers only from the site's own content. The same rule runs through all three: the AI does the work, and a person stays in charge of anything that's hard to undo.</p>
+            <p class="cs-note"><strong>Written by</strong> Ruther Bergonia, Software Systems Architect &amp; Senior Full-Stack Engineer, Metro Manila. I designed and built RBUILDS. <a href="/about-ruther-bergonia/">More about me</a>.</p>
+            <h3>Related case studies</h3>
+            <div class="cs-related">
+              <a href="/work/aria-controlled-response-ai/"><div class="cs-related-in"><span>ARIA: a controlled-response AI assistant</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></div></a>
+              <a href="/work/suri-research-information-system/"><div class="cs-related-in"><span>SURI: a research information system for UP Manila</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></div></a>
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <section class="m3-talk">
+        <div class="m3-end">
+          <i class="end-orb" aria-hidden="true"></i>
+          <i class="end-orb" aria-hidden="true"></i>
+          <i class="end-orb" aria-hidden="true"></i>
+          <div class="end-in">
+            <h2>Have a system worth building properly?</h2>
+            <p>Tell me what you're building and what's getting in the way. I'll come back with an honest read on whether I'm the right fit, and how I'd approach it. Replies within one business day.</p>
+            <div class="btn-row">
+              <a class="btn primary" href="mailto:ruther.bergonia@gmail.com">ruther.bergonia@gmail.com</a>
+              <a class="btn" href="https://www.linkedin.com/in/ruther-bergonia-a9959813a/" rel="noopener">LinkedIn</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <div><strong>Ruther Bergonia</strong> · Systems architect · Metro Manila</div>
+      <nav><a href="/">Home</a><a href="/work/">Work</a><a href="/services/">Services</a><a href="/about-ruther-bergonia/">About</a><a href="/contact/">Contact</a><a href="/assets/ruther-bergonia-resume.pdf" target="_blank" rel="noopener">CV</a><a href="https://github.com/rockyru" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/ruther-bergonia-a9959813a/" rel="noopener">LinkedIn</a></nav>
+      <div>© 2027</div>
+    </footer>
+  </body>
 </html>

@@ -16,14 +16,26 @@ nav.innerHTML = `<header><button type="button" aria-label="Close menu">${icon('m
 <nav aria-label="Phone menu">
 ${group('Products', [[home + '#products', 'See all five'], ['https://github.com/rockyru/nostd', 'nostd'], ['https://dxlab.cloud', 'DXLAB'], ['https://sprntr.dev', 'Sprntr'], ['https://cntxtqry.com', 'CNTXTQRY'], ['https://regov.app', 'RE:GOV']])}
 ${group('Work', [['/work/', 'All case studies'], ['/work/suri-research-information-system/', 'SURI'], ['/work/go-aral-graduate-support-platform/', 'GO-ARAL'], ['/work/aria-controlled-response-ai/', 'ARIA'], ['/work/race-platform-orchestration/', 'TRACE'], ['/work/rbuilds-ai-engineering-team/', 'RBUILDS']])}
-<a href="${home}#experience">Experience</a>
 <a href="/services/">Services</a>
 <a href="/about-ruther-bergonia/">About</a>
+<a href="/contact/">Contact</a>
 <div class="go-to"><a href="${home}#ask">Ask Ru Bot<span>${icon(CHAT)}</span></a><a href="${home}#talk">Get in touch<span>${icon(RIGHT)}</span></a><a href="/assets/ruther-bergonia-resume.pdf">Résumé<span>${icon(RIGHT)}</span></a><a href="https://github.com/rockyru">GitHub<span>${icon(OUT)}</span></a></div>
 </nav>`;
 document.body.append(nav);
+// Mark active mobile drawer link matching current pathname
+const path = location.pathname.replace(/\/?$/, '/');
+nav.querySelectorAll('a[href]').forEach(a => {
+  const href = a.getAttribute('href');
+  if (!href || /^https?:|#|assets/.test(href)) return;
+  const norm = href.replace(/\/?$/, '/');
+  if (norm === path) {
+    a.setAttribute('aria-current', 'page');
+    const det = a.closest('details');
+    if (det) det.querySelector('summary')?.classList.add('is-current');
+  }
+});
 open.addEventListener('click', () => { nav.showModal(); nav.scrollTop = 0; });
 nav.addEventListener('click', e => { if (e.target.closest('header button, a')) nav.close(); });
 nav.addEventListener('close', () => nav.querySelectorAll('details[open]').forEach(d => { d.open = false; }));
-matchMedia(home ? '(min-width: 961px)' : '(min-width: 861px)').addEventListener('change', e => { if (e.matches && nav.open) nav.close(); });
+matchMedia('(min-width: 961px)').addEventListener('change', e => { if (e.matches && nav.open) nav.close(); });
 }

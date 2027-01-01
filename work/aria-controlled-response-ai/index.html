@@ -18,31 +18,38 @@
     <meta property="og:locale" content="en_US" />
     <meta property="og:url" content="https://rmbergonia.com/work/aria-controlled-response-ai/" />
     <meta property="og:title" content="ARIA Case Study: A Controlled-Response AI Assistant for Research Support" />
-    <meta
-      property="og:description"
-      content="An AI-assisted support platform that answers research inquiries from approved information sources, routes out-of-scope questions to a human, and creates tracked tickets."
-    />
-
-    <!-- Twitter / X -->
+    <meta property="og:description" content="An AI-assisted support platform that answers research inquiries from approved information sources, routes out-of-scope questions to a human, and creates tracked tickets." />
     <meta property="og:image" content="https://rmbergonia.com/images/og-aria.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="ARIA case study: AI that knows when not to answer" />
+
+    <!-- Twitter / X -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="ARIA Case Study: A Controlled-Response AI Assistant for Research Support" />
-    <meta
-      name="twitter:description"
-      content="An AI-assisted support platform that answers research inquiries from approved information sources, routes out-of-scope questions to a human, and creates tracked tickets."
-    />
+    <meta name="twitter:description" content="An AI-assisted support platform that answers research inquiries from approved information sources, routes out-of-scope questions to a human, and creates tracked tickets." />
     <meta name="twitter:image" content="https://rmbergonia.com/images/og-aria.png" />
 
     <link rel="icon" href="/assets/rmb-mark.svg" type="image/svg+xml" />
-  <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="/assets/site.css?v=20270101" />
-    <link rel="stylesheet" href="/assets/nav.css?v=20270101" />
-    <link rel="stylesheet" href="/assets/chat.css?v=20270101" />
-    <script defer src="/assets/rubot.js?v=20270101"></script>
-    <script defer src="/assets/nav.js?v=20270101"></script>
+    <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/assets/site.css?v=20270101b" />
+    <link rel="stylesheet" href="/assets/nav.css?v=20270101b" />
+    <link rel="stylesheet" href="/assets/chat.css?v=20270101b" />
+    <link rel="stylesheet" href="/assets/motion.css?v=20270101b" />
+    <script>
+      document.documentElement.classList.add('js');
+      if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        const c = document.documentElement.classList;
+        c.add('live');
+        setTimeout(() => c.contains('ready') || c.remove('live'), 4000);
+      }
+    </script>
+    <script defer src="/assets/vendor/gsap.min.js"></script>
+    <script defer src="/assets/vendor/ScrollTrigger.min.js"></script>
+    <script defer src="/assets/vendor/lenis.min.js"></script>
+    <script defer src="/assets/motion.js?v=20270101b"></script>
+    <script defer src="/assets/rubot.js?v=20270101b"></script>
+    <script defer src="/assets/nav.js?v=20270101b"></script>
 
     <script type="application/ld+json">
 {
@@ -113,80 +120,126 @@
 }
     </script>
   </head>
-  <body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="topbar">
-  <a class="brand" href="/"><svg viewBox="0 0 160 160" fill="currentColor" aria-hidden="true"><path d="M147.22,124.99l.2,22.96-67.4.05-.3-38.21c-5.07,20.91-20.84,36.39-42.43,38-8.19.61-16.08.05-24.72.14l.47-91.57c.12-23.5,19.87-43.14,43.16-43.97,16.52-.59,31.84-.62,48.27.03,23.3.91,41.54,20.86,42.74,43.68.44,8.32.15,15.7.14,24.03l-38.03.34c21.38,4.78,37.72,22.19,37.91,44.54ZM93.69,100.97c4.42-.69,7.11-4.16,6.97-8.38l.05-33.99-33.37.2c-4.77-.18-7.94,3.21-8.36,7.83l.03,34.22,34.68.12Z"/></svg><div><div class="name">Ruther Bergonia</div><div class="sub muted">Systems architect · Manila</div></div></a>
-  <nav class="site" aria-label="Main"><a href="/#products">Products</a><a href="/work/">Work</a><a href="/about-ruther-bergonia/">About</a><a href="/contact/">Contact</a></nav>
-  <div class="right">
-    <a class="btn" href="/#ask">Ask Ru Bot</a>
-    <a class="btn primary" href="mailto:ruther.bergonia@gmail.com">Email me</a>
-  </div>
-</header>
-<main class="page" id="main">
-<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/work/">Work</a><span>/</span><span>ARIA</span></nav>
-<p class="eyebrow">Case study · Controlled-response AI assistant</p>
-<h1>AI that knows when not to answer.</h1>
-<p class="lead">ARIA is an AI-assisted support platform designed to answer research inquiries from approved information sources, routing anything outside its scope to a human rather than guessing, and automatically creating tracked tickets for follow-up.</p>
-<div class="pill-row"><span class="pill">AI integration</span><span class="pill">Support automation</span><span class="pill">Claude · RAG</span><span class="pill">Keyword retrieval</span><span class="pill">Laravel</span></div>
-<div class="stat-row four">
-  <div class="stat sm"><b>Architect &amp; Developer</b><span>Role</span></div>
-  <div class="stat sm"><b>Research support</b><span>Domain</span></div>
-  <div class="stat sm"><b>Claude · RAG</b><span>AI</span></div>
-  <div class="stat sm"><b>Controlled-response AI</b><span>Focus</span></div>
-</div>
+  <body class="m3-page">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="topbar">
+      <a class="brand" href="/"><svg viewBox="0 0 160 160" fill="currentColor" aria-hidden="true"><path d="M147.22,124.99l.2,22.96-67.4.05-.3-38.21c-5.07,20.91-20.84,36.39-42.43,38-8.19.61-16.08.05-24.72.14l.47-91.57c.12-23.5,19.87-43.14,43.16-43.97,16.52-.59,31.84-.62,48.27.03,23.3.91,41.54,20.86,42.74,43.68.44,8.32.15,15.7.14,24.03l-38.03.34c21.38,4.78,37.72,22.19,37.91,44.54ZM93.69,100.97c4.42-.69,7.11-4.16,6.97-8.38l.05-33.99-33.37.2c-4.77-.18-7.94,3.21-8.36,7.83l.03,34.22,34.68.12Z"/></svg><div><div class="name">Ruther Bergonia</div><div class="sub muted">Systems architect · Manila</div></div></a>
+      <nav class="site" aria-label="Main"><a href="/#products">Products</a><a href="/work/" aria-current="page">Work</a><a href="/services/">Services</a><a href="/about-ruther-bergonia/">About</a><a href="/contact/">Contact</a></nav>
+      <div class="right">
+        <a class="btn primary" href="/contact/">Get in touch</a>
+      </div>
+    </header>
+    <div class="read-progress" aria-hidden="true"><span></span></div>
 
-<section class="section">
-  <h2 class="num">The problem ARIA solves</h2>
-  <p>Research administration offices field a constant stream of inquiries, most of them answerable from existing policies, guidelines, and records. Answering them by hand consumes staff time; leaving them unanswered erodes trust in the office.</p>
-  <p>A generic chatbot is the wrong fix for an institutional setting. When an AI assistant speaks for a university office, a confidently wrong answer is worse than no answer at all.</p>
-</section>
+    <main class="page" id="main">
+      <div class="m3-hero">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/work/">Work</a><span>/</span><span>ARIA</span></nav>
+        <h1>AI that knows when <em>not to answer.</em></h1>
+        <p class="lead">ARIA is an AI-assisted support platform designed to answer research inquiries from approved information sources, routing anything outside its scope to a human rather than guessing, and automatically creating tracked tickets for follow-up.</p>
+        <div class="pill-row"><span class="pill">AI integration</span><span class="pill">Support automation</span><span class="pill">Claude · RAG</span><span class="pill">Keyword retrieval</span><span class="pill">Laravel</span></div>
+        <div class="m3-facts">
+          <div class="m3-fact meta"><b>Architect &amp; Developer</b><span>Role</span></div>
+          <div class="m3-fact meta"><b>Research support</b><span>Domain</span></div>
+          <div class="m3-fact meta"><b>Claude · RAG</b><span>AI</span></div>
+          <div class="m3-fact meta"><b>Controlled-response AI</b><span>Focus</span></div>
+        </div>
+      </div>
 
-<section class="section">
-  <h2 class="num">Why ARIA only gives controlled responses</h2>
-  <p>ARIA is built on a controlled-response architecture with three rules.</p>
-  <div class="steps">
-    <div class="step"><h3>Approved sources only</h3><p>The assistant answers from approved information sources via retrieval-augmented generation, not from open-ended model knowledge.</p></div>
-    <div class="step"><h3>Human handoff</h3><p>Anything outside the assistant's scope routes to a human rather than being guessed at.</p></div>
-    <div class="step"><h3>Tracked follow-up</h3><p>Inquiries that need follow-up automatically become tracked tickets, so nothing disappears into a chat log.</p></div>
-  </div>
-  <p>The assistant is powered by Claude. The hard part wasn't the model; it was the refusal behaviour. The same responsible-AI stance runs through all of my AI work: AI should reduce operational risk, not add it.</p>
-</section>
+      <div class="m3-stage-wrap">
+        <div class="m3-stage" data-tint="yellow">
+          <i class="stage-orb a" aria-hidden="true"></i>
+          <i class="stage-orb b" aria-hidden="true"></i>
+          <i class="stage-orb c" aria-hidden="true"></i>
+          <figure class="m3-fig m3-stage-body">
+            <div class="m3-parallax">
+              <div class="m3-frame">
+                <img width="1600" height="1006" src="/images/suri-screen-reports.webp" alt="Custom Report with ARIA grounded research assistant inside SURI" />
+              </div>
+            </div>
+            <figcaption>Custom Report with ARIA · grounded in approved institutional research records</figcaption>
+          </figure>
+        </div>
+      </div>
 
-<section class="section">
-  <h2 class="num">How ARIA is built</h2>
-  <p>For engineers and technical recruiters: how ARIA is actually built, as of 2026. There are two surfaces.</p>
-  <ul>
-    <li><strong>Public assistant.</strong> Runs on the office's Next.js 16 site with the Anthropic SDK and Claude Haiku 4.5, streamed, with a low temperature and a hard cap on output. Only the last six messages are sent, each trimmed, and requests are rate-limited per IP.</li>
-    <li><strong>Retrieval.</strong> Keyword-scored retrieval over the office's own content: one chunk per FAQ, downloadable file and page, scored by length-normalised term frequency with a title boost, top six, each windowed around the query. No embeddings or vector database, on purpose: the corpus is small, fully controlled, and the sensitive fields upstream are encrypted.</li>
-    <li><strong>Grounding.</strong> The system prompt is a cached facts block plus a per-query context block, and the model may answer only from those. Links in the reply are checked against an allowlist built from the facts and the retrieved chunks; anything else is stripped while streaming.</li>
-    <li><strong>Handoff.</strong> When the assistant cannot answer, or the visitor asks for a person, the reply ends with a marker that opens a ticket form. The ticket is created in SURI's help desk with a year-numbered reference, the transcript attached, and an acknowledgement email carrying a reply token. If SURI is unreachable, the ticket falls back to email with a local reference.</li>
-    <li><strong>Privacy.</strong> Conversations live only in the visitor's browser session. Both the public and the staff AI features sit behind environment flags that default to off.</li>
-    <li><strong>Staff assistant inside SURI.</strong> A Laravel service on Claude Sonnet 4.6 with seven read-only tools (worklist, documents, SURI records, analytics, bibliometrics, ranking, email drafting) that return totals, breakdowns and samples of at most 15 rows. Each tool maps to a permission; tools the user cannot run are not offered to the model at all, and the tool loop is capped. Session context tells the model who is asking, where they are in the app and the office's current counts.</li>
-    <li><strong>Audit and retention.</strong> One audit row per turn stores hashes and lengths of prompt and reply rather than text, tokens, latency, tool calls, referenced records and a prompt-injection heuristic flag. Verbatim capture requires the feature on, per-turn consent and an identified user, and is purged after 30 days; rows are kept two years. Reading the log is permission-gated and itself audited. Retention and purge run as scheduled commands.</li>
-  </ul>
-</section>
+      <div class="cs-layout">
+        <nav class="cs-toc" aria-label="On this page">
+          <a href="#problem">The problem</a>
+          <a href="#rules">Controlled responses</a>
+          <a href="#build">How ARIA is built</a>
+          <a href="#ecosystem">Where ARIA fits</a>
+        </nav>
 
-<section class="section">
-  <h2 class="num">Where ARIA fits</h2>
-  <p>ARIA operates in the same research-platform ecosystem as <a href="/work/suri-research-information-system/">SURI</a>, the research information system at UP Manila. Alongside both, <a href="/work/race-platform-orchestration/">TRACE</a> is the research-team workspace being built on SURI's API and records, so the office, its assistant and its research teams work from one set of data.</p>
-  <p class="note"><strong>Written by</strong> Ruther Bergonia, Software Systems Architect &amp; Senior Full-Stack Engineer, Metro Manila. I designed ARIA's controlled-response architecture. <a href="/about-ruther-bergonia/">More about me</a>.</p>
-  <h3>Related case studies</h3>
-  <div class="related"><a href="/work/suri-research-information-system/"><span>SURI: a research information system for UP Manila</span><span>→</span></a><a href="/work/race-platform-orchestration/"><span>TRACE: a collaboration workspace for research teams</span><span>→</span></a></div>
-</section>
+        <div class="cs-article">
+          <section class="cs-sec" id="problem">
+            <div class="cs-rule" aria-hidden="true"></div>
+            <h2>The problem ARIA solves</h2>
+            <p>Research administration offices field a constant stream of inquiries, most of them answerable from existing policies, guidelines, and records. Answering them by hand consumes staff time; leaving them unanswered erodes trust in the office.</p>
+            <p>A generic chatbot is the wrong fix for an institutional setting. When an AI assistant speaks for a university office, a confidently wrong answer is worse than no answer at all.</p>
+          </section>
 
-<div class="cta">
-  <p class="eyebrow">Start here</p>
-  <h2>Have a system worth building properly?</h2>
-  <p>Tell me what you're building and what's getting in the way. I'll come back with an honest read on whether I'm the right fit, and how I'd approach it. Replies within one business day.</p>
-  <div class="btn-row"><a class="btn primary" href="mailto:ruther.bergonia@gmail.com">ruther.bergonia@gmail.com</a><a class="btn" href="https://www.linkedin.com/in/ruther-bergonia-a9959813a/" rel="noopener">LinkedIn</a></div>
-</div>
+          <section class="cs-sec" id="rules">
+            <div class="cs-rule" aria-hidden="true"></div>
+            <h2>Why ARIA only gives controlled responses</h2>
+            <p>ARIA is built on a controlled-response architecture with three rules.</p>
+            <div class="m3-steps">
+              <div class="spine" aria-hidden="true"><div class="spine-fill"></div></div>
+              <div class="m3-step"><span class="step-node" aria-hidden="true">1</span><h3>Approved sources only</h3><p>The assistant answers from approved information sources via retrieval-augmented generation, not from open-ended model knowledge.</p></div>
+              <div class="m3-step"><span class="step-node" aria-hidden="true">2</span><h3>Human handoff</h3><p>Anything outside the assistant's scope routes to a human rather than being guessed at.</p></div>
+              <div class="m3-step"><span class="step-node" aria-hidden="true">3</span><h3>Tracked follow-up</h3><p>Inquiries that need follow-up automatically become tracked tickets, so nothing disappears into a chat log.</p></div>
+            </div>
+            <p>The assistant is powered by Claude. The hard part wasn't the model; it was the refusal behaviour. The same responsible-AI stance runs through all of my AI work: AI should reduce operational risk, not add it.</p>
+          </section>
 
-</main>
-<footer class="foot">
-  <div><strong>Ruther Bergonia</strong> · Systems architect · Metro Manila</div>
-  <nav><a href="/">Home</a><a href="/work/">Work</a><a href="/services/">Services</a><a href="/about-ruther-bergonia/">About</a><a href="/contact/">Contact</a><a href="/assets/ruther-bergonia-resume.pdf" target="_blank" rel="noopener">CV</a><a href="https://github.com/rockyru" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/ruther-bergonia-a9959813a/" rel="noopener">LinkedIn</a></nav>
-  <div>© 2027</div>
-</footer>
-</body>
+          <section class="cs-sec" id="build">
+            <div class="cs-rule" aria-hidden="true"></div>
+            <h2>How ARIA is built</h2>
+            <p>For engineers and technical recruiters: how ARIA is actually built, as of 2026. There are two surfaces.</p>
+            <ul class="cs-specs">
+              <li><strong>Public assistant.</strong> Runs on the office's Next.js 16 site with the Anthropic SDK and Claude Haiku 4.5, streamed, with a low temperature and a hard cap on output. Only the last six messages are sent, each trimmed, and requests are rate-limited per IP.</li>
+              <li><strong>Retrieval.</strong> Keyword-scored retrieval over the office's own content: one chunk per FAQ, downloadable file and page, scored by length-normalised term frequency with a title boost, top six, each windowed around the query. No embeddings or vector database, on purpose: the corpus is small, fully controlled, and the sensitive fields upstream are encrypted.</li>
+              <li><strong>Grounding.</strong> The system prompt is a cached facts block plus a per-query context block, and the model may answer only from those. Links in the reply are checked against an allowlist built from the facts and the retrieved chunks; anything else is stripped while streaming.</li>
+              <li><strong>Handoff.</strong> When the assistant cannot answer, or the visitor asks for a person, the reply ends with a marker that opens a ticket form. The ticket is created in SURI's help desk with a year-numbered reference, the transcript attached, and an acknowledgement email carrying a reply token. If SURI is unreachable, the ticket falls back to email with a local reference.</li>
+              <li><strong>Privacy.</strong> Conversations live only in the visitor's browser session. Both the public and the staff AI features sit behind environment flags that default to off.</li>
+              <li><strong>Staff assistant inside SURI.</strong> A Laravel service on Claude Sonnet 4.6 with seven read-only tools (worklist, documents, SURI records, analytics, bibliometrics, ranking, email drafting) that return totals, breakdowns and samples of at most 15 rows. Each tool maps to a permission; tools the user cannot run are not offered to the model at all, and the tool loop is capped. Session context tells the model who is asking, where they are in the app and the office's current counts.</li>
+              <li><strong>Audit and retention.</strong> One audit row per turn stores hashes and lengths of prompt and reply rather than text, tokens, latency, tool calls, referenced records and a prompt-injection heuristic flag. Verbatim capture requires the feature on, per-turn consent and an identified user, and is purged after 30 days; rows are kept two years. Reading the log is permission-gated and itself audited. Retention and purge run as scheduled commands.</li>
+            </ul>
+          </section>
+
+          <section class="cs-sec" id="ecosystem">
+            <div class="cs-rule" aria-hidden="true"></div>
+            <h2>Where ARIA fits</h2>
+            <p>ARIA operates in the same research-platform ecosystem as <a href="/work/suri-research-information-system/">SURI</a>, the research information system at UP Manila. Alongside both, <a href="/work/race-platform-orchestration/">TRACE</a> is the research-team workspace being built on SURI's API and records, so the office, its assistant and its research teams work from one set of data.</p>
+            <p class="cs-note"><strong>Written by</strong> Ruther Bergonia, Software Systems Architect &amp; Senior Full-Stack Engineer, Metro Manila. I designed ARIA's controlled-response architecture. <a href="/about-ruther-bergonia/">More about me</a>.</p>
+            <h3>Related case studies</h3>
+            <div class="cs-related">
+              <a href="/work/suri-research-information-system/"><div class="cs-related-in"><span>SURI: a research information system for UP Manila</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></div></a>
+              <a href="/work/race-platform-orchestration/"><div class="cs-related-in"><span>TRACE: a collaboration workspace for research teams</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></div></a>
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <section class="m3-talk">
+        <div class="m3-end">
+          <i class="end-orb" aria-hidden="true"></i>
+          <i class="end-orb" aria-hidden="true"></i>
+          <i class="end-orb" aria-hidden="true"></i>
+          <div class="end-in">
+            <h2>Have a system worth building properly?</h2>
+            <p>Tell me what you're building and what's getting in the way. I'll come back with an honest read on whether I'm the right fit, and how I'd approach it. Replies within one business day.</p>
+            <div class="btn-row">
+              <a class="btn primary" href="mailto:ruther.bergonia@gmail.com">ruther.bergonia@gmail.com</a>
+              <a class="btn" href="https://www.linkedin.com/in/ruther-bergonia-a9959813a/" rel="noopener">LinkedIn</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <div><strong>Ruther Bergonia</strong> · Systems architect · Metro Manila</div>
+      <nav><a href="/">Home</a><a href="/work/">Work</a><a href="/services/">Services</a><a href="/about-ruther-bergonia/">About</a><a href="/contact/">Contact</a><a href="/assets/ruther-bergonia-resume.pdf" target="_blank" rel="noopener">CV</a><a href="https://github.com/rockyru" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/ruther-bergonia-a9959813a/" rel="noopener">LinkedIn</a></nav>
+      <div>© 2027</div>
+    </footer>
+  </body>
 </html>
