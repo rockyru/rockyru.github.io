@@ -25,5 +25,5 @@ document.body.append(nav);
 open.addEventListener('click', () => { nav.showModal(); nav.scrollTop = 0; });
 nav.addEventListener('click', e => { if (e.target.closest('header button, a')) nav.close(); });
 nav.addEventListener('close', () => nav.querySelectorAll('details[open]').forEach(d => { d.open = false; }));
-matchMedia('(min-width: 961px)').addEventListener('change', e => { if (e.matches && nav.open) nav.close(); });
+matchMedia(home ? '(min-width: 961px)' : '(min-width: 861px)').addEventListener('change', e => { if (e.matches && nav.open) nav.close(); });
 }
