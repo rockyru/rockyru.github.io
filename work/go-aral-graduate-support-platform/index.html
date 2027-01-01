@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>GO-ARAL Case Study: A Graduate Application & Ticketing Portal for UP Manila | Ruther Bergonia</title>
+    <title>GO-ARAL: Graduate Admissions Portal for UP Manila</title>
     <meta
       name="description"
-      content="How Ruther Bergonia built GO-ARAL, the application and ticketing portal at NGOHS, UP Manila, supporting ~1,000 graduate applicants annually — APIs, RBAC, reporting, and VPS deployment."
+      content="Case study: GO-ARAL handles about 1,000 graduate applicants a year and 200 support requests a month at UP Manila, with role-based access and reporting."
     />
     <meta name="author" content="Ruther Bergonia" />
     <meta name="robots" content="index, follow, max-image-preview:large" />
@@ -35,55 +35,81 @@
     <meta name="twitter:image" content="https://rmbergonia.com/images/aral.png" />
 
     <link rel="icon" href="/assets/rmb-mark.svg" type="image/svg+xml" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="/assets/site.css" />
+  <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/assets/site.css?v=20270101" />
+    <link rel="stylesheet" href="/assets/nav.css?v=20270101" />
+    <link rel="stylesheet" href="/assets/chat.css?v=20270101" />
+    <script defer src="/assets/rubot.js?v=20270101"></script>
+    <script defer src="/assets/nav.js?v=20270101"></script>
 
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "TechArticle",
+      "@id": "https://rmbergonia.com/work/go-aral-graduate-support-platform/#article",
+      "headline": "GO-ARAL Case Study: A Graduate Application & Ticketing Portal for UP Manila",
+      "description": "Case study: GO-ARAL handles about 1,000 graduate applicants a year and 200 support requests a month at UP Manila, with role-based access and reporting.",
+      "image": "https://rmbergonia.com/images/aral.png",
+      "inLanguage": "en",
+      "dateModified": "2027-01-01",
+      "author": {
+        "@id": "https://rmbergonia.com/#ruther-bergonia"
+      },
+      "mainEntityOfPage": "https://rmbergonia.com/work/go-aral-graduate-support-platform/",
+      "keywords": "GO-ARAL, graduate admissions portal, ticketing system, UP Manila, NGOHS, institutional software, RBAC, reporting",
+      "about": {
+        "@type": "SoftwareApplication",
+        "name": "GO-ARAL",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web"
+      },
+      "datePublished": "2026-09-16",
+      "isPartOf": {
+        "@id": "https://rmbergonia.com/#website"
+      },
+      "publisher": {
+        "@id": "https://rmbergonia.com/#ruther-bergonia"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://rmbergonia.com/work/go-aral-graduate-support-platform/#breadcrumb",
+      "itemListElement": [
         {
-          "@type": "TechArticle",
-          "@id": "https://rmbergonia.com/work/go-aral-graduate-support-platform/#article",
-          "headline": "GO-ARAL Case Study: A Graduate Application & Ticketing Portal for UP Manila",
-          "description": "How Ruther Bergonia built GO-ARAL, the application and ticketing portal at NGOHS, UP Manila, supporting ~1,000 graduate applicants annually — APIs, RBAC, reporting, and VPS deployment.",
-          "image": "https://rmbergonia.com/images/aral.png",
-          "inLanguage": "en",
-          "dateModified": "2026-09-16",
-          "author": { "@id": "https://rmbergonia.com/#ruther-bergonia" },
-          "mainEntityOfPage": "https://rmbergonia.com/work/go-aral-graduate-support-platform/",
-          "keywords": "GO-ARAL, graduate admissions portal, ticketing system, UP Manila, NGOHS, institutional software, RBAC, reporting",
-          "about": {
-            "@type": "SoftwareApplication",
-            "name": "GO-ARAL",
-            "applicationCategory": "BusinessApplication",
-            "operatingSystem": "Web"
-          }
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://rmbergonia.com/"
         },
         {
-          "@type": "BreadcrumbList",
-          "@id": "https://rmbergonia.com/work/go-aral-graduate-support-platform/#breadcrumb",
-          "itemListElement": [
-            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://rmbergonia.com/" },
-            { "@type": "ListItem", "position": 2, "name": "Work", "item": "https://rmbergonia.com/work/" },
-            { "@type": "ListItem", "position": 3, "name": "GO-ARAL Graduate Support Platform", "item": "https://rmbergonia.com/work/go-aral-graduate-support-platform/" }
-          ]
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Work",
+          "item": "https://rmbergonia.com/work/"
         },
         {
-          "@type": "Person",
-          "@id": "https://rmbergonia.com/#ruther-bergonia",
-          "name": "Ruther Bergonia",
-          "url": "https://rmbergonia.com/",
-          "jobTitle": "Software Systems Architect & Senior Full-Stack Engineer",
-          "sameAs": [
-            "https://github.com/rockyru",
-            "https://www.linkedin.com/in/ruther-bergonia-a9959813a/"
-          ]
+          "@type": "ListItem",
+          "position": 3,
+          "name": "GO-ARAL Graduate Support Platform",
+          "item": "https://rmbergonia.com/work/go-aral-graduate-support-platform/"
         }
       ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://rmbergonia.com/#ruther-bergonia",
+      "name": "Ruther Bergonia",
+      "url": "https://rmbergonia.com/",
+      "jobTitle": "Software Systems Architect & Senior Full-Stack Engineer",
+      "sameAs": [
+        "https://github.com/rockyru",
+        "https://www.linkedin.com/in/ruther-bergonia-a9959813a/"
+      ]
     }
+  ]
+}
     </script>
   </head>
   <body>
@@ -108,16 +134,16 @@
   <div class="stat sm"><b>Portal / Ticketing / RBAC</b><span>Focus</span></div>
   <div class="stat sm"><b>2021 — 2025</b><span>Period</span></div>
 </div>
-<figure><img src="/images/aral.png" alt="GO-ARAL graduate application portal"><figcaption>GO-ARAL applicant portal</figcaption></figure>
+<figure><img width="1600" height="866" src="/images/aral.webp" alt="GO-ARAL graduate application portal"><figcaption>GO-ARAL applicant portal</figcaption></figure>
 
 <section class="section">
-  <div class="num">01 · The problem</div>
+  <h2 class="num">The problem GO-ARAL solves</h2>
   <p>NGOHS coordinates graduate admissions for the health sciences at UP Manila, a process that concentrates roughly a thousand applicants into recurring admission cycles, each generating applications, records, and a steady stream of support questions.</p>
   <p>Handling that volume without dedicated systems means records living in ad-hoc files and support arriving through unstructured channels, with no way to track what has been answered, resolved, or dropped.</p>
 </section>
 
 <section class="section">
-  <div class="num">02 · What was built</div>
+  <h2 class="num">What I built</h2>
   <p>Two systems, designed to work together.</p>
   <div class="grid2">
     <div class="box"><h3>GO-ARAL</h3><p>The applicant-facing application and ticketing portal, where graduate applicants apply and where their support requests become tracked tickets instead of lost emails.</p></div>
@@ -127,7 +153,7 @@
 </section>
 
 <section class="section">
-  <div class="num">03 · Outcome</div>
+  <h2 class="num">What GO-ARAL handles today</h2>
   <div class="stat-row">
     <div class="stat"><b>~1,000</b><span>applicants a year</span></div>
     <div class="stat"><b>~200</b><span>support requests a month</span></div>
@@ -137,7 +163,7 @@
 </section>
 
 <section class="section">
-  <div class="num">04 · Lessons carried forward</div>
+  <h2 class="num">What I carried into later systems</h2>
   <p>GO-ARAL and DRMS were where the pattern that now defines my institutional work took shape: architect the APIs and schemas first, treat access control as a first-class design concern, own the deployment, and stay through training and post-deployment support. That same pattern later scaled up into <a href="/work/suri-research-information-system/">SURI</a>, the university-wide research information system.</p>
   <p class="note"><strong>Written by</strong> Ruther Bergonia, Software Systems Architect &amp; Senior Full-Stack Engineer, Metro Manila. I built GO-ARAL and DRMS as Senior ICT Assistant at NGOHS, UP Manila (2021–2025). <a href="/about-ruther-bergonia/">More about me</a>.</p>
   <h3>Related case studies</h3>

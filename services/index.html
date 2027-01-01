@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Sprntr — Website, Inquiries &amp; Booking for Philippine Service Businesses, from ₱999 a month</title>
+    <title>Sprntr: Website &amp; Online Booking for Philippine Businesses</title>
     <meta
       name="description"
-      content="Sprntr gives Philippine service businesses a website, online booking and customer records in one place. Plans from ₱999 a month, with no contract. Built by Ruther Bergonia."
+      content="A website, online booking and customer records for Philippine service businesses. Sprntr plans start at ₱999 a month, with no contract. By Ruther Bergonia."
     />
     <meta name="author" content="Ruther Bergonia" />
     <meta name="robots" content="index, follow, max-image-preview:large" />
@@ -28,149 +28,152 @@
     <meta name="twitter:image" content="https://rmbergonia.com/images/og-services.png" />
 
     <link rel="icon" href="/assets/rmb-mark.svg" type="image/svg+xml" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&family=Inter+Tight:wght@500;600;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="/assets/site.css" />
+  <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/assets/site.css?v=20270101" />
+    <link rel="stylesheet" href="/assets/nav.css?v=20270101" />
+    <link rel="stylesheet" href="/assets/chat.css?v=20270101" />
+    <script defer src="/assets/rubot.js?v=20270101"></script>
+    <script defer src="/assets/nav.js?v=20270101"></script>
 
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "Service",
+      "@id": "https://rmbergonia.com/services/#sprntr",
+      "name": "Sprntr",
+      "url": "https://sprntr.dev/",
+      "serviceType": "Website, customer records and online booking for service businesses",
+      "provider": {
+        "@type": "Person",
+        "name": "Ruther Bergonia",
+        "url": "https://rmbergonia.com/",
+        "email": "mailto:ruther.bergonia@gmail.com",
+        "@id": "https://rmbergonia.com/#ruther-bergonia"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "Philippines"
+      },
+      "description": "Sprntr gives Philippine service businesses a website, online booking and customer records in one place. Plans from ₱999 a month, with no contract.",
+      "offers": [
         {
-          "@type": "Service",
-          "@id": "https://rmbergonia.com/services/#sprntr",
-          "name": "Sprntr",
-          "url": "https://sprntr.dev/",
-          "serviceType": "Website, customer records and online booking for service businesses",
-          "provider": {
-            "@type": "Person",
-            "name": "Ruther Bergonia",
-            "url": "https://rmbergonia.com/",
-            "email": "mailto:ruther.bergonia@gmail.com"
+          "@type": "Offer",
+          "name": "Starter",
+          "priceCurrency": "PHP",
+          "price": "999",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "999",
+            "priceCurrency": "PHP",
+            "unitCode": "MON"
           },
-          "areaServed": {
-            "@type": "Country",
-            "name": "Philippines"
-          },
-          "description": "Sprntr gives Philippine service businesses a website, online booking and customer records in one place. Plans from ₱999 a month, with no contract.",
-          "offers": [
-            {
-              "@type": "Offer",
-              "name": "Starter",
-              "priceCurrency": "PHP",
-              "price": "999",
-              "priceSpecification": {
-                "@type": "UnitPriceSpecification",
-                "price": "999",
-                "priceCurrency": "PHP",
-                "unitCode": "MON"
-              },
-              "availability": "https://schema.org/InStock",
-              "url": "https://sprntr.dev/pricing"
-            },
-            {
-              "@type": "Offer",
-              "name": "Growth",
-              "priceCurrency": "PHP",
-              "price": "2499",
-              "priceSpecification": {
-                "@type": "UnitPriceSpecification",
-                "price": "2499",
-                "priceCurrency": "PHP",
-                "unitCode": "MON"
-              },
-              "availability": "https://schema.org/InStock",
-              "url": "https://sprntr.dev/pricing"
-            },
-            {
-              "@type": "Offer",
-              "name": "Storefront",
-              "priceCurrency": "PHP",
-              "price": "3999",
-              "priceSpecification": {
-                "@type": "UnitPriceSpecification",
-                "price": "3999",
-                "priceCurrency": "PHP",
-                "unitCode": "MON"
-              },
-              "availability": "https://schema.org/InStock",
-              "url": "https://sprntr.dev/pricing"
-            }
-          ]
+          "availability": "https://schema.org/InStock",
+          "url": "https://sprntr.dev/pricing"
         },
         {
-          "@type": "BreadcrumbList",
-          "itemListElement": [
-            {
-              "@type": "ListItem",
-              "position": 1,
-              "name": "Home",
-              "item": "https://rmbergonia.com/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 2,
-              "name": "Services",
-              "item": "https://rmbergonia.com/services/"
-            }
-          ]
+          "@type": "Offer",
+          "name": "Growth",
+          "priceCurrency": "PHP",
+          "price": "2499",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "2499",
+            "priceCurrency": "PHP",
+            "unitCode": "MON"
+          },
+          "availability": "https://schema.org/InStock",
+          "url": "https://sprntr.dev/pricing"
         },
         {
-          "@type": "FAQPage",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "Is there a contract?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "No. You pay one month at a time by GCash, Maya or bank transfer, and nothing is charged on its own. No payment is due when you choose a plan; Sprntr emails you how to pay once your workspace is set up."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "What happens if I stop paying?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Your workspace becomes read-only on the day your month ends, while your website and booking form keep working. The website goes offline 30 days later, and your records are due to be deleted at 90 days. You get an email before each step, and you can ask for a copy of your records."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Can I use my own domain?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes, on the Storefront plan. You buy and renew the domain yourself, and Sprntr connects it. Every plan also comes with a free yourbusiness.sprntr.dev address."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "I already have a Facebook page. Why do I need this?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Keep it; they do different jobs. Facebook reaches people who already follow you. The website is what people find when they search Google for what you sell, and its inquiries are saved with each customer's record instead of getting buried in chat."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Does it connect to Messenger?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes. Connect your Facebook Page and each new chat becomes a lead you can reply to from Sprntr. That's in every plan."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Can you build the website for me?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes, as a one-time project on top of your plan. A custom website is quoted after a call. A custom system, for things like stock, rentals, orders or staff roles, starts at ₱50,000. The scope, price and timeline are agreed in writing first."
-              }
-            }
-          ]
+          "@type": "Offer",
+          "name": "Storefront",
+          "priceCurrency": "PHP",
+          "price": "3999",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "3999",
+            "priceCurrency": "PHP",
+            "unitCode": "MON"
+          },
+          "availability": "https://schema.org/InStock",
+          "url": "https://sprntr.dev/pricing"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://rmbergonia.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://rmbergonia.com/services/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is there a contract?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. You pay one month at a time by GCash, Maya or bank transfer, and nothing is charged on its own. No payment is due when you choose a plan; Sprntr emails you how to pay once your workspace is set up."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens if I stop paying?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Your workspace becomes read-only on the day your month ends, while your website and booking form keep working. The website goes offline 30 days later, and your records are due to be deleted at 90 days. You get an email before each step, and you can ask for a copy of your records."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use my own domain?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, on the Storefront plan. You buy and renew the domain yourself, and Sprntr connects it. Every plan also comes with a free yourbusiness.sprntr.dev address."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "I already have a Facebook page. Why do I need this?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Keep it; they do different jobs. Facebook reaches people who already follow you. The website is what people find when they search Google for what you sell, and its inquiries are saved with each customer's record instead of getting buried in chat."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it connect to Messenger?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Connect your Facebook Page and each new chat becomes a lead you can reply to from Sprntr. That's in every plan."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you build the website for me?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, as a one-time project on top of your plan. A custom website is quoted after a call. A custom system, for things like stock, rentals, orders or staff roles, starts at ₱50,000. The scope, price and timeline are agreed in writing first."
+          }
         }
       ]
     }
+  ]
+}
     </script>
   </head>
   <body>
@@ -191,7 +194,7 @@
 <div class="btn-row"><a class="btn primary" href="https://sprntr.dev/build" rel="noopener">Get started ↗</a><a class="btn" href="#pricing">What it costs</a></div>
 
 <section class="section">
-  <div class="num">01 · What this fixes</div>
+  <h2 class="num">What Sprntr fixes</h2>
   <div class="grid2">
     <div class="box"><h3>They can't find you</h3><p>You search your own business on Google and get a map pin with no hours, no photos, no prices, or nothing at all. The customer moves on to the next result.</p></div>
     <div class="box"><h3>Bookings get lost</h3><p>Messages come in on Messenger, Instagram, and text. Someone replies late, or twice, or not at all. You only notice when the customer doesn't show.</p></div>
@@ -200,7 +203,7 @@
 </section>
 
 <section class="section">
-  <div class="num">02 · What every plan includes</div>
+  <h2 class="num">What every plan includes</h2>
   <div class="grid2">
     <div class="box"><h3>Website</h3><ul><li>A one-page website you set up from 10 designs</li><li>Your services, prices, photos, hours and a booking or inquiry form</li><li>A free yourbusiness.sprntr.dev address, with hosting and SSL</li><li>Change your words, prices and photos as often as you like</li></ul></div>
     <div class="box"><h3>Inquiries</h3><ul><li>Every inquiry saved with the customer's record and history</li><li>Facebook Messenger chats become leads you can reply to</li><li>A phone notification for each new inquiry</li><li>An alert if one waits 30 minutes for a reply</li></ul></div>
@@ -210,7 +213,7 @@
 </section>
 
 <section class="section">
-  <div class="num">03 · Clients · Real businesses, live now</div>
+  <h2 class="num">Businesses using Sprntr now</h2>
   <p>Three sites built for real businesses and live today. Open one; they're the real thing, not demos.</p>
   <div class="cards">
     <a class="card" href="https://lamour.sprntr.dev/" target="_blank" rel="noopener"><div class="card-word">Stickers, labels, standees, invitations.</div><div class="cb"><div class="ct">Lamour Printing Services</div><div class="cd">Print shop in Sampaloc, Manila. Sprntr's first pilot customer: every quote request lands in Lamour's own workspace and the team is emailed right away.</div><div class="cm">lamour.sprntr.dev</div></div></a>
@@ -220,7 +223,7 @@
 </section>
 
 <section class="section" id="pricing">
-  <div class="num">04 · What it costs</div>
+  <h2 class="num">What Sprntr costs</h2>
   <p>One monthly price, with no contract. Pay one month at a time by GCash, Maya or bank transfer. Nothing is charged on its own.</p>
   <div class="stat-row">
     <div class="price"><div class="amt">₱999</div><div class="per">a month · Starter</div><p style="margin:8px 0 0;font-size:15px">Your website and front desk.</p><ul><li>One-page website from 10 designs</li><li>Online booking and shared calendar</li><li>Customer records and Messenger</li><li>Free Android app</li></ul></div>
@@ -232,7 +235,7 @@
 </section>
 
 <section class="section">
-  <div class="num">05 · From choosing a plan to a live website</div>
+  <h2 class="num">From choosing a plan to a live website</h2>
   <div class="steps">
     <div class="step"><h3>Choose a plan</h3><p>Tell Sprntr your business name and which plan you want. No payment yet.</p></div>
     <div class="step"><h3>Pay for your first month</h3><p>Your workspace is set up and you get an email on how to pay, usually within one business day. Upload a photo of your receipt.</p></div>
@@ -242,7 +245,7 @@
 </section>
 
 <section class="section">
-  <div class="num">06 · Questions people ask</div>
+  <h2 class="num">Questions people ask</h2>
   <div class="faq">
     <details><summary>Is there a contract?</summary><p>No. You pay one month at a time by GCash, Maya or bank transfer, and nothing is charged on its own. No payment is due when you choose a plan; Sprntr emails you how to pay once your workspace is set up.</p></details>
     <details><summary>What happens if I stop paying?</summary><p>Your workspace becomes read-only on the day your month ends, while your website and booking form keep working. The website goes offline 30 days later, and your records are due to be deleted at 90 days. You get an email before each step, and you can ask for a copy of your records.</p></details>

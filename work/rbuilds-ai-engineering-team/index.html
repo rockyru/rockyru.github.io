@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>RBUILDS Case Study: An AI Software Engineering Team with Human Approval Gates | Ruther Bergonia</title>
+    <title>RBUILDS: An AI Software Team With Human Approval</title>
     <meta
       name="description"
-      content="How Ruther Bergonia built RBUILDS, a macOS app that runs a team of Claude agents (Coder, Reviewer, QA, Security, DevOps) on his repositories, with a human approving plans, outbound commands and merges."
+      content="Case study: RBUILDS runs Claude agents as Coder, Reviewer, QA, Security and DevOps on real repositories. A person approves every plan, command and merge."
     />
     <meta name="author" content="Ruther Bergonia" />
     <meta name="robots" content="index, follow, max-image-preview:large" />
@@ -37,59 +37,89 @@
     <meta name="twitter:image" content="https://rmbergonia.com/images/og-rbuilds.png" />
 
     <link rel="icon" href="/assets/rmb-mark.svg" type="image/svg+xml" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="/assets/site.css" />
+  <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/assets/site.css?v=20270101" />
+    <link rel="stylesheet" href="/assets/nav.css?v=20270101" />
+    <link rel="stylesheet" href="/assets/chat.css?v=20270101" />
+    <script defer src="/assets/rubot.js?v=20270101"></script>
+    <script defer src="/assets/nav.js?v=20270101"></script>
 
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "TechArticle",
+      "@id": "https://rmbergonia.com/work/rbuilds-ai-engineering-team/#article",
+      "headline": "RBUILDS Case Study: An AI Software Engineering Team with Human Approval Gates",
+      "description": "Case study: RBUILDS runs Claude agents as Coder, Reviewer, QA, Security and DevOps on real repositories. A person approves every plan, command and merge.",
+      "inLanguage": "en",
+      "dateModified": "2027-01-01",
+      "image": "https://rmbergonia.com/images/og-rbuilds.png",
+      "author": {
+        "@id": "https://rmbergonia.com/#ruther-bergonia"
+      },
+      "mainEntityOfPage": "https://rmbergonia.com/work/rbuilds-ai-engineering-team/",
+      "keywords": "RBUILDS, AI agents, AI software engineering team, Claude Agent SDK, human in the loop, approval gates, git worktrees, SwiftUI, RealityKit, developer tools",
+      "about": {
+        "@id": "https://rmbergonia.com/work/rbuilds-ai-engineering-team/#app"
+      },
+      "datePublished": "2026-11-12",
+      "isPartOf": {
+        "@id": "https://rmbergonia.com/#website"
+      },
+      "publisher": {
+        "@id": "https://rmbergonia.com/#ruther-bergonia"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://rmbergonia.com/work/rbuilds-ai-engineering-team/#app",
+      "name": "RBUILDS",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "macOS, iOS, watchOS",
+      "description": "A macOS app that runs an AI software engineering team (Coder, Reviewer, QA, Security, DevOps, Researcher, PM) on the Claude Agent SDK, with a human approving plans, outbound commands and merges. Own tool, in daily use, not for sale.",
+      "author": {
+        "@id": "https://rmbergonia.com/#ruther-bergonia"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://rmbergonia.com/work/rbuilds-ai-engineering-team/#breadcrumb",
+      "itemListElement": [
         {
-          "@type": "TechArticle",
-          "@id": "https://rmbergonia.com/work/rbuilds-ai-engineering-team/#article",
-          "headline": "RBUILDS Case Study: An AI Software Engineering Team with Human Approval Gates",
-          "description": "How Ruther Bergonia built RBUILDS, a macOS app that runs a team of Claude agents (Coder, Reviewer, QA, Security, DevOps) on his repositories, with a human approving plans, outbound commands and merges.",
-          "inLanguage": "en",
-          "dateModified": "2026-11-12",
-          "image": "https://rmbergonia.com/images/og-rbuilds.png",
-          "author": { "@id": "https://rmbergonia.com/#ruther-bergonia" },
-          "mainEntityOfPage": "https://rmbergonia.com/work/rbuilds-ai-engineering-team/",
-          "keywords": "RBUILDS, AI agents, AI software engineering team, Claude Agent SDK, human in the loop, approval gates, git worktrees, SwiftUI, RealityKit, developer tools",
-          "about": { "@id": "https://rmbergonia.com/work/rbuilds-ai-engineering-team/#app" }
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://rmbergonia.com/"
         },
         {
-          "@type": "SoftwareApplication",
-          "@id": "https://rmbergonia.com/work/rbuilds-ai-engineering-team/#app",
-          "name": "RBUILDS",
-          "applicationCategory": "DeveloperApplication",
-          "operatingSystem": "macOS, iOS, watchOS",
-          "description": "A macOS app that runs an AI software engineering team (Coder, Reviewer, QA, Security, DevOps, Researcher, PM) on the Claude Agent SDK, with a human approving plans, outbound commands and merges. Own tool, in daily use, not for sale.",
-          "author": { "@id": "https://rmbergonia.com/#ruther-bergonia" }
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Work",
+          "item": "https://rmbergonia.com/work/"
         },
         {
-          "@type": "BreadcrumbList",
-          "@id": "https://rmbergonia.com/work/rbuilds-ai-engineering-team/#breadcrumb",
-          "itemListElement": [
-            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://rmbergonia.com/" },
-            { "@type": "ListItem", "position": 2, "name": "Work", "item": "https://rmbergonia.com/work/" },
-            { "@type": "ListItem", "position": 3, "name": "RBUILDS AI Software Engineering Team", "item": "https://rmbergonia.com/work/rbuilds-ai-engineering-team/" }
-          ]
-        },
-        {
-          "@type": "Person",
-          "@id": "https://rmbergonia.com/#ruther-bergonia",
-          "name": "Ruther Bergonia",
-          "url": "https://rmbergonia.com/",
-          "jobTitle": "Software Systems Architect & Senior Full-Stack Engineer",
-          "sameAs": [
-            "https://github.com/rockyru",
-            "https://www.linkedin.com/in/ruther-bergonia-a9959813a/"
-          ]
+          "@type": "ListItem",
+          "position": 3,
+          "name": "RBUILDS AI Software Engineering Team",
+          "item": "https://rmbergonia.com/work/rbuilds-ai-engineering-team/"
         }
       ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://rmbergonia.com/#ruther-bergonia",
+      "name": "Ruther Bergonia",
+      "url": "https://rmbergonia.com/",
+      "jobTitle": "Software Systems Architect & Senior Full-Stack Engineer",
+      "sameAs": [
+        "https://github.com/rockyru",
+        "https://www.linkedin.com/in/ruther-bergonia-a9959813a/"
+      ]
     }
+  ]
+}
     </script>
   </head>
   <body>
@@ -117,13 +147,13 @@
 </div>
 
 <section class="section">
-  <div class="num">01 · The problem</div>
+  <h2 class="num">The problem RBUILDS solves</h2>
   <p>I look after many repositories on my own: institutional platforms, client sites, my own products. AI coding agents are fast at the work in between, but one agent with an open terminal and nobody checking is a risk. It can change the wrong branch, skip the tests, or ship something nobody reviewed.</p>
   <p>What I wanted was the structure of a real team: separate roles, a review before anything merges, and a person who signs off on the decisions that are hard to undo.</p>
 </section>
 
 <section class="section">
-  <div class="num">02 · The design decision: a team with gates</div>
+  <h2 class="num">Why every step has a gate</h2>
   <p>RBUILDS gives every ticket the same path a small engineering team would follow, and puts me at three gates.</p>
   <div class="steps">
     <div class="step"><h3>Plans before code</h3><p>On plan-first tickets the Coder reads the code and writes a plan. Nothing changes until I approve it, or we talk it over and it gets revised.</p></div>
@@ -134,7 +164,7 @@
 </section>
 
 <section class="section">
-  <div class="num">03 · How a ticket flows</div>
+  <h2 class="num">How a ticket moves through RBUILDS</h2>
   <div class="steps">
     <div class="step"><h3>Ticket</h3><p>I write the ticket. It gets its own git branch in an isolated worktree, so tickets never touch each other or my main checkout.</p></div>
     <div class="step"><h3>Plan and build</h3><p>The Coder plans if asked, then builds and commits. If it hits a decision that's mine, it asks me mid-run and waits for the answer instead of guessing.</p></div>
@@ -146,7 +176,7 @@
 </section>
 
 <section class="section">
-  <div class="num">04 · Engineering notes</div>
+  <h2 class="num">How RBUILDS is built</h2>
   <p>For engineers and technical recruiters: how RBUILDS is built, as of November 2026. It changes often.</p>
   <ul>
     <li><strong>The app.</strong> Native SwiftUI on macOS. A 3D office built with RealityKit, where each agent's desk shows its live status. Around it: a tickets board, a chat panel with the PM, a document viewer for plans and reports, and a built-in terminal.</li>
@@ -161,7 +191,7 @@
 </section>
 
 <section class="section">
-  <div class="num">05 · Where RBUILDS fits</div>
+  <h2 class="num">Where RBUILDS fits</h2>
   <p>RBUILDS is my AI-agents work, alongside <a href="/work/aria-controlled-response-ai/">ARIA</a>, the assistant that knows when not to answer, and Ru Bot, the chat on <a href="/">this site's homepage</a>, which answers only from the site's own content. The same rule runs through all three: the AI does the work, and a person stays in charge of anything that's hard to undo.</p>
   <p class="note"><strong>Written by</strong> Ruther Bergonia, Software Systems Architect &amp; Senior Full-Stack Engineer, Metro Manila. I designed and built RBUILDS. <a href="/about-ruther-bergonia/">More about me</a>.</p>
   <h3>Related case studies</h3>

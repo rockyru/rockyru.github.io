@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>TRACE Case Study: A Collaboration Workspace for Research Teams at UP Manila | Ruther Bergonia</title>
+    <title>TRACE: A Workspace for University Research Teams</title>
     <meta
       name="description"
-      content="TRACE is the research-team workspace Ruther Bergonia is building on the same Laravel API and records as SURI: projects, tasks, milestones, files, notes, budget, procurement and payroll for research assistants and principal investigators."
+      content="Case study: TRACE gives UP Manila research teams one place for tasks, milestones, files, budget and procurement, on the same records as SURI. In development."
     />
     <meta name="author" content="Ruther Bergonia" />
     <meta name="robots" content="index, follow, max-image-preview:large" />
@@ -24,62 +24,88 @@
     />
 
     <!-- Twitter / X -->
-    <meta property="og:image" content="https://rmbergonia.com/images/og-work.png" />
+    <meta property="og:image" content="https://rmbergonia.com/images/og-trace.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Case studies by Ruther Bergonia — four systems, still running" />
+    <meta property="og:image:alt" content="TRACE case study: one workspace for the research team" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="TRACE Case Study: A Collaboration Workspace for Research Teams at UP Manila" />
     <meta
       name="twitter:description"
       content="A Vue 3 workspace for research teams, built on SURI's API and records: tasks, milestones, files, notes, budget, procurement and payroll. In development."
     />
-    <meta name="twitter:image" content="https://rmbergonia.com/images/og-work.png" />
+    <meta name="twitter:image" content="https://rmbergonia.com/images/og-trace.png" />
 
     <link rel="icon" href="/assets/rmb-mark.svg" type="image/svg+xml" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="/assets/site.css" />
+  <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/assets/site.css?v=20270101" />
+    <link rel="stylesheet" href="/assets/nav.css?v=20270101" />
+    <link rel="stylesheet" href="/assets/chat.css?v=20270101" />
+    <script defer src="/assets/rubot.js?v=20270101"></script>
+    <script defer src="/assets/nav.js?v=20270101"></script>
 
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "TechArticle",
+      "@id": "https://rmbergonia.com/work/race-platform-orchestration/#article",
+      "headline": "TRACE Case Study: A Collaboration Workspace for Research Teams at UP Manila",
+      "description": "Case study: TRACE gives UP Manila research teams one place for tasks, milestones, files, budget and procurement, on the same records as SURI. In development.",
+      "inLanguage": "en",
+      "dateModified": "2027-01-01",
+      "author": {
+        "@id": "https://rmbergonia.com/#ruther-bergonia"
+      },
+      "mainEntityOfPage": "https://rmbergonia.com/work/race-platform-orchestration/",
+      "keywords": "TRACE, research team workspace, project management, Vue 3, Laravel, Sanctum, research assistants, UP Manila, SURI",
+      "creativeWorkStatus": "InDevelopment",
+      "datePublished": "2026-09-16",
+      "isPartOf": {
+        "@id": "https://rmbergonia.com/#website"
+      },
+      "publisher": {
+        "@id": "https://rmbergonia.com/#ruther-bergonia"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://rmbergonia.com/work/race-platform-orchestration/#breadcrumb",
+      "itemListElement": [
         {
-          "@type": "TechArticle",
-          "@id": "https://rmbergonia.com/work/race-platform-orchestration/#article",
-          "headline": "TRACE Case Study: A Collaboration Workspace for Research Teams at UP Manila",
-          "description": "TRACE is the research-team workspace Ruther Bergonia is building on the same Laravel API and records as SURI: projects, tasks, milestones, files, notes, budget, procurement and payroll for research assistants and principal investigators.",
-          "inLanguage": "en",
-          "dateModified": "2026-10-22",
-          "author": { "@id": "https://rmbergonia.com/#ruther-bergonia" },
-          "mainEntityOfPage": "https://rmbergonia.com/work/race-platform-orchestration/",
-          "keywords": "TRACE, research team workspace, project management, Vue 3, Laravel, Sanctum, research assistants, UP Manila, SURI",
-          "creativeWorkStatus": "InDevelopment"
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://rmbergonia.com/"
         },
         {
-          "@type": "BreadcrumbList",
-          "@id": "https://rmbergonia.com/work/race-platform-orchestration/#breadcrumb",
-          "itemListElement": [
-            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://rmbergonia.com/" },
-            { "@type": "ListItem", "position": 2, "name": "Work", "item": "https://rmbergonia.com/work/" },
-            { "@type": "ListItem", "position": 3, "name": "TRACE Research Team Workspace", "item": "https://rmbergonia.com/work/race-platform-orchestration/" }
-          ]
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Work",
+          "item": "https://rmbergonia.com/work/"
         },
         {
-          "@type": "Person",
-          "@id": "https://rmbergonia.com/#ruther-bergonia",
-          "name": "Ruther Bergonia",
-          "url": "https://rmbergonia.com/",
-          "jobTitle": "Software Systems Architect & Senior Full-Stack Engineer",
-          "sameAs": [
-            "https://github.com/rockyru",
-            "https://www.linkedin.com/in/ruther-bergonia-a9959813a/"
-          ]
+          "@type": "ListItem",
+          "position": 3,
+          "name": "TRACE Research Team Workspace",
+          "item": "https://rmbergonia.com/work/race-platform-orchestration/"
         }
       ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://rmbergonia.com/#ruther-bergonia",
+      "name": "Ruther Bergonia",
+      "url": "https://rmbergonia.com/",
+      "jobTitle": "Software Systems Architect & Senior Full-Stack Engineer",
+      "sameAs": [
+        "https://github.com/rockyru",
+        "https://www.linkedin.com/in/ruther-bergonia-a9959813a/"
+      ]
     }
+  ]
+}
     </script>
   </head>
   <body>
@@ -104,16 +130,16 @@
   <div class="stat sm"><b>SURI records</b><span>Built on</span></div>
   <div class="stat sm"><b>In development</b><span>Status, 2026</span></div>
 </div>
-<figure><img src="/images/trace.png" alt="TRACE workspace: projects, tasks, milestones and team workload, connected to SURI"><figcaption>TRACE workspace, connected to SURI</figcaption></figure>
+<figure><img width="1200" height="709" src="/images/trace.webp" alt="TRACE workspace: projects, tasks, milestones and team workload, connected to SURI"><figcaption>TRACE workspace, connected to SURI</figcaption></figure>
 
 <section class="section">
-  <div class="num">01 · The problem</div>
+  <h2 class="num">The problem TRACE solves</h2>
   <p>SURI gives the research office a system of record, but the people doing the research, the assistants and principal investigators, had no shared place for the work itself. Nothing in the data linked an assistant to a project, so "my projects" was guesswork, and tasks, deadlines, deliverables and the documents each phase requires lived in chat threads, spreadsheets and inboxes.</p>
   <p>The first version, RACE (Research Assistant Coordination Engine), was a project-management app for research assistants. It grew into TRACE when the scope widened to the whole team: collaboration, documents, budget and procurement in one place, with the office's records underneath rather than a second copy of them.</p>
 </section>
 
 <section class="section">
-  <div class="num">02 · What TRACE provides</div>
+  <h2 class="num">What TRACE provides</h2>
   <div class="steps">
     <div class="step"><h3>Personal view</h3><p>Today, my tasks, my projects, an inbox with read acknowledgements, and Learning, where RGAO's orientation courses now live.</p></div>
     <div class="step"><h3>Project workspace</h3><p>Overview, tasks, timeline, deliverables, files, team, activity feed, shared notes with comments, and metrics, scoped to the project's members.</p></div>
@@ -123,7 +149,7 @@
 </section>
 
 <section class="section">
-  <div class="num">03 · Design decisions</div>
+  <h2 class="num">How TRACE is designed</h2>
   <ul>
     <li><strong>No second database.</strong> Every TRACE table hangs off SURI's research record. Budget lines, procurement stages, disbursements and payroll reuse SURI's own models and services, so an assistant in TRACE and a handler in SURI act on the same data under the same rules.</li>
     <li><strong>Membership is the authorization primitive.</strong> A team is not its own entity: an assignment row links a person to a project, every request checks membership, and any member sees the whole team's work. Writes are blocked on projects the office does not manage.</li>
@@ -134,7 +160,7 @@
 </section>
 
 <section class="section">
-  <div class="num">04 · Engineering notes</div>
+  <h2 class="num">What TRACE is made of</h2>
   <ul>
     <li><strong>Frontend.</strong> Vue 3.5, Vite, TypeScript in strict mode, Pinia, vue-router, Tailwind 4, no component library. Three layers: a pure TypeScript domain, stores that can run on mock data or the live API, and views. The workspace refreshes when the window regains focus.</li>
     <li><strong>Backend.</strong> Laravel routes under api/v1/race on SURI's API, guarded by Sanctum plus a TRACE-only token ability. Workspace tables for tasks, notes, comments, files, events and read state; budget, procurement, disbursement and payroll endpoints reuse SURI's services, the managed-project middleware and the shared audit log.</li>
@@ -145,7 +171,7 @@
 </section>
 
 <section class="section">
-  <div class="num">05 · Status</div>
+  <h2 class="num">Where TRACE stands</h2>
   <p>In active development since July 2026, with a staging build in use for testing. SURI handlers and research assistants are the first users; the data model is being extracted from how the office already runs projects rather than designed in the abstract.</p>
   <p class="note"><strong>Written by</strong> Ruther Bergonia, Software Systems Architect &amp; Senior Full-Stack Engineer, Metro Manila. TRACE is my ongoing work alongside SURI for the UP Manila research office. <a href="/about-ruther-bergonia/">More about me</a>.</p>
   <h3>Related case studies</h3>

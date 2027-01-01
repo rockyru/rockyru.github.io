@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Case Studies — Laravel, Vue & AI Systems Built by Ruther Bergonia</title>
+    <title>Case Studies: Laravel, Vue &amp; AI Systems by Ruther Bergonia</title>
     <meta
       name="description"
-      content="Six production systems built by Ruther Bergonia: research information management, controlled-response AI, a research-team workspace, single sign-on, graduate portals, and phishing detection."
+      content="How Ruther Bergonia built SURI, GO-ARAL, ARIA and TRACE for UP Manila, and RBUILDS, an AI engineering team: the problem, the design and the result of each."
     />
     <meta name="author" content="Ruther Bergonia" />
     <meta name="robots" content="index, follow, max-image-preview:large" />
@@ -16,55 +16,100 @@
     <meta property="og:site_name" content="Ruther Bergonia" />
     <meta property="og:locale" content="en_US" />
     <meta property="og:url" content="https://rmbergonia.com/work/" />
-    <meta property="og:title" content="Case Studies — Ruther Bergonia" />
-    <meta property="og:description" content="Six production systems: research information management, controlled-response AI, a research-team workspace, SSO, graduate portals, and phishing detection." />
+    <meta property="og:title" content="Case studies: systems people use at work" />
+    <meta property="og:description" content="SURI, GO-ARAL, ARIA and TRACE for UP Manila, and RBUILDS, an AI engineering team: the problem, the design and the result of each." />
     <meta property="og:image" content="https://rmbergonia.com/images/og-work.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Case studies by Ruther Bergonia — four systems, still running" />
+    <meta property="og:image:alt" content="Case studies by Ruther Bergonia: systems people use at work" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Case Studies — Ruther Bergonia" />
-    <meta name="twitter:description" content="Six production systems built for universities, institutions, and Filipino users." />
+    <meta name="twitter:title" content="Case studies: systems people use at work" />
+    <meta name="twitter:description" content="SURI, GO-ARAL, ARIA and TRACE for UP Manila, and RBUILDS, an AI engineering team: the problem, the design and the result of each." />
     <meta name="twitter:image" content="https://rmbergonia.com/images/og-work.png" />
 
     <link rel="icon" href="/assets/rmb-mark.svg" type="image/svg+xml" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="/assets/site.css" />
+  <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/assets/site.css?v=20270101" />
+    <link rel="stylesheet" href="/assets/nav.css?v=20270101" />
+    <link rel="stylesheet" href="/assets/chat.css?v=20270101" />
+    <script defer src="/assets/rubot.js?v=20270101"></script>
+    <script defer src="/assets/nav.js?v=20270101"></script>
 
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "CollectionPage",
+      "@id": "https://rmbergonia.com/work/#page",
+      "name": "Case Studies: Laravel, Vue & AI Systems by Ruther Bergonia",
+      "url": "https://rmbergonia.com/work/",
+      "description": "How Ruther Bergonia built SURI, GO-ARAL, ARIA and TRACE for UP Manila, and RBUILDS, an AI engineering team: the problem, the design and the result of each.",
+      "author": {
+        "@id": "https://rmbergonia.com/#ruther-bergonia"
+      },
+      "dateModified": "2027-01-01",
+      "datePublished": "2026-09-16",
+      "isPartOf": {
+        "@id": "https://rmbergonia.com/#website"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
         {
-          "@type": "CollectionPage",
-          "@id": "https://rmbergonia.com/work/#page",
-          "name": "Case Studies",
-          "url": "https://rmbergonia.com/work/",
-          "description": "Six production systems built by Ruther Bergonia.",
-          "author": { "@type": "Person", "name": "Ruther Bergonia", "url": "https://rmbergonia.com/" }
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://rmbergonia.com/"
         },
         {
-          "@type": "BreadcrumbList",
-          "itemListElement": [
-            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://rmbergonia.com/" },
-            { "@type": "ListItem", "position": 2, "name": "Work", "item": "https://rmbergonia.com/work/" }
-          ]
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Work",
+          "item": "https://rmbergonia.com/work/"
+        }
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "itemListOrder": "https://schema.org/ItemListOrderDescending",
+      "numberOfItems": 5,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "SURI — Research Information System",
+          "url": "https://rmbergonia.com/work/suri-research-information-system/"
         },
         {
-          "@type": "ItemList",
-          "itemListOrder": "https://schema.org/ItemListOrderDescending",
-          "numberOfItems": 4,
-          "itemListElement": [
-            { "@type": "ListItem", "position": 1, "name": "SURI — Research Information System", "url": "https://rmbergonia.com/work/suri-research-information-system/" },
-            { "@type": "ListItem", "position": 2, "name": "ARIA — Controlled-Response AI", "url": "https://rmbergonia.com/work/aria-controlled-response-ai/" },
-            { "@type": "ListItem", "position": 3, "name": "TRACE — Research Team Workspace", "url": "https://rmbergonia.com/work/race-platform-orchestration/" },
-            { "@type": "ListItem", "position": 4, "name": "GO-ARAL — Graduate Support Platform", "url": "https://rmbergonia.com/work/go-aral-graduate-support-platform/" }
-          ]
+          "@type": "ListItem",
+          "position": 2,
+          "name": "ARIA — Controlled-Response AI",
+          "url": "https://rmbergonia.com/work/aria-controlled-response-ai/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "TRACE — Research Team Workspace",
+          "url": "https://rmbergonia.com/work/race-platform-orchestration/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "GO-ARAL — Graduate Support Platform",
+          "url": "https://rmbergonia.com/work/go-aral-graduate-support-platform/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "RBUILDS — AI Software Engineering Team",
+          "url": "https://rmbergonia.com/work/rbuilds-ai-engineering-team/"
         }
       ]
     }
+  ]
+}
     </script>
   </head>
   <body>
@@ -80,8 +125,8 @@
 <main class="page" id="main">
 <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><span>Work</span></nav>
 <p class="eyebrow">Case studies</p>
-<h1>Four systems. Still running.</h1>
-<p class="lead">Each one solved a real operational problem. They're in production, used daily, and the write-ups say what was actually hard about building them.</p>
+<h1>Systems people use at work.</h1>
+<p class="lead">Case studies of the software I've built for UP Manila and for myself: the problem, the design and what was hard about each. TRACE is still in development.</p>
 <div class="stat-row">
   <div class="stat"><b>6</b><span>platforms live</span></div>
   <div class="stat"><b>4</b><span>university systems in production</span></div>
@@ -89,21 +134,21 @@
 </div>
 
 <section class="section">
-  <div class="num">01 · The index</div>
+  <h2 class="num">University systems</h2>
   <div class="cards">
-    <a class="card" href="/work/suri-research-information-system/"><img src="/images/suri-screen-dashboard.webp" alt="SURI dashboard" loading="lazy"><div class="cb"><div class="ct">SURI · Research information system</div><div class="cd">The system of record for the UP Manila Research Grants Administration Office. Replaced fragmented spreadsheets with one platform managing 15,000+ records across multiple offices.</div><div class="cm">Laravel · Vue · MySQL</div></div></a>
-    <a class="card" href="/work/aria-controlled-response-ai/"><img src="/images/og-work.png" alt="" loading="lazy"><div class="cb"><div class="ct">ARIA · Controlled-response AI</div><div class="cd">A research assistant that answers only from approved institutional sources, and says it doesn't know rather than inventing an answer.</div><div class="cm">Claude · RAG · Laravel</div></div></a>
-    <a class="card" href="/work/race-platform-orchestration/"><img src="/images/trace.png" alt="TRACE workspace" loading="lazy"><div class="cb"><div class="ct">TRACE · Research team workspace</div><div class="cd">Projects, tasks, milestones, files, budget and procurement for research teams, on the same records as SURI. In development.</div><div class="cm">Vue 3 · Laravel · Cloudflare</div></div></a>
-    <a class="card" href="/work/go-aral-graduate-support-platform/"><img src="/images/aral.png" alt="GO-ARAL" loading="lazy"><div class="cb"><div class="ct">GO-ARAL · Applications &amp; ticketing</div><div class="cd">Graduate applications and support requests tracked end to end, so nothing depends on remembering which email thread it was in.</div><div class="cm">Laravel · Vue · MySQL</div></div></a>
+    <a class="card" href="/work/suri-research-information-system/"><img width="1800" height="1133" src="/images/suri-screen-dashboard.webp" alt="SURI dashboard" loading="lazy"><div class="cb"><div class="ct">SURI · Research information system</div><div class="cd">The system of record for the UP Manila Research Grants Administration Office. Replaced fragmented spreadsheets with one platform managing 15,000+ records across multiple offices.</div><div class="cm">Laravel · Vue · MySQL</div></div></a>
+    <a class="card" href="/work/aria-controlled-response-ai/"><div class="card-word">Answers only from approved sources.</div><div class="cb"><div class="ct">ARIA · Controlled-response AI</div><div class="cd">A research assistant that answers only from approved institutional sources, and says it doesn't know rather than inventing an answer.</div><div class="cm">Claude · RAG · Laravel</div></div></a>
+    <a class="card" href="/work/race-platform-orchestration/"><img width="1200" height="709" src="/images/trace.webp" alt="TRACE workspace" loading="lazy"><div class="cb"><div class="ct">TRACE · Research team workspace</div><div class="cd">Projects, tasks, milestones, files, budget and procurement for research teams, on the same records as SURI. In development.</div><div class="cm">Vue 3 · Laravel · Cloudflare</div></div></a>
+    <a class="card" href="/work/go-aral-graduate-support-platform/"><img width="1600" height="866" src="/images/aral.webp" alt="GO-ARAL" loading="lazy"><div class="cb"><div class="ct">GO-ARAL · Applications &amp; ticketing</div><div class="cd">Graduate applications and support requests tracked end to end, so nothing depends on remembering which email thread it was in.</div><div class="cm">Laravel · Vue · MySQL</div></div></a>
   </div>
 </section>
 
 <section class="section">
-  <div class="num">02 · Products and client platforms</div>
+  <h2 class="num">Products and client platforms</h2>
   <div class="cards">
-    <a class="card" href="https://cntxtqry.com/" target="_blank" rel="noopener"><img src="/images/cntxtqry.jpg" alt="CNTXTQRY" loading="lazy"><div class="cb"><div class="ct">CNTXTQRY</div><div class="cd">AI practice tool for customer-service conversations. Chat, email and voice rehearsal with scored feedback.</div><div class="cm">Product · Live</div></div></a>
-    <a class="card" href="/work/rbuilds-ai-engineering-team/"><img src="/images/og-rbuilds.png" alt="RBUILDS" loading="lazy"><div class="cb"><div class="ct">RBUILDS · AI software engineering team</div><div class="cd">A macOS app that runs a team of Claude agents on my repos: Coder, Reviewer, QA, Security and DevOps, with me approving plans, outbound commands and merges.</div><div class="cm">Product · Own tool</div></div></a>
-    <a class="card" href="https://estimatingacademy.org/" target="_blank" rel="noopener"><img src="/images/estimatingacademy.jpg" alt="Construction Estimating Academy" loading="lazy"><div class="cb"><div class="ct">Construction Estimating Academy</div><div class="cd">Online training platform: self-paced courses, live webinars, template store, verifiable certificates.</div><div class="cm">Client · Live</div></div></a>
+    <a class="card" href="https://cntxtqry.com/" target="_blank" rel="noopener"><img width="1200" height="631" src="/images/cntxtqry.jpg" alt="CNTXTQRY" loading="lazy"><div class="cb"><div class="ct">CNTXTQRY</div><div class="cd">AI practice tool for customer-service conversations. Chat, email and voice rehearsal with scored feedback.</div><div class="cm">Product · Live</div></div></a>
+    <a class="card" href="/work/rbuilds-ai-engineering-team/"><div class="card-word">A person approves every step.</div><div class="cb"><div class="ct">RBUILDS · AI software engineering team</div><div class="cd">A macOS app that runs a team of Claude agents on my repos: Coder, Reviewer, QA, Security and DevOps, with me approving plans, outbound commands and merges.</div><div class="cm">Product · Own tool</div></div></a>
+    <a class="card" href="https://estimatingacademy.org/" target="_blank" rel="noopener"><img width="1200" height="631" src="/images/estimatingacademy.jpg" alt="Construction Estimating Academy" loading="lazy"><div class="cb"><div class="ct">Construction Estimating Academy</div><div class="cd">Online training platform: self-paced courses, live webinars, template store, verifiable certificates.</div><div class="cm">Client · Live</div></div></a>
   </div>
 </section>
 

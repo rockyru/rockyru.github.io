@@ -1,4 +1,4 @@
-// Ru Bot: starter questions are answered here for free; typed questions stream from the Worker in /worker.
+// Ru Bot's chat window, on every page, and the homepage's message form. Starter questions are answered here for free; typed questions stream from the Worker in /worker.
 {
 const $ = s => document.querySelector(s);
 const LOCAL = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);
@@ -6,6 +6,13 @@ const API = LOCAL ? 'http://127.0.0.1:8787/api' : '/api';
 const MARK = '\x1E'; // splits the answer from the usage figures that follow it
 const EMAIL = 'ruther.bergonia@gmail.com';
 const mail = `[${EMAIL}](mailto:${EMAIL})`;
+const form = $('#msg'); // only the homepage has the form
+
+document.body.insertAdjacentHTML('beforeend', `<button class="ask" type="button" aria-haspopup="dialog" aria-label="Ask Ru Bot"><svg class="ru" viewBox="8 8 84 84" aria-hidden="true"><path d="M14 14h72v60H40L26 88V74H14z" fill="#fff"/><g fill="#202124"><rect x="36" y="36" width="9" height="18"/><rect x="55" y="36" width="9" height="18"/></g></svg><span>Ask Ru Bot</span></button>
+<div class="chat" id="ask" role="dialog" aria-labelledby="askName" tabindex="-1"><div class="top"><svg class="ru" viewBox="8 8 84 84" aria-hidden="true"><path d="M14 14h72v60H40L26 88V74H14z" fill="#fff"/><g fill="#202124"><rect x="36" y="36" width="9" height="18"/><rect x="55" y="36" width="9" height="18"/></g></svg><div><span id="askName">Ru Bot</span><small>Answers for me, from this site</small></div><button class="x" id="askClose" type="button" aria-label="Close chat"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4.5 4.5l11 11m0-11l-11 11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button></div>
+<div class="log" id="log" role="log" aria-live="polite" tabindex="0" aria-label="Conversation with Ru Bot" data-lenis-prevent><div><p>Hi. Ask what I build, which tools I use, or whether I fit your project.</p></div></div>
+<div class="chips" id="chips"></div>
+<form id="askForm"><input id="q" type="text" maxlength="600" aria-label="Your question" placeholder="Ask about my work" autocomplete="off"><button class="btn" id="askSend">Ask</button></form><div class="by"><p class="nt" id="askNote">Ru Bot is an AI and can make mistakes.</p>${form ? '<a href="#talk">Message me</a>' : `<a href="mailto:${EMAIL}">Email me</a>`}</div></div>`);
 const log = $('#log'), q = $('#q'), send = $('#askSend'), note = $('#askNote');
 let history = [], busy = false, spent = false;
 
@@ -14,16 +21,16 @@ const STARTERS = [
   ['What do you build?', /build|built|project|product|portfolio/i, "Five products of my own: [nostd](https://github.com/rockyru/nostd), [DXLAB](https://dxlab.cloud), [Sprntr](https://sprntr.dev), [CNTXTQRY](https://cntxtqry.com) and [RE:GOV](https://regov.app). At work I lead [SURI](/work/suri-research-information-system/) for UP Manila and PULSE for 24/7 Fleet Services."],
   ['What tools do you use?', /laravel|php|stack|vue|react|skill|tool|tech/i, 'Mostly Laravel, Vue, React, Next.js, TypeScript and MySQL, on Docker and Nginx. For AI I work with Claude and OpenAI. The full list is on my [about page](/about-ruther-bergonia/).'],
   ['Where have you worked?', /work|where|job|experience|year|career|resume|cv/i, "UP Manila since 2021, first at the graduate office for the health sciences and since 2025 at the research grants office. Since October 2026 I'm also with 24/7 Fleet Services. My [résumé](/assets/ruther-bergonia-resume.pdf) has the rest."],
-  ['Are you available?', /hire|available|availab|contact|email|reach|freelance/i, `Yes, I'm open to new work and client projects, remotely across time zones. Use **Message me** above or email ${mail}. I reply within one business day.`],
+  ['Are you available?', /hire|available|availab|contact|email|reach|freelance/i, `Yes, I'm open to new work and client projects, remotely across time zones. ${form ? '[Send me a message](#talk) or email' : 'Email me at'} ${mail}. I reply within one business day.`],
 ];
 
 // Small, safe Markdown: paragraphs, bullets, bold and links.
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 // New tab, so following a link doesn't lose the conversation
-const link = (u, t) => `<a href="${u}"${u.startsWith('mailto:') ? '' : ' target="_blank" rel="noopener"'}>${t}</a>`;
+const link = (u, t) => `<a href="${u}"${/^(mailto:|#)/.test(u) ? '' : ' target="_blank" rel="noopener"'}>${t}</a>`;
 const inline = s => esc(s)
   .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
-  .replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+|\/[^\s)]*|mailto:[^\s)]+)\)/g, (m, t, u) => link(u, t))
+  .replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+|\/[^\s)]*|mailto:[^\s)]+|#[\w-]+)\)/g, (m, t, u) => link(u, t))
   .replace(/(^|[\s(])(https?:\/\/[^\s<)]*[^\s<).,])/g, (m, pre, u) => pre + link(u, u))
   .replace(/(^|[\s(])([\w.+-]+@[\w-]+\.[\w.]*\w)/g, (m, pre, u) => pre + link('mailto:' + u, u));
 const md = t => t.trim().split(/\n\s*\n/).map(b => {
@@ -76,26 +83,51 @@ async function ask(text, canned) {
   busy = false; send.disabled = spent;
 }
 
+// The window. On phones it fills the screen, so the page behind is switched off while it's open.
+const chat = $('#ask'), tab = $('.ask'), small = matchMedia('(max-width: 560px)');
+let opener = null;
+const cover = on => { for (const e of document.body.children) if (e !== chat) e.inert = on; document.documentElement.style.overflow = on ? 'hidden' : ''; };
+function openChat(from) {
+  opener = from || tab; chat.classList.add('open'); tab.classList.add('off'); cover(small.matches);
+  (matchMedia('(pointer: fine)').matches && !q.disabled ? q : chat).focus({ preventScroll: true }); // no surprise keyboard on phones
+}
+function closeChat(back = true) {
+  if (!chat.classList.contains('open')) return;
+  chat.classList.remove('open'); tab.classList.remove('off'); cover(false);
+  if (back) opener.focus({ preventScroll: true });
+}
+// Any "Ask Ru Bot" button or link opens the chat on the page it's on. The links still work as plain links in a new tab.
+document.addEventListener('click', e => {
+  const b = e.target.closest('.ask, [data-ask], a[href="#ask"], a[href="/#ask"], a[href^="/?q="]');
+  if (!b || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+  e.preventDefault(); openChat(b.closest('dialog') ? tab : b);
+  if (b.search) askLinked(new URLSearchParams(b.search).get('q'));
+});
+$('#askClose').addEventListener('click', () => closeChat());
+chat.addEventListener('keydown', e => { if (e.key === 'Escape') closeChat(); });
+chat.addEventListener('click', e => { if (e.target.closest('a[href^="#"]')) closeChat(false); }); // then the page scrolls there
+small.addEventListener('change', () => { if (chat.classList.contains('open')) cover(small.matches); });
+
 for (const [label, , answer] of STARTERS) {
   const b = document.createElement('button'); b.type = 'button'; b.textContent = label;
   b.addEventListener('click', () => ask(label, answer)); $('#chips').append(b);
 }
-q.placeholder = 'Ask about my work';
-$('#askForm').hidden = false; $('#swap').hidden = false;
 $('#askForm').addEventListener('submit', e => { e.preventDefault(); ask(q.value); });
 q.addEventListener('focus', () => fetch(API + '/chat/usage', { cache: 'no-store' }).then(r => r.ok && r.json()).then(setSpent).catch(() => {}), { once: true });
 
-// Other pages link here with a question ready to ask: /?q=...
-const asked = new URLSearchParams(location.search).get('q');
-if (asked) {
-  window.history.replaceState(null, '', location.pathname + '#ask'); // home.js scrolls to it
-  if (!document.documentElement.classList.contains('live')) $('#ask').scrollIntoView(); // no home.js scrolling in the plain page
-  const starter = STARTERS.find(s => s[0].toLowerCase() === asked.trim().toLowerCase());
-  ask(asked.slice(0, 600), starter?.[2]);
+// Other pages link here: /#ask opens the chat, /?q=... opens it with that question asked
+function askLinked(text) {
+  const starter = STARTERS.find(s => s[0].toLowerCase() === text.trim().toLowerCase());
+  ask(text.slice(0, 600), starter?.[2]);
 }
+const asked = new URLSearchParams(location.search).get('q');
+const fromLink = () => { if (location.hash !== '#ask') return; window.history.replaceState(null, '', location.pathname); openChat(); };
+if (asked) { window.history.replaceState(null, '', location.pathname); openChat(); askLinked(asked); }
+fromLink(); addEventListener('hashchange', fromLink);
 
 // Message form. The Worker wants a signed token that is at least 4 seconds old.
-const form = $('#paneMsg'), say = (t, bad) => { const n = $('#msgNote'); n.textContent = t; n.classList.toggle('bad', !!bad); };
+if (form) {
+const say = (t, bad) => { const n = $('#msgNote'); n.textContent = t; n.classList.toggle('bad', !!bad); };
 let token = '', siteKey = '', tokenAt = 0;
 async function getToken() {
   try {
@@ -111,19 +143,13 @@ const turnstileToken = () => new Promise(done => {
   try { window.turnstile.render(h, { sitekey: siteKey, size: 'invisible', callback: end, 'error-callback': () => end('') }); } catch (e) { end(''); }
   setTimeout(() => end(''), 15000);
 });
-$('#swap').addEventListener('click', () => {
-  const msg = form.hidden; form.hidden = !msg; $('#paneAsk').hidden = msg;
-  $('#swap').textContent = msg ? 'Back to Ru Bot' : 'Message me';
-  $('#paneName').textContent = msg ? 'Message me' : 'Ru Bot';
-  $('#paneSub').textContent = msg ? 'I read every one myself' : 'Answers for me, from this site';
-  if (msg) { if (!token) getToken(); $('#mName').focus({ preventScroll: true }); }
-});
+form.addEventListener('focusin', () => { if (!token) getToken(); }, { once: true });
 form.addEventListener('submit', async e => {
   e.preventDefault();
   const v = Object.fromEntries(new FormData(form)), bad = (id, t) => { say(t, true); $(id).focus(); };
+  if (v.message.trim().length < 10) return bad('#mText', 'Add a little more about what you need.');
   if (v.name.trim().length < 2) return bad('#mName', 'Add your name so I know who to reply to.');
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.email.trim())) return bad('#mEmail', 'That email looks incomplete. It should be like name@example.com.');
-  if (v.message.trim().length < 10) return bad('#mText', 'Add a little more about what you need.');
   const b = $('#msgSend'); b.disabled = true; b.textContent = 'Sending'; let error = '';
   try {
     if (!token) await getToken();
@@ -136,4 +162,5 @@ form.addEventListener('submit', async e => {
   if (error) { say(`${error}. Your message is still here, so try again or email ${EMAIL}.`, true); getToken(); }
   else { say(`Sent. I'll reply to ${v.email.trim()} within one business day.`); form.reset(); getToken(); }
 });
+}
 }

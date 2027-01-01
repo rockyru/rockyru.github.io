@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>ARIA Case Study: A Controlled-Response AI Assistant for Research Support | Ruther Bergonia</title>
+    <title>ARIA: An AI Assistant That Answers From Approved Sources</title>
     <meta
       name="description"
-      content="How Ruther Bergonia designed ARIA, an AI-assisted support platform that answers research inquiries from approved sources, hands off to humans when out of scope, and creates tracked tickets."
+      content="Case study: ARIA answers research inquiries only from approved sources, hands anything else to a person, and opens a tracked ticket. Built with Claude and RAG."
     />
     <meta name="author" content="Ruther Bergonia" />
     <meta name="robots" content="index, follow, max-image-preview:large" />
@@ -24,67 +24,93 @@
     />
 
     <!-- Twitter / X -->
-    <meta property="og:image" content="https://rmbergonia.com/images/og-work.png" />
+    <meta property="og:image" content="https://rmbergonia.com/images/og-aria.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Case studies by Ruther Bergonia — four systems, still running" />
+    <meta property="og:image:alt" content="ARIA case study: AI that knows when not to answer" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="ARIA Case Study: A Controlled-Response AI Assistant for Research Support" />
     <meta
       name="twitter:description"
       content="An AI-assisted support platform that answers research inquiries from approved information sources, routes out-of-scope questions to a human, and creates tracked tickets."
     />
-    <meta name="twitter:image" content="https://rmbergonia.com/images/og-work.png" />
+    <meta name="twitter:image" content="https://rmbergonia.com/images/og-aria.png" />
 
     <link rel="icon" href="/assets/rmb-mark.svg" type="image/svg+xml" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="/assets/site.css" />
+  <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/assets/site.css?v=20270101" />
+    <link rel="stylesheet" href="/assets/nav.css?v=20270101" />
+    <link rel="stylesheet" href="/assets/chat.css?v=20270101" />
+    <script defer src="/assets/rubot.js?v=20270101"></script>
+    <script defer src="/assets/nav.js?v=20270101"></script>
 
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "TechArticle",
+      "@id": "https://rmbergonia.com/work/aria-controlled-response-ai/#article",
+      "headline": "ARIA Case Study: A Controlled-Response AI Assistant for Research Support",
+      "description": "Case study: ARIA answers research inquiries only from approved sources, hands anything else to a person, and opens a tracked ticket. Built with Claude and RAG.",
+      "inLanguage": "en",
+      "dateModified": "2027-01-01",
+      "author": {
+        "@id": "https://rmbergonia.com/#ruther-bergonia"
+      },
+      "mainEntityOfPage": "https://rmbergonia.com/work/aria-controlled-response-ai/",
+      "keywords": "ARIA, AI assistant, controlled-response architecture, retrieval-augmented generation, Claude, research support, responsible AI, ticketing",
+      "about": {
+        "@type": "SoftwareApplication",
+        "name": "ARIA",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web"
+      },
+      "datePublished": "2026-09-16",
+      "isPartOf": {
+        "@id": "https://rmbergonia.com/#website"
+      },
+      "publisher": {
+        "@id": "https://rmbergonia.com/#ruther-bergonia"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://rmbergonia.com/work/aria-controlled-response-ai/#breadcrumb",
+      "itemListElement": [
         {
-          "@type": "TechArticle",
-          "@id": "https://rmbergonia.com/work/aria-controlled-response-ai/#article",
-          "headline": "ARIA Case Study: A Controlled-Response AI Assistant for Research Support",
-          "description": "How Ruther Bergonia designed ARIA, an AI-assisted support platform that answers research inquiries from approved sources, hands off to humans when out of scope, and creates tracked tickets.",
-          "inLanguage": "en",
-          "dateModified": "2026-09-16",
-          "author": { "@id": "https://rmbergonia.com/#ruther-bergonia" },
-          "mainEntityOfPage": "https://rmbergonia.com/work/aria-controlled-response-ai/",
-          "keywords": "ARIA, AI assistant, controlled-response architecture, retrieval-augmented generation, Claude, research support, responsible AI, ticketing",
-          "about": {
-            "@type": "SoftwareApplication",
-            "name": "ARIA",
-            "applicationCategory": "BusinessApplication",
-            "operatingSystem": "Web"
-          }
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://rmbergonia.com/"
         },
         {
-          "@type": "BreadcrumbList",
-          "@id": "https://rmbergonia.com/work/aria-controlled-response-ai/#breadcrumb",
-          "itemListElement": [
-            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://rmbergonia.com/" },
-            { "@type": "ListItem", "position": 2, "name": "Work", "item": "https://rmbergonia.com/work/" },
-            { "@type": "ListItem", "position": 3, "name": "ARIA Controlled-Response AI", "item": "https://rmbergonia.com/work/aria-controlled-response-ai/" }
-          ]
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Work",
+          "item": "https://rmbergonia.com/work/"
         },
         {
-          "@type": "Person",
-          "@id": "https://rmbergonia.com/#ruther-bergonia",
-          "name": "Ruther Bergonia",
-          "url": "https://rmbergonia.com/",
-          "jobTitle": "Software Systems Architect & Senior Full-Stack Engineer",
-          "sameAs": [
-            "https://github.com/rockyru",
-            "https://www.linkedin.com/in/ruther-bergonia-a9959813a/"
-          ]
+          "@type": "ListItem",
+          "position": 3,
+          "name": "ARIA Controlled-Response AI",
+          "item": "https://rmbergonia.com/work/aria-controlled-response-ai/"
         }
       ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://rmbergonia.com/#ruther-bergonia",
+      "name": "Ruther Bergonia",
+      "url": "https://rmbergonia.com/",
+      "jobTitle": "Software Systems Architect & Senior Full-Stack Engineer",
+      "sameAs": [
+        "https://github.com/rockyru",
+        "https://www.linkedin.com/in/ruther-bergonia-a9959813a/"
+      ]
     }
+  ]
+}
     </script>
   </head>
   <body>
@@ -111,13 +137,13 @@
 </div>
 
 <section class="section">
-  <div class="num">01 · The problem</div>
+  <h2 class="num">The problem ARIA solves</h2>
   <p>Research administration offices field a constant stream of inquiries, most of them answerable from existing policies, guidelines, and records. Answering them by hand consumes staff time; leaving them unanswered erodes trust in the office.</p>
   <p>A generic chatbot is the wrong fix for an institutional setting. When an AI assistant speaks for a university office, a confidently wrong answer is worse than no answer at all.</p>
 </section>
 
 <section class="section">
-  <div class="num">02 · The design decision: controlled response</div>
+  <h2 class="num">Why ARIA only gives controlled responses</h2>
   <p>ARIA is built on a controlled-response architecture with three rules.</p>
   <div class="steps">
     <div class="step"><h3>Approved sources only</h3><p>The assistant answers from approved information sources via retrieval-augmented generation, not from open-ended model knowledge.</p></div>
@@ -128,7 +154,7 @@
 </section>
 
 <section class="section">
-  <div class="num">03 · Engineering notes</div>
+  <h2 class="num">How ARIA is built</h2>
   <p>For engineers and technical recruiters: how ARIA is actually built, as of 2026. There are two surfaces.</p>
   <ul>
     <li><strong>Public assistant.</strong> Runs on the office's Next.js 16 site with the Anthropic SDK and Claude Haiku 4.5, streamed, with a low temperature and a hard cap on output. Only the last six messages are sent, each trimmed, and requests are rate-limited per IP.</li>
@@ -142,7 +168,7 @@
 </section>
 
 <section class="section">
-  <div class="num">04 · Where ARIA fits</div>
+  <h2 class="num">Where ARIA fits</h2>
   <p>ARIA operates in the same research-platform ecosystem as <a href="/work/suri-research-information-system/">SURI</a>, the research information system at UP Manila. Alongside both, <a href="/work/race-platform-orchestration/">TRACE</a> is the research-team workspace being built on SURI's API and records, so the office, its assistant and its research teams work from one set of data.</p>
   <p class="note"><strong>Written by</strong> Ruther Bergonia, Software Systems Architect &amp; Senior Full-Stack Engineer, Metro Manila. I designed ARIA's controlled-response architecture. <a href="/about-ruther-bergonia/">More about me</a>.</p>
   <h3>Related case studies</h3>
