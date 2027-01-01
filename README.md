@@ -12,8 +12,11 @@ Source for [rmbergonia.com](https://rmbergonia.com/) — the portfolio of **Ruth
 ## Homepage
 
 - `index.html`, `assets/home.css` and `assets/home.js`: the scroll story. The five products open as one frame, the view moves in on nostd, then pulls back until all five are in view. It uses GSAP ScrollTrigger and Lenis from `assets/vendor/`. Without script, or with reduced motion, the page is a plain sequence of sections.
-- `assets/rubot.js`: Ru Bot and the message form. Starter questions are answered in the page. Typed questions go to the Cloudflare Worker in `worker/`, which asks Claude to answer only from `worker/knowledge.md`; if the Worker is unreachable, the starter answers are the fallback. `/?q=...` opens the page with that question asked. See `worker/README.md` for deploying the Worker and setting the API key.
+- `assets/rubot.js`: Ru Bot's chat window, on every page (styles in `assets/chat.css`), and the homepage's message form. "Ask Ru Bot" links open the chat on the page they're on. Starter questions are answered in the page. Typed questions go to the Cloudflare Worker in `worker/`, which asks Claude to answer only from `worker/knowledge.md`; if the Worker is unreachable, the starter answers are the fallback. `/?q=...` opens the chat with that question asked. See `worker/README.md` for deploying the Worker and setting the API key.
+- `assets/nav.js` and `assets/nav.css`: the phone menu on every page. Its links are listed in `nav.js`.
+- Browsers keep CSS and JS for 4 hours, so their links end in `?v=...`. Raise that number on every page when you change one of those files.
 - `assets/site.css`: the shared look for every other page.
+- Search and AI answers: each page has its own title, description and JSON-LD; `sitemap.xml` and `llms.txt` are kept by hand. `tools/og/build.sh` redraws the share images. Prices and jobs appear in the page, its JSON-LD, `llms.txt` and `worker/knowledge.md`, so change them together.
 
 ## Stack
 
